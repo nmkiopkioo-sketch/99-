@@ -1,12 +1,4245 @@
---[[
- .____                  ________ ___.    _____                           __                
- |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
- |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
- |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
- |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
-         \/          \/         \/    \/                \/     \/     \/                   
-          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+-- =====================================================================
+-- เรื่องโปร Hub | ProScript · 99 คืนในป่า (UI สมบูรณ์แบบ — PC & มือถือ 100%)
+-- ช่องนี้เรื่องโปร | ดิสคอร์ด: https://discord.gg/vUx3GPDEQ6
+-- อ้างอิงโครงสร้างและ RemoteEvents จริงจาก PlaceId 126509999114328
+-- =====================================================================
 
-]]--
+if not game:IsLoaded() then
+    pcall(function() game.Loaded:Wait() end)
+end
 
-if  not game:IsLoaded() then pcall(function() game.Loaded:Wait();end);end local v0=game:GetService("Players");local v1=game:GetService("TweenService");local v2=game:GetService("UserInputService");local v3=game:GetService("RunService");local v4=game:GetService("Lighting");local v5=game:GetService("ReplicatedStorage");local v6=game:GetService("VirtualUser");local v7=game:GetService("Workspace");local v8=game:GetService("CoreGui");local v9=game:GetService("Stats");local v10=game:GetService("HttpService");local v11=game:GetService("ProximityPromptService");local v12=v0.LocalPlayer or v0.PlayerAdded:Wait() ;local v13=v12:WaitForChild("PlayerGui");local v14=v7.CurrentCamera;local v15="https://i.postimg.cc/BQHJQMyH/loko-kemm-ng-P-re-xng-por-Hub-(1).png";local v16="rbxassetid://10723414902";local v17="https://discord.gg/vUx3GPDEQ6";pcall(function() local v177=(getgenv and getgenv()) or _G ;if (v177.PROSCRIPT_99N_UI and v177.PROSCRIPT_99N_UI.Shutdown) then v177.PROSCRIPT_99N_UI.Shutdown();end end);local function v18() local v178,v179=pcall(function() local v1384=1847 -(559 + 1288) ;while true do if (v1384==(1931 -(609 + 1322))) then if (type(gethui)=="function") then return gethui();end return nil;end end end);if (v178 and v179) then return v179;end local v180,v181=pcall(function() local v1385=Instance.new("Folder");v1385.Parent=v8;v1385:Destroy();return v8;end);if (v180 and v181) then return v181;end return v13;end local v19=v18();for v182,v183 in ipairs({"ProScriptHub","ProScript_99Nights","NAPHUB_99Nights"}) do pcall(function() local v1387=0 -0 ;local v1388;while true do if (v1387==0) then v1388=v19:FindFirstChild(v183);if v1388 then v1388:Destroy();end break;end end end);pcall(function() local v1389=0;local v1390;while true do if (v1389==0) then v1390=v13:FindFirstChild(v183);if v1390 then v1390:Destroy();end break;end end end);end if v4:FindFirstChild("ProScriptBlur") then v4.ProScriptBlur:Destroy();end local v20={["เขียวมรกต-ดำ"]={Background=Color3.fromRGB(11,16,1 + 12 ),Sidebar=Color3.fromRGB(15,22,65 -47 ),ColumnBg=Color3.fromRGB(18,10 + 17 ,10 + 12 ),CardBg=Color3.fromRGB(71 -47 ,36,16 + 13 ),CardHover=Color3.fromRGB(31,86 -39 ,38),CardStroke=Color3.fromRGB(26 + 12 ,64,28 + 21 ),AccentLight=Color3.fromRGB(52 + 20 ,195 + 37 ,132 + 2 ),AccentDark=Color3.fromRGB(467 -(153 + 280) ,568 -371 ,85 + 9 ),Stroke=Color3.fromRGB(19 + 29 ,47 + 41 ,58 + 5 ),TextPrimary=Color3.fromRGB(176 + 66 ,382 -130 ,245),TextSecondary=Color3.fromRGB(103 + 63 ,869 -(89 + 578) ,178),DangerBg=Color3.fromRGB(46 + 18 ,45 -23 ,1077 -(572 + 477) ),DangerHover=Color3.fromRGB(30 + 190 ,48,37 + 23 ),DangerStroke=Color3.fromRGB(29 + 206 ,161 -(84 + 2) ,140 -55 ),DangerIcon=Color3.fromRGB(255,76 + 29 ,115)},["เขียวนีออน-ไซเบอร์"]={Background=Color3.fromRGB(850 -(497 + 345) ,13,11),Sidebar=Color3.fromRGB(1 + 10 ,4 + 15 ,1349 -(605 + 728) ),ColumnBg=Color3.fromRGB(10 + 4 ,52 -28 ,1 + 19 ),CardBg=Color3.fromRGB(19,121 -88 ,27),CardHover=Color3.fromRGB(25,44,33 + 3 ),CardStroke=Color3.fromRGB(88 -56 ,59 + 19 ,545 -(457 + 32) ),AccentLight=Color3.fromRGB(0,255,67 + 90 ),AccentDark=Color3.fromRGB(0,1612 -(832 + 570) ,118 + 7 ),Stroke=Color3.fromRGB(36,30 + 85 ,283 -203 ),TextPrimary=Color3.fromRGB(116 + 124 ,1051 -(588 + 208) ,248),TextSecondary=Color3.fromRGB(155,579 -364 ,185),DangerBg=Color3.fromRGB(1864 -(884 + 916) ,45 -23 ,17 + 11 ),DangerHover=Color3.fromRGB(873 -(232 + 421) ,1937 -(1569 + 320) ,60),DangerStroke=Color3.fromRGB(58 + 177 ,75,85),DangerIcon=Color3.fromRGB(49 + 206 ,353 -248 ,115)},["ดำมินิมอล"]={Background=Color3.fromRGB(617 -(316 + 289) ,31 -19 ,14),Sidebar=Color3.fromRGB(1 + 16 ,1470 -(666 + 787) ,20),ColumnBg=Color3.fromRGB(21,446 -(360 + 65) ,25),CardBg=Color3.fromRGB(27 + 1 ,28,287 -(79 + 175) ),CardHover=Color3.fromRGB(56 -20 ,29 + 7 ,42),CardStroke=Color3.fromRGB(159 -107 ,52,60),AccentLight=Color3.fromRGB(462 -222 ,240,1144 -(503 + 396) ),AccentDark=Color3.fromRGB(200,205,396 -(92 + 89) ),Stroke=Color3.fromRGB(131 -63 ,35 + 33 ,47 + 31 ),TextPrimary=Color3.fromRGB(248,971 -723 ,35 + 217 ),TextSecondary=Color3.fromRGB(399 -224 ,178,165 + 23 ),DangerBg=Color3.fromRGB(31 + 33 ,66 -44 ,28),DangerHover=Color3.fromRGB(28 + 192 ,73 -25 ,1304 -(485 + 759) ),DangerStroke=Color3.fromRGB(235,173 -98 ,1274 -(442 + 747) ),DangerIcon=Color3.fromRGB(1390 -(832 + 303) ,105,1061 -(88 + 858) )},["น้ำเงินมิดไนท์"]={Background=Color3.fromRGB(10,5 + 9 ,24),Sidebar=Color3.fromRGB(12 + 2 ,1 + 19 ,823 -(766 + 23) ),ColumnBg=Color3.fromRGB(17,123 -98 ,56 -14 ),CardBg=Color3.fromRGB(60 -37 ,34,189 -133 ),CardHover=Color3.fromRGB(1103 -(1036 + 37) ,32 + 12 ,139 -67 ),CardStroke=Color3.fromRGB(34 + 8 ,1544 -(641 + 839) ,104),AccentLight=Color3.fromRGB(999 -(910 + 3) ,180,650 -395 ),AccentDark=Color3.fromRGB(1730 -(1466 + 218) ,64 + 74 ,1383 -(556 + 592) ),Stroke=Color3.fromRGB(20 + 34 ,86,946 -(329 + 479) ),TextPrimary=Color3.fromRGB(1094 -(174 + 680) ,848 -601 ,528 -273 ),TextSecondary=Color3.fromRGB(118 + 47 ,931 -(396 + 343) ,228),DangerBg=Color3.fromRGB(64,2 + 20 ,1505 -(29 + 1448) ),DangerHover=Color3.fromRGB(220,1437 -(135 + 1254) ,226 -166 ),DangerStroke=Color3.fromRGB(235,350 -275 ,85),DangerIcon=Color3.fromRGB(255,70 + 35 ,1642 -(389 + 1138) )},["ม่วงอเมทิสต์"]={Background=Color3.fromRGB(16,11,598 -(102 + 472) ),Sidebar=Color3.fromRGB(22,16 + 0 ,33),ColumnBg=Color3.fromRGB(15 + 12 ,19 + 1 ,41),CardBg=Color3.fromRGB(1581 -(320 + 1225) ,47 -20 ,54),CardHover=Color3.fromRGB(46,35,42 + 26 ),CardStroke=Color3.fromRGB(1532 -(157 + 1307) ,1909 -(821 + 1038) ,254 -152 ),AccentLight=Color3.fromRGB(21 + 171 ,234 -102 ,252),AccentDark=Color3.fromRGB(57 + 95 ,85,582 -347 ),Stroke=Color3.fromRGB(1114 -(834 + 192) ,5 + 59 ,34 + 98 ),TextPrimary=Color3.fromRGB(248,242,6 + 249 ),TextSecondary=Color3.fromRGB(302 -107 ,476 -(300 + 4) ,60 + 164 ),DangerBg=Color3.fromRGB(64,57 -35 ,390 -(112 + 250) ),DangerHover=Color3.fromRGB(88 + 132 ,119 -71 ,35 + 25 ),DangerStroke=Color3.fromRGB(122 + 113 ,75,85),DangerIcon=Color3.fromRGB(191 + 64 ,53 + 52 ,86 + 29 )}};local v21={};for v184,v185 in pairs(v20["เขียวมรกต-ดำ"]) do v21[v184]=v185;end local v22={{Name="เขียว",Color=Color3.fromRGB(62,1649 -(1001 + 413) ,289 -159 )},{Name="เหลือง",Color=Color3.fromRGB(948 -(627 + 66) ,215,193 -128 )},{Name="แดง",Color=Color3.fromRGB(255,1976 -(1665 + 241) ,797 -(373 + 344) )},{Name="ฟ้า",Color=Color3.fromRGB(55,195,255)},{Name="ม่วง",Color=Color3.fromRGB(487 -302 ,177 -72 ,255)},{Name="ชมพู",Color=Color3.fromRGB(255,1204 -(35 + 1064) ,142 + 53 )},{Name="ส้ม",Color=Color3.fromRGB(2 + 253 ,145,1286 -(298 + 938) )},{Name="ขาว",Color=Color3.fromRGB(1514 -(233 + 1026) ,255,1921 -(636 + 1030) )}};local v23={FontHeading=Enum.Font.GothamBlack,FontBold=Enum.Font.GothamBold,FontMedium=Enum.Font.GothamMedium,TitleSize=9 + 7 ,SubTitleSize=11 + 0 ,SectionHeader=5 + 9 ,TabText=1 + 12 ,ItemTitle=234 -(55 + 166) ,ItemDesc=3 + 8 ,ControlText=2 + 10 ,ProfileTitle=49 -36 ,ProfileSub=308 -(36 + 261) };local v24=TweenInfo.new(0.22 -0 ,Enum.EasingStyle.Quart,Enum.EasingDirection.Out);local v25=TweenInfo.new(1368.14 -(34 + 1334) ,Enum.EasingStyle.Quad,Enum.EasingDirection.Out);local function v26(v187,v188,v189) local v190=0;local v191;while true do if (v190==0) then v191=v1:Create(v187,v188,v189);v191:Play();v190=1;end if (v190==1) then return v191;end end end local v27=unpack or (table and table['unpack']) ;local function v28(...) return {n=select("#",...),...};end local function v29(v192) local v193={};for v1391,v1392 in pairs(v192) do v193[v1391]=v1392;end return v193;end local v30=true;local v31={};local function v32(v194) v31[ #v31 + 1 ]=v194;return v194;end local function v33(v196,...) if  not v196 then return;end local v197,v198=pcall(v196,...);if  not v197 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v198) );end end local v34={walk=16,jump=39 + 11 ,infJump=false,fly=false,flySpeed=1284 -(1035 + 248) ,noclip=false,antiRagdoll=false,clickTP=false,noFog=false,bright=false,dayLock=false,unlockZoom=false,autoHeal=false,healPct=60,spectatePlayer=false,followPlayer=false,autoChop=false,chopTP=false,autoCook=false,chopDist=171 -(20 + 1) ,chopMaxHits=16 + 14 ,explore=false,exploreMax=1319 -(134 + 185) ,autoCoin=false,autoFlower=false,instantInteract=false,kill=false,killRange=100,killTP=false,noHunger=false,autoEat=false,eatPct=1183 -(549 + 584) ,autoFuel=false,fuelEvery=705 -(314 + 371) ,antiAFK=true,chopInfected=false,foodChoice=nil,warpLow=false,warpHP=102 -72 ,warpNight=false,buildCount=980 -(478 + 490) ,buildRadius=12,god=true,plantRadius=12 + 10 ,plantCount=1184 -(786 + 386) ,crystal=false,infectedHL=false,autoKid=false,autoLoadMap=false,autoTame=false,stunDeer=false,temple=false,easyFish=false,chestHL=false,fastOpen=false,lag=false,disable3D=false,playerESP=false,espBox=true,espTracer=false,espName=true,espHealth=true,espChams=true,espColor=Color3.fromRGB(62,235,130),uiTheme="เขียวมรกต-ดำ",uiFontScale=323 -223 ,uiTransparency=1379.04 -(1055 + 324) ,uiBlur=false};local function v35(v199,v200) local v201=1340 -(1093 + 247) ;while v30 and v34[v199] and (v201<v200)  do task.wait(0.1);v201=v201 + 0.1 + 0 ;end end local function v36(v202,v203,v204) task.spawn(function() while v30 and v34[v202]  do local v1906,v1907=pcall(v204);if  not v1906 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v1907) );end v35(v202,v203);end end);end local v37,v38={},{};v37.BlurEffect=Instance.new("BlurEffect");v37.BlurEffect.Name="ProScriptBlur";v37.BlurEffect.Size=2 + 10 ;v37.BlurEffect.Enabled=v34.uiBlur;v37.BlurEffect.Parent=v4;v37.ScreenGui=Instance.new("ScreenGui");v37.ScreenGui.Name="ProScriptHub";v37.ScreenGui.ZIndexBehavior=Enum.ZIndexBehavior.Sibling;v37.ScreenGui.DisplayOrder=3134998490 -2134998491 ;v37.ScreenGui.ResetOnSpawn=false;v37.ScreenGui.IgnoreGuiInset=true;pcall(function() if (syn and syn.protect_gui) then syn.protect_gui(v37.ScreenGui);end end);v37.ScreenGui.Parent=v19;v37.TransparentFrames={Main={},Sub={},Cards={}};v37.ThemeListeners={};v37.OnThemeChanged=function(v205) table.insert(v37.ThemeListeners,v205);end;local v56={};v37.RegisterText=function(v206,v207) local v208=0 -0 ;while true do if (v208==(0 -0)) then v206.TextSize=v207;table.insert(v56,{Instance=v206,BaseSize=v207});break;end end end;v37.ApplyFontScale=function(v209) v34.uiFontScale=v209;local v211=v209/(734 -(463 + 171)) ;for v1394,v1395 in ipairs(v56) do if (v1395.Instance and v1395.Instance.Parent) then v1395.Instance.TextSize=math.clamp(math.floor((v1395.BaseSize * v211) + 0.5 + 0 ),38 -28 ,89 -63 );end end end;v37.ApplyTransparency=function(v212) local v213=0;local v214;local v215;while true do if (v213==0) then v34.uiTransparency=v212;v214=math.clamp(v212 * (0.85 + 0) ,0,0.88 -0 );v213=689 -(364 + 324) ;end if (v213==(2 -1)) then v215=math.clamp(v212 * (0.65 -0) ,0 + 0 ,0.82 -0 );for v2340,v2341 in ipairs(v37.TransparentFrames.Main) do v26(v2341,v25,{BackgroundTransparency=v212});end v213=2 -0 ;end if (v213==(5 -3)) then for v2342,v2343 in ipairs(v37.TransparentFrames.Sub) do v26(v2343,v25,{BackgroundTransparency=v214});end for v2344,v2345 in ipairs(v37.TransparentFrames.Cards) do v26(v2345,v25,{BackgroundTransparency=v215});end break;end end end;local function v60(v216,v217,v218) local v219=0;local v220;local v221;local v222;local v223;local v224;while true do if (v219==(1268 -(1249 + 19))) then v220,v221=false,nil;v222,v223,v224=nil,nil,0;v219=1 + 0 ;end if ((3 -2)==v219) then v32(v216.InputBegan:Connect(function(v2346) if ((v2346.UserInputType==Enum.UserInputType.MouseButton1) or (v2346.UserInputType==Enum.UserInputType.Touch)) then v220=true;v221=v2346;v222=v2346.Position;v223=v217.Position;v224=0;v2346.Changed:Connect(function() if ((v2346.UserInputState==Enum.UserInputState.End) and (v221==v2346)) then v220=false;v221=nil;if (v218 and (v224<(1096 -(686 + 400)))) then v218();end end end);end end));v32(v2.InputChanged:Connect(function(v2347) if (v220 and (v2347==v221)) then local v2751=v2347.Position-v222 ;v224=v2751.Magnitude;v217.Position=UDim2.new(v223.X.Scale,v223.X.Offset + v2751.X ,v223.Y.Scale,v223.Y.Offset + v2751.Y );end end));break;end end end do local v225=Instance.new("Frame");v225.Name="ToastHolder";v225.Parent=v37.ScreenGui;v225.AnchorPoint=Vector2.new(1 + 0 ,230 -(73 + 156) );v225.BackgroundTransparency=1 + 0 ;v225.Position=UDim2.new(1, -(829 -(721 + 90)),1 + 0 , -(58 -40));v225.Size=UDim2.new(470 -(224 + 246) ,290,0 -0 ,180);v225.ZIndex=460 -210 ;local v234=Instance.new("UIListLayout");v234.Parent=v225;v234.HorizontalAlignment=Enum.HorizontalAlignment.Right;v234.VerticalAlignment=Enum.VerticalAlignment.Bottom;v234.Padding=UDim.new(0,2 + 6 );v37.ShowToast=function(v1396,v1397) if  not v37.ScreenGui.Parent then return;end local v1398=Instance.new("Frame");v1398.Parent=v225;v1398.BackgroundColor3=v21.Sidebar;v1398.BackgroundTransparency=0.05;v1398.Size=UDim2.new(1 + 0 ,0,0 + 0 ,(v1397 and (102 -50)) or (126 -88) );v1398.ClipsDescendants=true;v1398.ZIndex=764 -(203 + 310) ;local v1406=Instance.new("UICorner");v1406.CornerRadius=UDim.new(0,2003 -(1238 + 755) );v1406.Parent=v1398;local v1409=Instance.new("UIStroke");v1409.Color=v21.AccentLight;v1409.Thickness=1.4 + 0 ;v1409.Transparency=0.15;v1409.Parent=v1398;local v1415=Instance.new("Frame");v1415.Parent=v1398;v1415.BackgroundColor3=v21.AccentLight;v1415.BorderSizePixel=1534 -(709 + 825) ;v1415.Size=UDim2.new(0 -0 ,5 -1 ,865 -(196 + 668) ,0 -0 );v1415.ZIndex=521 -269 ;local v1421=Instance.new("TextLabel");v1421.Parent=v1398;v1421.BackgroundTransparency=1;v1421.Position=UDim2.new(833 -(171 + 662) ,107 -(4 + 89) ,0 -0 ,(v1397 and (3 + 3)) or 9 );v1421.Size=UDim2.new(1, -(96 -74),0,18);v1421.Font=v23.FontBold;v1421.Text=tostring(v1396);v1421.TextColor3=v21.AccentLight;v1421.TextSize=5 + 7 ;v1421.TextXAlignment=Enum.TextXAlignment.Left;v1421.TextTruncate=Enum.TextTruncate.AtEnd;v1421.ZIndex=1738 -(35 + 1451) ;local v1436;if v1397 then v1436=Instance.new("TextLabel");v1436.Parent=v1398;v1436.BackgroundTransparency=1;v1436.Position=UDim2.new(1453 -(28 + 1425) ,14,0,2018 -(941 + 1052) );v1436.Size=UDim2.new(1 + 0 , -(1536 -(822 + 692)),0 -0 ,9 + 9 );v1436.Font=v23.FontMedium;v1436.Text=tostring(v1397);v1436.TextColor3=v21.TextPrimary;v1436.TextSize=11;v1436.TextXAlignment=Enum.TextXAlignment.Left;v1436.TextTruncate=Enum.TextTruncate.AtEnd;v1436.ZIndex=252;end local v1437=Instance.new("Frame");v1437.Parent=v1398;v1437.BackgroundColor3=v21.AccentDark;v1437.BorderSizePixel=297 -(45 + 252) ;v1437.Position=UDim2.new(0,0,1, -(2 + 0));v1437.Size=UDim2.new(1 + 0 ,0,0 -0 ,2);v1437.ZIndex=686 -(114 + 319) ;v26(v1437,TweenInfo.new(2.3 -0 ,Enum.EasingStyle.Linear),{Size=UDim2.new(0 -0 ,0 + 0 ,0 -0 ,3 -1 )});task.delay(1965.35 -(556 + 1407) ,function() if (v1398 and v1398.Parent) then local v2348=1206 -(741 + 465) ;while true do if (v2348==(466 -(170 + 295))) then v26(v1421,v25,{TextTransparency=1});if v1436 then v26(v1436,v25,{TextTransparency=1 + 0 });end v2348=2 + 0 ;end if (v2348==(4 -2)) then task.delay(0.16 + 0 ,function() if v1398 then v1398:Destroy();end end);break;end if (v2348==(0 + 0)) then v26(v1398,v25,{BackgroundTransparency=1 + 0 });v26(v1409,v25,{Transparency=1231 -(957 + 273) });v2348=1 + 0 ;end end end end);end;end v37.notify=function(v242) v37.ShowToast("เรื่องโปร Hub | ProScript",tostring(v242));end;v37.DefaultOpenBtnPos=UDim2.new(0.28 + 0 ,0 -0 ,0.08,0 -0 );v37.OpenButton=Instance.new("TextButton");v37.OpenButton.Name="OpenButton";v37.OpenButton.Parent=v37.ScreenGui;v37.OpenButton.AnchorPoint=Vector2.new(0.5 -0 ,0.5 -0 );v37.OpenButton.BackgroundColor3=v21.Background;v37.OpenButton.BackgroundTransparency=1780.03 -(389 + 1391) ;v37.OpenButton.Position=v37.DefaultOpenBtnPos;v37.OpenButton.Size=UDim2.new(0 + 0 ,6 + 50 ,0 -0 ,1007 -(783 + 168) );v37.OpenButton.AutoButtonColor=false;v37.OpenButton.Text="";v37.OpenButton.ZIndex=671 -471 ;local v75=Instance.new("UICorner");v75.CornerRadius=UDim.new(1 + 0 ,0);v75.Parent=v37.OpenButton;local v78=Instance.new("UIStroke");v78.Color=v21.AccentLight;v78.Thickness=313.2 -(309 + 2) ;v78.Transparency=0.08;v78.Parent=v37.OpenButton;do local v243=Instance.new("ImageLabel");v243.Parent=v37.OpenButton;v243.BackgroundTransparency=2 -1 ;v243.Position=UDim2.new(0,1216 -(1090 + 122) ,0 + 0 ,13 -9 );v243.Size=UDim2.new(1, -8,1 + 0 , -8);v243.Image=v16;v243.ScaleType=Enum.ScaleType.Fit;v243.ZIndex=1319 -(628 + 490) ;local v253=Instance.new("UICorner");v253.CornerRadius=UDim.new(1,0 + 0 );v253.Parent=v243;local v256=Instance.new("Frame");v256.Parent=v37.OpenButton;v256.BackgroundColor3=v21.AccentLight;v256.Position=UDim2.new(2 -1 , -(63 -49),1, -(788 -(431 + 343)));v256.Size=UDim2.new(0 -0 ,34 -22 ,0,10 + 2 );v256.ZIndex=26 + 176 ;local v263=Instance.new("UICorner");v263.CornerRadius=UDim.new(1,1695 -(556 + 1139) );v263.Parent=v256;local v266=Instance.new("UIStroke");v266.Color=v21.Background;v266.Thickness=17 -(6 + 9) ;v266.Parent=v256;end v37.DefaultW,v37.DefaultH=140 + 620 ,239 + 226 ;do local v271=0;local v272;local v273;local v274;local v275;local v276;local v277;local v278;local v279;local v280;while true do if (v271==(175 -(28 + 141))) then v37.SetWindowVisible=function(v2349) local v2350=0;while true do if ((0 + 0)==v2350) then v37.isWindowOpen=v2349;v278=v277();v2350=1;end if (v2350==1) then if v2349 then local v3040=0 -0 ;while true do if (v3040==(0 + 0)) then v37.MainFrame.Visible=true;v37.MainScale.Scale=v278 * (1317.92 -(486 + 831)) ;v3040=2 -1 ;end if (v3040==(6 -4)) then v26(OpenStatusDot,v25,{BackgroundColor3=v21.AccentLight});if (v34.uiBlur and  not v37.isMinimized) then v37.BlurEffect.Enabled=true;v26(v37.BlurEffect,v24,{Size=3 + 9 });end break;end if (v3040==1) then v26(v37.MainScale,v24,{Scale=v278});v26(v37.OpenButton,v25,{Size=UDim2.new(0 -0 ,56,1263 -(668 + 595) ,56)});v3040=2;end end else v26(v37.MainScale,v25,{Scale=v278 * (0.92 + 0) });v26(v37.OpenButton,v25,{Size=UDim2.new(0 + 0 ,136 -86 ,290 -(23 + 267) ,50)});v26(OpenStatusDot,v25,{BackgroundColor3=v21.DangerHover});if v34.uiBlur then v26(v37.BlurEffect,v25,{Size=1944 -(1129 + 815) });task.delay(387.16 -(371 + 16) ,function() if  not v37.isWindowOpen then v37.BlurEffect.Enabled=false;end end);end task.delay(1750.15 -(1326 + 424) ,function() if  not v37.isWindowOpen then v37.MainFrame.Visible=false;end end);end break;end end end;break;end if (v271==(7 -3)) then v278=v277();v37.MainScale.Scale=v278;v32(v14:GetPropertyChangedSignal("ViewportSize"):Connect(function() local v2351=0;while true do if (v2351==(0 -0)) then v278=v277();if v37.MainFrame.Visible then v37.MainScale.Scale=v278;end break;end end end));v279=Instance.new("UICorner");v279.CornerRadius=UDim.new(118 -(88 + 30) ,786 -(720 + 51) );v279.Parent=v37.MainFrame;v271=5;end if (v271==2) then v37.MainFrame.Visible=true;v37.MainFrame.Active=true;v37.MainFrame.ZIndex=222 -122 ;table.insert(v37.TransparentFrames.Main,v37.MainFrame);v276=Instance.new("UIGradient");v276.Rotation=135;v271=3;end if (v271==(1776 -(421 + 1355))) then v272,v273=560,340;v274,v275=1616 -636 ,620;v37.MainFrame=Instance.new("Frame");v37.MainFrame.Name="MainFrame";v37.MainFrame.Parent=v37.ScreenGui;v37.MainFrame.BackgroundColor3=v21.Background;v271=1;end if (5==v271) then v280=Instance.new("UIStroke");v280.Color=v21.Stroke;v280.Thickness=1.8;v280.Transparency=0.12 + 0 ;v280.Parent=v37.MainFrame;v37.isWindowOpen,v37.isMinimized=true,false;v271=1089 -(286 + 797) ;end if ((10 -7)==v271) then v276.Color=ColorSequence.new({ColorSequenceKeypoint.new(0,Color3.fromRGB(694 -(397 + 42) ,255,80 + 175 )),ColorSequenceKeypoint.new(800.65 -(24 + 776) ,Color3.fromRGB(238,378 -132 ,241)),ColorSequenceKeypoint.new(1,Color3.fromRGB(480 -262 ,172 + 66 ,226))});v276.Parent=v37.MainFrame;v37.MainScale=Instance.new("UIScale");v37.MainScale.Parent=v37.MainFrame;v277=nil;function v277() local v2352=0;local v2353;while true do if (v2352==1) then return 1;end if (v2352==(190 -(23 + 167))) then v2353=(v14 and v14.ViewportSize) or Vector2.new(3078 -(690 + 1108) ,260 + 460 ) ;if (v2353.Y<(355 + 75)) then return math.clamp(v2353.Y/(1348 -(40 + 808)) ,0.72,1 + 0 );elseif (v2353.Y<550) then return math.clamp(v2353.Y/(2007 -1482) ,0.82 + 0 ,1 + 0 );end v2352=1 + 0 ;end end end v271=575 -(47 + 524) ;end if (v271==(1 + 0)) then v37.MainFrame.BackgroundTransparency=v34.uiTransparency;v37.MainFrame.BorderSizePixel=0;v37.MainFrame.AnchorPoint=Vector2.new(0.5,0.5 -0 );v37.MainFrame.Position=UDim2.new(0.5,0 -0 ,0.5 -0 ,0);v37.MainFrame.Size=UDim2.new(1726 -(1165 + 561) ,v37.DefaultW,0 + 0 ,v37.DefaultH);v37.MainFrame.ClipsDescendants=true;v271=2;end end end v60(v37.OpenButton,v37.OpenButton,function() v37.SetWindowVisible( not v37.isWindowOpen);end);do local v281=Instance.new("Frame");v281.Name="TopBar";v281.Parent=v37.MainFrame;v281.BackgroundColor3=v21.Sidebar;v281.BackgroundTransparency=v34.uiTransparency * (0.85 -0) ;v281.BorderSizePixel=0;v281.Size=UDim2.new(1,0 + 0 ,479 -(341 + 138) ,16 + 42 );v281.Active=true;table.insert(v37.TransparentFrames.Sub,v281);local v291=Instance.new("UICorner");v291.CornerRadius=UDim.new(0,15);v291.Parent=v281;v37.TopFix=Instance.new("Frame");v37.TopFix.Parent=v281;v37.TopFix.BackgroundColor3=v21.Sidebar;v37.TopFix.BackgroundTransparency=v34.uiTransparency * 0.85 ;v37.TopFix.BorderSizePixel=0;v37.TopFix.Position=UDim2.new(0 -0 ,326 -(89 + 237) ,3 -2 , -(31 -16));v37.TopFix.Size=UDim2.new(882 -(581 + 300) ,1220 -(855 + 365) ,0,15);table.insert(v37.TransparentFrames.Sub,v37.TopFix);v37.TopDivider=Instance.new("Frame");v37.TopDivider.Parent=v281;v37.TopDivider.BackgroundColor3=v21.AccentLight;v37.TopDivider.BackgroundTransparency=0.25 -0 ;v37.TopDivider.BorderSizePixel=0 + 0 ;v37.TopDivider.Position=UDim2.new(1235 -(1030 + 205) ,0,1 + 0 , -2);v37.TopDivider.Size=UDim2.new(1 + 0 ,286 -(156 + 130) ,0,2);v60(v281,v37.MainFrame);v60(v37.MainFrame,v37.MainFrame);local v309=Instance.new("ImageLabel");v309.Parent=v281;v309.BackgroundColor3=v21.CardBg;v309.Position=UDim2.new(0,31 -17 ,0.5 -0 , -(40 -20));v309.Size=UDim2.new(0 + 0 ,40,0 + 0 ,109 -(10 + 59) );v309.Image=v16;local v316=Instance.new("UICorner");v316.CornerRadius=UDim.new(1 + 0 ,0 -0 );v316.Parent=v309;local v319=Instance.new("UIStroke");v319.Color=v21.AccentLight;v319.Thickness=1164.6 -(671 + 492) ;v319.Parent=v309;task.spawn(function() pcall(function() local v1908=getcustomasset or getsynasset ;if ((type(v1908)=="function") and (type(writefile)=="function") and (type(isfile)=="function")) then local v2354="ProScript_Logo_99N_V4.png";if  not isfile(v2354) then local v2754=(syn and syn.request) or http_request or request ;local v2755;if (type(v2754)=="function") then local v2961=v2754({Url=v15,Method="GET"});if (v2961 and v2961.Body) then v2755=v2961.Body;end else v2755=game:HttpGet(v15);end if (v2755 and ( #v2755>100)) then writefile(v2354,v2755);end end if isfile(v2354) then local v2756=0 + 0 ;local v2757;while true do if (v2756==0) then v2757=v1908(v2354);if v2757 then local v3115=1215 -(369 + 846) ;while true do if (v3115==(0 + 0)) then OpenLogo.Image=v2757;v309.Image=v2757;break;end end end break;end end end end end);end);local v323=Instance.new("Frame");v323.Parent=v281;v323.BackgroundTransparency=1;v323.Position=UDim2.new(0 + 0 ,2009 -(1036 + 909) ,0 + 0 ,13 -5 );v323.Size=UDim2.new(204 -(11 + 192) , -(150 + 145),175 -(135 + 40) ,53 -31 );local v328=Instance.new("UIListLayout");v328.Parent=v323;v328.FillDirection=Enum.FillDirection.Horizontal;v328.VerticalAlignment=Enum.VerticalAlignment.Center;v328.Padding=UDim.new(0 + 0 ,17 -9 );local v335=Instance.new("TextLabel");v335.Parent=v323;v335.BackgroundTransparency=1;v335.AutomaticSize=Enum.AutomaticSize.X;v335.Size=UDim2.new(0 -0 ,176 -(50 + 126) ,1,0 -0 );v335.Font=v23.FontHeading;v335.Text="เรื่องโปร Hub | ProScript";v335.TextColor3=v21.TextPrimary;v335.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v335,v23.TitleSize);local v348=Instance.new("Frame");v348.Parent=v323;v348.BackgroundColor3=v21.AccentDark;v348.Size=UDim2.new(0 + 0 ,82,0,18);local v353=Instance.new("UICorner");v353.CornerRadius=UDim.new(1414 -(1233 + 180) ,969 -(522 + 447) );v353.Parent=v348;local v356=Instance.new("TextLabel");v356.Parent=v348;v356.BackgroundTransparency=1;v356.Size=UDim2.new(1,0,1422 -(107 + 1314) ,0);v356.Font=v23.FontHeading;v356.Text="99 คืนในป่า";v356.TextColor3=v21.Background;v356.TextSize=10;local v365=Instance.new("TextButton");v365.Parent=v281;v365.BackgroundTransparency=1;v365.Position=UDim2.new(0 + 0 ,194 -130 ,0,14 + 18 );v365.Size=UDim2.new(1, -295,0,35 -17 );v365.Font=v23.FontMedium;v365.Text="ช่องนี้เรื่องโปร | ดิสคอร์ด: "   .. v17 ;v365.TextColor3=v21.AccentLight;v365.TextXAlignment=Enum.TextXAlignment.Left;v365.TextTruncate=Enum.TextTruncate.AtEnd;v37.RegisterText(v365,v23.SubTitleSize);v365.MouseButton1Click:Connect(function() pcall(function() local v1909=((type(setclipboard)=="function") and setclipboard) or ((type(toclipboard)=="function") and toclipboard) ;if v1909 then local v2355=0;while true do if (v2355==0) then v1909(v17);v37.ShowToast("คัดลอกลิงก์ดิสคอร์ดแล้ว!",v17);break;end end else v37.ShowToast("ดิสคอร์ด",v17);end end);end);local v377=Instance.new("Frame");v377.Name="TelemetryPill";v377.Parent=v281;v377.AnchorPoint=Vector2.new(3 -2 ,1910.5 -(716 + 1194) );v377.BackgroundColor3=v21.CardBg;v377.BackgroundTransparency=0.1;v377.Position=UDim2.new(1 + 0 , -(11 + 87),503.5 -(74 + 429) ,0 -0 );v377.Size=UDim2.new(0 + 0 ,292 -164 ,0,20 + 8 );local v385=Instance.new("UICorner");v385.CornerRadius=UDim.new(0 -0 ,19 -11 );v385.Parent=v377;local v388=Instance.new("UIStroke");v388.Color=v21.CardStroke;v388.Thickness=434 -(279 + 154) ;v388.Parent=v377;v37.TeleLabel=Instance.new("TextLabel");v37.TeleLabel.Parent=v377;v37.TeleLabel.BackgroundTransparency=1;v37.TeleLabel.Size=UDim2.new(779 -(454 + 324) ,0 + 0 ,1,17 -(12 + 5) );v37.TeleLabel.Font=v23.FontBold;v37.TeleLabel.Text="60 FPS • 45 ms";v37.TeleLabel.TextColor3=v21.AccentLight;v37.TeleLabel.TextSize=6 + 5 ;local v402=Instance.new("TextButton");v402.Name="MinimizeButton";v402.Parent=v281;v402.BackgroundColor3=v21.CardBg;v402.BackgroundTransparency=0.1 -0 ;v402.Position=UDim2.new(1, -(34 + 56),1093.5 -(277 + 816) , -(72 -55));v402.Size=UDim2.new(1183 -(1058 + 125) ,34,0,7 + 27 );v402.AutoButtonColor=false;v402.Text="";local v411=Instance.new("UICorner");v411.CornerRadius=UDim.new(975 -(815 + 160) ,38 -29 );v411.Parent=v402;local v414=Instance.new("UIStroke");v414.Color=v21.Stroke;v414.Thickness=1.2;v414.Transparency=0.25;v414.Parent=v402;local v420=Instance.new("Frame");v420.Parent=v402;v420.AnchorPoint=Vector2.new(0.5 -0 ,0.5 + 0 );v420.BackgroundColor3=v21.TextPrimary;v420.BorderSizePixel=0;v420.Position=UDim2.new(0.5,0 -0 ,0.5,1898 -(41 + 1857) );v420.Size=UDim2.new(0,1907 -(1222 + 671) ,0 -0 ,2.5 -0 );v37.MinBarV=Instance.new("Frame");v37.MinBarV.Parent=v402;v37.MinBarV.AnchorPoint=Vector2.new(1182.5 -(229 + 953) ,0.5);v37.MinBarV.BackgroundColor3=v21.TextPrimary;v37.MinBarV.BorderSizePixel=0;v37.MinBarV.Position=UDim2.new(0.5,1774 -(1111 + 663) ,1579.5 -(874 + 705) ,0);v37.MinBarV.Size=UDim2.new(0 + 0 ,2.5,0,0);v37.MinBarV.Visible=false;local v435=Instance.new("TextButton");v435.Name="CloseButton";v435.Parent=v281;v435.BackgroundColor3=v21.DangerBg;v435.BackgroundTransparency=0.08 + 0 ;v435.Position=UDim2.new(1 -0 , -(2 + 46),679.5 -(642 + 37) , -17);v435.Size=UDim2.new(0 + 0 ,34,0 + 0 ,84 -50 );v435.AutoButtonColor=false;v435.Text="";local v445=Instance.new("UICorner");v445.CornerRadius=UDim.new(454 -(233 + 221) ,20 -11 );v445.Parent=v435;local v448=Instance.new("UIStroke");v448.Color=v21.DangerStroke;v448.Thickness=1.3 + 0 ;v448.Transparency=1541.15 -(718 + 823) ;v448.Parent=v435;local v454=Instance.new("Frame");v454.Parent=v435;v454.AnchorPoint=Vector2.new(0.5 + 0 ,805.5 -(266 + 539) );v454.BackgroundColor3=v21.DangerIcon;v454.BorderSizePixel=0;v454.Position=UDim2.new(0.5 -0 ,1225 -(636 + 589) ,0.5 -0 ,0 -0 );v454.Size=UDim2.new(0 + 0 ,6 + 10 ,1015 -(657 + 358) ,4.5 -2 );v454.Rotation=102 -57 ;local v463=Instance.new("Frame");v463.Parent=v435;v463.AnchorPoint=Vector2.new(0.5,1187.5 -(1151 + 36) );v463.BackgroundColor3=v21.DangerIcon;v463.BorderSizePixel=0 + 0 ;v463.Position=UDim2.new(0.5,0 + 0 ,0.5 -0 ,0);v463.Size=UDim2.new(1832 -(1552 + 280) ,850 -(64 + 770) ,0,2.5 + 0 );v463.Rotation= -(102 -57);v37.BodyFrame=Instance.new("Frame");v37.BodyFrame.Name="BodyFrame";v37.BodyFrame.Parent=v37.MainFrame;v37.BodyFrame.BackgroundTransparency=1 + 0 ;v37.BodyFrame.Position=UDim2.new(1243 -(157 + 1086) ,0 -0 ,0 -0 ,88 -30 );v37.BodyFrame.Size=UDim2.new(1 -0 ,819 -(599 + 220) ,1 -0 , -58);v37.ResizeHandle=Instance.new("TextButton");v37.ResizeHandle.Name="ResizeHandle";v37.ResizeHandle.Parent=v37.MainFrame;v37.ResizeHandle.BackgroundTransparency=1;v37.ResizeHandle.Position=UDim2.new(1, -26,1932 -(1813 + 118) , -(20 + 6));v37.ResizeHandle.Size=UDim2.new(1217 -(841 + 376) ,35 -9 ,0,7 + 19 );v37.ResizeHandle.AutoButtonColor=false;v37.ResizeHandle.Text="";v37.ResizeHandle.ZIndex=313 -198 ;local v486=Instance.new("Frame");v486.Parent=v37.ResizeHandle;v486.AnchorPoint=Vector2.new(0.5,859.5 -(464 + 395) );v486.BackgroundColor3=v21.AccentLight;v486.BorderSizePixel=0 -0 ;v486.Position=UDim2.new(0.58 + 0 ,837 -(467 + 370) ,0.58,0 -0 );v486.Rotation= -(34 + 11);v486.Size=UDim2.new(0,44 -31 ,0,2);local v494=Instance.new("Frame");v494.Parent=v37.ResizeHandle;v494.AnchorPoint=Vector2.new(0.5 + 0 ,0.5);v494.BackgroundColor3=v21.AccentLight;v494.BorderSizePixel=0 -0 ;v494.Position=UDim2.new(520.74 -(150 + 370) ,0,1282.74 -(74 + 1208) ,0);v494.Rotation= -(110 -65);v494.Size=UDim2.new(0,7,0 -0 ,2 + 0 );v37.savedSize=UDim2.new(0,v37.DefaultW,390 -(14 + 376) ,v37.DefaultH);v402.MouseButton1Click:Connect(function() v37.isMinimized= not v37.isMinimized;if v37.isMinimized then local v2156=0 -0 ;while true do if (v2156==(1 + 0)) then v37.ResizeHandle.Visible=false;v37.TopDivider.Visible=false;v2156=2 + 0 ;end if (v2156==3) then v26(v37.MinBarV,v25,{Size=UDim2.new(0,2.5 + 0 ,0,40 -26 )});v26(v37.MainFrame,v24,{Size=UDim2.new(0 + 0 ,v37.savedSize.X.Offset,78 -(23 + 55) ,137 -79 )});v2156=4;end if ((3 + 1)==v2156) then if v34.uiBlur then v26(v37.BlurEffect,v25,{Size=0});end break;end if (v2156==0) then v37.savedSize=v37.MainFrame.Size;v37.BodyFrame.Visible=false;v2156=1;end if (v2156==(2 + 0)) then v37.TopFix.Visible=false;v37.MinBarV.Visible=true;v2156=3;end end else local v2157=0 -0 ;while true do if (v2157==2) then v26(v37.MainFrame,v24,{Size=v37.savedSize});if v34.uiBlur then local v2962=0 + 0 ;while true do if (v2962==0) then v37.BlurEffect.Enabled=true;v26(v37.BlurEffect,v24,{Size=12});break;end end end v2157=3;end if (v2157==(902 -(652 + 249))) then v37.TopDivider.Visible=true;v37.TopFix.Visible=true;v2157=5 -3 ;end if (v2157==3) then task.delay(0.12,function() if  not v37.isMinimized then local v3042=1868 -(708 + 1160) ;while true do if (v3042==0) then v37.BodyFrame.Visible=true;v37.ResizeHandle.Visible=true;break;end end end end);break;end if (v2157==(0 -0)) then v26(v37.MinBarV,v25,{Size=UDim2.new(0 -0 ,29.5 -(10 + 17) ,0,0 + 0 )});task.delay(0.12,function() if  not v37.isMinimized then v37.MinBarV.Visible=false;end end);v2157=1;end end end end);v435.MouseButton1Click:Connect(function() v37.SetWindowVisible(false);end);do local v1446=0;local v1447;local v1448;local v1449;local v1450;while true do if (v1446==(1732 -(1400 + 332))) then v1447,v1448,v1449,v1450=false,nil,nil,nil;v32(v37.ResizeHandle.InputBegan:Connect(function(v2550) if ((v2550.UserInputType==Enum.UserInputType.MouseButton1) or (v2550.UserInputType==Enum.UserInputType.Touch)) then v1447=true;v1448=v2550;v1449=v2550.Position;v1450=v37.MainFrame.Size;v2550.Changed:Connect(function() if ((v2550.UserInputState==Enum.UserInputState.End) and (v1448==v2550)) then v1447=false;v1448=nil;end end);end end));v1446=1 -0 ;end if (v1446==(1909 -(242 + 1666))) then v32(v2.InputChanged:Connect(function(v2551) if ((v2551==v1448) and v1447 and  not v37.isMinimized) then local v2897=v2551.Position-v1449 ;local v2898=((v37.MainScale.Scale>(0 + 0)) and v37.MainScale.Scale) or 1 ;local v2899=math.clamp(v1450.X.Offset + (v2897.X/v2898) ,MinW,MaxW);local v2900=math.clamp(v1450.Y.Offset + (v2897.Y/v2898) ,MinH,MaxH);v37.MainFrame.Size=UDim2.new(0,v2899,0 + 0 ,v2900);v37.savedSize=v37.MainFrame.Size;end end));break;end end end local v503=Instance.new("Frame");v503.Name="Sidebar";v503.Parent=v37.BodyFrame;v503.BackgroundColor3=v21.Sidebar;v503.BackgroundTransparency=v34.uiTransparency * (0.85 + 0) ;v503.BorderSizePixel=940 -(850 + 90) ;v503.Position=UDim2.new(0 -0 ,1400 -(360 + 1030) ,0 + 0 ,10);v503.Size=UDim2.new(0,182,2 -1 , -20);table.insert(v37.TransparentFrames.Sub,v503);local v511=Instance.new("UICorner");v511.CornerRadius=UDim.new(0 -0 ,1673 -(909 + 752) );v511.Parent=v503;local v514=Instance.new("UIStroke");v514.Color=v21.Stroke;v514.Thickness=1.1;v514.Transparency=1223.28 -(109 + 1114) ;v514.Parent=v503;local v519=Instance.new("Frame");v519.Parent=v503;v519.BackgroundColor3=v21.CardBg;v519.BackgroundTransparency=0.1 -0 ;v519.Position=UDim2.new(0,4 + 4 ,242 -(6 + 236) ,6 + 2 );v519.Size=UDim2.new(1 + 0 , -(37 -21),0,52 -22 );local v525=Instance.new("UICorner");v525.CornerRadius=UDim.new(1133 -(1076 + 57) ,2 + 6 );v525.Parent=v519;local v528=Instance.new("UIStroke");v528.Color=v21.CardStroke;v528.Thickness=690 -(579 + 110) ;v528.Parent=v519;local v532=Instance.new("TextBox");v532.Parent=v519;v532.BackgroundTransparency=1 + 0 ;v532.Position=UDim2.new(0 + 0 ,6 + 4 ,0,0);v532.Size=UDim2.new(408 -(174 + 233) , -(55 -35),1 -0 ,0 + 0 );v532.Font=v23.FontMedium;v532.PlaceholderText="ค้นหาฟังก์ชัน...";v532.PlaceholderColor3=v21.TextSecondary;v532.Text="";v532.TextColor3=v21.TextPrimary;v532.TextSize=1185 -(663 + 511) ;v532.TextXAlignment=Enum.TextXAlignment.Left;v532.ClearTextOnFocus=false;local v546=Instance.new("ScrollingFrame");v546.Parent=v503;v546.Active=true;v546.BackgroundTransparency=1 + 0 ;v546.BorderSizePixel=0;v546.Position=UDim2.new(0,2 + 6 ,0 -0 ,27 + 17 );v546.Size=UDim2.new(2 -1 , -(38 -22),1 + 0 , -104);v546.CanvasSize=UDim2.new(0 -0 ,0,0 + 0 ,32 + 308 );v546.ScrollBarThickness=2;v546.ScrollBarImageColor3=v21.AccentLight;local v556=Instance.new("UIListLayout");v556.Parent=v546;v556.SortOrder=Enum.SortOrder.LayoutOrder;v556.Padding=UDim.new(722 -(478 + 244) ,522 -(440 + 77) );v556:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function() v546.CanvasSize=UDim2.new(0 + 0 ,0,0,v556.AbsoluteContentSize.Y + 12 );end);local v561=Instance.new("Frame");v561.Parent=v503;v561.BackgroundColor3=v21.CardBg;v561.BackgroundTransparency=v34.uiTransparency * 0.65 ;v561.Position=UDim2.new(0 -0 ,1564 -(655 + 901) ,1 + 0 , -(42 + 12));v561.Size=UDim2.new(1 + 0 , -(64 -48),0,1491 -(695 + 750) );table.insert(v37.TransparentFrames.Cards,v561);local v567=Instance.new("UICorner");v567.CornerRadius=UDim.new(0 -0 ,9);v567.Parent=v561;local v570=Instance.new("UIStroke");v570.Color=v21.CardStroke;v570.Thickness=1 -0 ;v570.Transparency=0.35 -0 ;v570.Parent=v561;local v575=Instance.new("ImageLabel");v575.Parent=v561;v575.BackgroundColor3=v21.Background;v575.Position=UDim2.new(0,358 -(285 + 66) ,0.5, -16);v575.Size=UDim2.new(0 -0 ,1342 -(682 + 628) ,0 + 0 ,32);v575.Image="rbxthumb://type=AvatarHeadShot&id="   .. tostring(v12.UserId)   .. "&w=150&h=150" ;local v581=Instance.new("UICorner");v581.CornerRadius=UDim.new(300 -(176 + 123) ,0 + 0 );v581.Parent=v575;local v584=Instance.new("TextLabel");v584.Parent=v561;v584.BackgroundTransparency=1 + 0 ;v584.Position=UDim2.new(0,315 -(239 + 30) ,0,2 + 4 );v584.Size=UDim2.new(1 + 0 , -(91 -39),0,17);v584.Font=v23.FontBold;v584.Text=string.sub(v12.Name,1,5)   .. "***" ;v584.TextColor3=v21.TextPrimary;v584.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v584,v23.ProfileTitle);local v593=Instance.new("TextLabel");v593.Parent=v561;v593.BackgroundTransparency=2 -1 ;v593.Position=UDim2.new(0,361 -(306 + 9) ,0 -0 ,4 + 19 );v593.Size=UDim2.new(1 + 0 , -(26 + 26),0,45 -29 );v593.Font=v23.FontMedium;v593.Text="99 คืนในป่า • พร้อมใช้งาน";v593.TextColor3=v21.AccentLight;v593.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v593,v23.ProfileSub);v37.OnThemeChanged(function() local v1452=0;while true do if (v1452==(1378 -(1140 + 235))) then v26(v377,v24,{BackgroundColor3=v21.CardBg});v26(v388,v24,{Color=v21.CardStroke});v26(v402,v24,{BackgroundColor3=v21.CardBg});v26(v414,v24,{Color=v21.Stroke});v1452=4;end if (v1452==(0 + 0)) then v26(v37.OpenButton,v25,{BackgroundColor3=v21.Background});v26(v78,v25,{Color=v21.AccentLight});v26(ODS,v25,{Color=v21.Background});v26(v37.MainFrame,v24,{BackgroundColor3=v21.Background});v1452=1 + 0 ;end if (v1452==6) then v546.ScrollBarImageColor3=v21.AccentLight;v26(v561,v24,{BackgroundColor3=v21.CardBg});v26(v570,v24,{Color=v21.CardStroke});v584.TextColor3=v21.TextPrimary;v1452=2 + 5 ;end if (v1452==(57 -(33 + 19))) then v26(v519,v24,{BackgroundColor3=v21.CardBg});v26(v528,v24,{Color=v21.CardStroke});v532.PlaceholderColor3=v21.TextSecondary;v532.TextColor3=v21.TextPrimary;v1452=3 + 3 ;end if (v1452==2) then v26(v335,v24,{TextColor3=v21.TextPrimary});v26(v348,v24,{BackgroundColor3=v21.AccentDark});v26(v356,v24,{TextColor3=v21.Background});v26(v365,v24,{TextColor3=v21.AccentLight});v1452=3;end if (v1452==1) then v26(MS,v24,{Color=v21.Stroke});v26(v281,v24,{BackgroundColor3=v21.Sidebar});v26(v37.TopFix,v24,{BackgroundColor3=v21.Sidebar});v26(v37.TopDivider,v24,{BackgroundColor3=v21.AccentLight});v1452=2;end if (v1452==(20 -13)) then v593.TextColor3=v21.AccentLight;break;end if (v1452==4) then v486.BackgroundColor3=v21.AccentLight;v494.BackgroundColor3=v21.AccentLight;v26(v503,v24,{BackgroundColor3=v21.Sidebar});v26(v514,v24,{Color=v21.Stroke});v1452=5;end end end);end v37.PagesHolder=Instance.new("Frame");v37.PagesHolder.Name="PagesHolder";v37.PagesHolder.Parent=v37.BodyFrame;v37.PagesHolder.BackgroundTransparency=1 + 0 ;v37.PagesHolder.Position=UDim2.new(0 -0 ,202,0,10 + 0 );v37.PagesHolder.Size=UDim2.new(690 -(586 + 103) , -(20 + 192),1, -(61 -41));v37.AllTabs={};v37.ActiveTabEntry=nil;v37.AllFeatureCards={};v37.ActivateTab=function(v602) local v603=0;while true do if (v603==(1488 -(1309 + 179))) then if  not v602 then return;end v37.ActiveTabEntry=v602;for v2369,v2370 in ipairs(v37.AllTabs) do local v2371=0 -0 ;while true do if (v2371==(1 + 1)) then v26(v2370.BadgeText,v25,{TextColor3=v21.AccentLight});v26(v2370.Pill,v25,{BackgroundColor3=v21.TextSecondary,Size=UDim2.new(0 -0 ,3 + 0 ,0 -0 ,12)});break;end if (v2371==(1 -0)) then v26(v2370.Label,v25,{TextColor3=v21.TextSecondary});v26(v2370.Badge,v25,{BackgroundColor3=v21.Sidebar});v2371=611 -(295 + 314) ;end if (v2371==0) then v2370.Page.Visible=false;v26(v2370.Button,v25,{BackgroundColor3=v21.CardBg});v2371=2 -1 ;end end end v603=1963 -(1300 + 662) ;end if (v603==(3 -2)) then v602.Page.Visible=true;v602.Page.Position=UDim2.new(1755 -(1178 + 577) ,0 + 0 ,0 -0 ,1411 -(851 + 554) );v26(v602.Page,v24,{Position=UDim2.new(0,0,0 + 0 ,0 -0 )});v603=3 -1 ;end if (v603==3) then v26(v602.BadgeText,v25,{TextColor3=v21.AccentLight});v26(v602.Pill,v25,{BackgroundColor3=v21.Background,Size=UDim2.new(0,305 -(115 + 187) ,0 + 0 ,19 + 1 )});break;end if (v603==(7 -5)) then v26(v602.Button,v25,{BackgroundColor3=v21.AccentDark});v26(v602.Label,v25,{TextColor3=v21.Background});v26(v602.Badge,v25,{BackgroundColor3=v21.Background});v603=3;end end end;v37.CreateCategoryTab=function(v604,v605,v606,v607,v608) local v609=Instance.new("TextButton");v609.Name=v604   .. "Tab" ;v609.Parent=SidebarScroll;v609.BackgroundColor3=v21.CardBg;v609.BackgroundTransparency=v34.uiTransparency * (1161.65 -(160 + 1001)) ;v609.BorderSizePixel=0;v609.Size=UDim2.new(1 + 0 ,0 + 0 ,0,73 -37 );v609.AutoButtonColor=false;v609.Text="";v609.LayoutOrder=v606;table.insert(v37.TransparentFrames.Cards,v609);local v620=Instance.new("UICorner");v620.CornerRadius=UDim.new(358 -(237 + 121) ,905 -(525 + 372) );v620.Parent=v609;local v623=Instance.new("Frame");v623.Parent=v609;v623.AnchorPoint=Vector2.new(0 -0 ,0.5);v623.BackgroundColor3=v21.TextSecondary;v623.Position=UDim2.new(0 -0 ,148 -(96 + 46) ,0.5,777 -(643 + 134) );v623.Size=UDim2.new(0 + 0 ,6 -3 ,0,44 -32 );local v630=Instance.new("UICorner");v630.CornerRadius=UDim.new(1 + 0 ,0);v630.Parent=v623;local v633=Instance.new("Frame");v633.Parent=v609;v633.AnchorPoint=Vector2.new(0 -0 ,0.5);v633.BackgroundColor3=v21.Sidebar;v633.Position=UDim2.new(0 -0 ,732 -(316 + 403) ,0.5 + 0 ,0);v633.Size=UDim2.new(0 -0 ,22,0 + 0 ,22);local v640=Instance.new("UICorner");v640.CornerRadius=UDim.new(0,14 -8 );v640.Parent=v633;local v643=Instance.new("TextLabel");v643.Parent=v633;v643.BackgroundTransparency=1 + 0 ;v643.Size=UDim2.new(1 + 0 ,0,3 -2 ,0);v643.Font=v23.FontBold;v643.Text=v605;v643.TextColor3=v21.AccentLight;v643.TextSize=57 -45 ;local v653=Instance.new("TextLabel");v653.Parent=v609;v653.BackgroundTransparency=1;v653.Position=UDim2.new(0 -0 ,41,0 + 0 ,0 -0 );v653.Size=UDim2.new(1 + 0 , -45,2 -1 ,17 -(12 + 5) );v653.Font=v23.FontBold;v653.Text=v604;v653.TextColor3=v21.TextSecondary;v653.TextXAlignment=Enum.TextXAlignment.Left;v653.TextTruncate=Enum.TextTruncate.AtEnd;v37.RegisterText(v653,v23.TabText);local v665=Instance.new("Frame");v665.Name=v604   .. "Page" ;v665.Parent=v37.PagesHolder;v665.BackgroundTransparency=3 -2 ;v665.Size=UDim2.new(1,0,1,0);v665.Visible=false;local function v672(v1453,v1454,v1455) local v1456=0 -0 ;local v1457;local v1458;local v1459;local v1460;local v1461;local v1462;local v1463;local v1464;local v1465;while true do if (v1456==(6 -3)) then v1460.Position=UDim2.new(0,29 -17 ,0 + 0 ,14);v1460.Size=UDim2.new(0,1979 -(1656 + 317) ,0,11 + 1 );v1461=Instance.new("UICorner");v1461.CornerRadius=UDim.new(1,0 + 0 );v1461.Parent=v1460;v1462=Instance.new("TextLabel");v1456=4;end if (v1456==(2 -1)) then table.insert(v37.TransparentFrames.Sub,v1457);v1458=Instance.new("UICorner");v1458.CornerRadius=UDim.new(0 -0 ,12);v1458.Parent=v1457;v1459=Instance.new("UIStroke");v1459.Color=v21.Stroke;v1456=356 -(5 + 349) ;end if (v1456==(18 -14)) then v1462.Parent=v1457;v1462.BackgroundTransparency=1272 -(266 + 1005) ;v1462.Position=UDim2.new(0 + 0 ,81 -57 ,0 -0 ,1705 -(561 + 1135) );v1462.Size=UDim2.new(1 -0 , -(111 -77),1066 -(507 + 559) ,54 -32 );v1462.Font=v23.FontHeading;v1462.Text=v1453;v1456=5;end if (v1456==(27 -18)) then v1465:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function() v1464.CanvasSize=UDim2.new(0,0,388 -(212 + 176) ,v1465.AbsoluteContentSize.Y + 14 );end);return v1464;end if (v1456==(907 -(250 + 655))) then v1459.Thickness=1.1;v1459.Transparency=0.28 -0 ;v1459.Parent=v1457;v1460=Instance.new("Frame");v1460.Parent=v1457;v1460.BackgroundColor3=v21.AccentLight;v1456=3;end if (v1456==8) then v1464.ScrollBarThickness=2 -0 ;v1464.ScrollBarImageColor3=v21.AccentLight;v1465=Instance.new("UIListLayout");v1465.Parent=v1464;v1465.SortOrder=Enum.SortOrder.LayoutOrder;v1465.Padding=UDim.new(0 -0 ,7);v1456=1965 -(1869 + 87) ;end if (v1456==7) then v1464.Active=true;v1464.BackgroundTransparency=3 -2 ;v1464.BorderSizePixel=0;v1464.Position=UDim2.new(1901 -(484 + 1417) ,16 -8 ,0 -0 ,814 -(48 + 725) );v1464.Size=UDim2.new(1 -0 , -16,1, -48);v1464.CanvasSize=UDim2.new(0 -0 ,0,0,340);v1456=5 + 3 ;end if ((13 -8)==v1456) then v1462.TextColor3=v21.AccentLight;v1462.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v1462,v23.SectionHeader);v1463=Instance.new("Frame");v1463.Parent=v1457;v1463.BackgroundColor3=v21.Stroke;v1456=6;end if (v1456==(2 + 4)) then v1463.BackgroundTransparency=0.55 + 0 ;v1463.BorderSizePixel=853 -(152 + 701) ;v1463.Position=UDim2.new(1311 -(430 + 881) ,5 + 7 ,895 -(557 + 338) ,35);v1463.Size=UDim2.new(1 + 0 , -(67 -43),0,3 -2 );v1464=Instance.new("ScrollingFrame");v1464.Parent=v1457;v1456=7;end if (v1456==(0 -0)) then v1457=Instance.new("Frame");v1457.Parent=v665;v1457.BackgroundColor3=v21.ColumnBg;v1457.BackgroundTransparency=v34.uiTransparency * (0.85 -0) ;v1457.Position=v1454;v1457.Size=v1455;v1456=802 -(499 + 302) ;end end end local v673=v672(v607,UDim2.new(866 -(39 + 827) ,0 -0 ,0 -0 ,0),UDim2.new(0.5 -0 , -5,1 -0 ,0 + 0 ));local v674=v672(v608,UDim2.new(0.5 -0 ,5,0 + 0 ,0),UDim2.new(0.5 -0 , -(109 -(103 + 1)),555 -(475 + 79) ,0 -0 ));local v675={Name=v604,Button=v609,Label=v653,Badge=v633,BadgeText=v643,Pill=v623,Page=v665,Left=v673,Right=v674};table.insert(v37.AllTabs,v675);v609.MouseButton1Click:Connect(function() v37.ActivateTab(v675);end);return v675;end;local function v98(v676,v677,v678) table.insert(v37.TransparentFrames.Cards,v676);table.insert(v37.AllFeatureCards,{Card=v676,Text=string.lower(v677 or "" ),Page=(v676.Parent and v676.Parent.Parent and v676.Parent.Parent.Parent) or nil });v676.MouseEnter:Connect(function() local v1466=0 -0 ;while true do if (v1466==(0 + 0)) then v26(v676,v25,{BackgroundColor3=v21.CardHover});if v678 then v26(v678,v25,{Color=v21.AccentLight,Transparency=0.25});end break;end end end);v676.MouseLeave:Connect(function() v26(v676,v25,{BackgroundColor3=v21.CardBg});if v678 then v26(v678,v25,{Color=v21.CardStroke,Transparency=0.4});end end);end SearchInput:GetPropertyChangedSignal("Text"):Connect(function() local v679=string.lower((SearchInput.Text or ""):gsub("^%s+",""):gsub("%s+$",""));if (v679=="") then for v2161,v2162 in ipairs(v37.AllFeatureCards) do v2162.Card.Visible=true;end return;end local v680=nil;for v1467,v1468 in ipairs(v37.AllFeatureCards) do local v1469=string.find(v1468.Text,v679,1 + 0 ,true)~=nil ;v1468.Card.Visible=v1469;if (v1469 and  not v680 and v1468.Page) then v680=v1468.Page;end end if (v680 and ( not v37.ActiveTabEntry or (v37.ActiveTabEntry.Page~=v680))) then for v2165,v2166 in ipairs(v37.AllTabs) do if (v2166.Page==v680) then v37.ActivateTab(v2166);break;end end end end);v37.CreateSectionLabel=function(v681,v682) local v683=1503 -(1395 + 108) ;local v684;local v685;local v686;local v687;while true do if (v683==(17 -11)) then v687.Size=UDim2.new(1205 -(7 + 1197) , -(7 + 9),1 + 0 ,319 -(27 + 292) );v687.Font=v23.FontBold;v687.Text=v682;v683=7;end if ((14 -9)==v683) then v687.Parent=v684;v687.BackgroundTransparency=1 -0 ;v687.Position=UDim2.new(0,10,0,0 -0 );v683=6;end if (v683==8) then return v684;end if (v683==4) then v686.Position=UDim2.new(0 -0 ,0,0 -0 ,143 -(43 + 96) );v686.Size=UDim2.new(0,3,4 -3 , -(17 -9));v687=Instance.new("TextLabel");v683=5 + 0 ;end if ((0 + 0)==v683) then v684=Instance.new("Frame");v684.Parent=v681;v684.BackgroundColor3=v21.Sidebar;v683=1 -0 ;end if (v683==(2 + 1)) then v686.Parent=v684;v686.BackgroundColor3=v21.AccentLight;v686.BorderSizePixel=0 -0 ;v683=2 + 2 ;end if (v683==(1 + 1)) then v685.CornerRadius=UDim.new(1751 -(1414 + 337) ,6);v685.Parent=v684;v686=Instance.new("Frame");v683=1943 -(1642 + 298) ;end if ((2 -1)==v683) then v684.BackgroundTransparency=0.25 -0 ;v684.Size=UDim2.new(2 -1 ,0,0 + 0 ,26);v685=Instance.new("UICorner");v683=2 + 0 ;end if (v683==(979 -(357 + 615))) then v687.TextColor3=v21.AccentLight;v687.TextSize=8 + 3 ;v687.TextXAlignment=Enum.TextXAlignment.Left;v683=8;end end end;v37.CreateToggle=function(v688,v689,v690,v691,v692) local v693=v690 and (v690~="") ;local v694=Instance.new("Frame");v694.Parent=v688;v694.BackgroundColor3=v21.CardBg;v694.BackgroundTransparency=v34.uiTransparency * 0.65 ;v694.Size=UDim2.new(1,0 -0 ,0,(v693 and (52 + 8)) or (93 -49) );local v700=Instance.new("UICorner");v700.CornerRadius=UDim.new(0 + 0 ,1 + 8 );v700.Parent=v694;local v703=Instance.new("UIStroke");v703.Color=v21.CardStroke;v703.Thickness=1;v703.Transparency=0.4;v703.Parent=v694;v98(v694,v689   .. " "   .. (v690 or "") ,v703);local v709=Instance.new("TextLabel");v709.Parent=v694;v709.BackgroundTransparency=1;v709.Position=UDim2.new(0 + 0 ,1313 -(384 + 917) ,0,(v693 and (704 -(128 + 569))) or (1543 -(1407 + 136)) );v709.Size=UDim2.new(1, -(1953 -(687 + 1200)),1710 -(556 + 1154) ,(v693 and (70 -50)) or (139 -(9 + 86)) );v709.Font=v23.FontBold;v709.Text=v689;v709.TextColor3=v21.TextPrimary;v709.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v709,v23.ItemTitle);if v693 then local v1910=421 -(275 + 146) ;local v1911;while true do if (v1910==(1 + 2)) then v1911.TextXAlignment=Enum.TextXAlignment.Left;v1911.TextYAlignment=Enum.TextYAlignment.Top;v37.RegisterText(v1911,v23.ItemDesc);break;end if (v1910==(66 -(29 + 35))) then v1911.Text=v690;v1911.TextColor3=v21.TextSecondary;v1911.TextWrapped=true;v1910=13 -10 ;end if (v1910==1) then v1911.Position=UDim2.new(0 -0 ,52 -40 ,0 + 0 ,1039 -(53 + 959) );v1911.Size=UDim2.new(409 -(312 + 96) , -(114 -48),0,28);v1911.Font=v23.FontMedium;v1910=2;end if (v1910==0) then v1911=Instance.new("TextLabel");v1911.Parent=v694;v1911.BackgroundTransparency=286 -(147 + 138) ;v1910=900 -(813 + 86) ;end end end local v721=Instance.new("TextButton");v721.Parent=v694;v721.BackgroundColor3=(v691 and v21.AccentDark) or v21.Sidebar ;v721.Position=UDim2.new(1 + 0 , -(92 -42),0.5, -11);v721.Size=UDim2.new(0,532 -(18 + 474) ,0 + 0 ,71 -49 );v721.AutoButtonColor=false;v721.Text="";local v728=Instance.new("UICorner");v728.CornerRadius=UDim.new(1,1086 -(860 + 226) );v728.Parent=v721;local v731=Instance.new("UIStroke");v731.Color=(v691 and v21.AccentLight) or v21.Stroke ;v731.Thickness=304.2 -(121 + 182) ;v731.Transparency=0.3 + 0 ;v731.Parent=v721;local v736=Instance.new("Frame");v736.Parent=v721;v736.BackgroundColor3=(v691 and v21.Background) or v21.TextSecondary ;v736.Position=(v691 and UDim2.new(1241 -(988 + 252) , -20,0.5 + 0 , -(3 + 6))) or UDim2.new(1970 -(49 + 1921) ,2,890.5 -(223 + 667) , -9) ;v736.Size=UDim2.new(52 -(51 + 1) ,30 -12 ,0 -0 ,1143 -(146 + 979) );local v741=Instance.new("UICorner");v741.CornerRadius=UDim.new(1,0);v741.Parent=v736;local v744=v691 or false ;local function v745(v1471,v1472) v744=(v1471 and true) or false ;v26(v721,v24,{BackgroundColor3=(v744 and v21.AccentDark) or v21.Sidebar });v26(v731,v24,{Color=(v744 and v21.AccentLight) or v21.Stroke });v26(v736,v24,{Position=(v744 and UDim2.new(1 + 0 , -20,605.5 -(311 + 294) , -9)) or UDim2.new(0 -0 ,2,0.5 + 0 , -(1452 -(496 + 947))) ,BackgroundColor3=(v744 and v21.Background) or v21.TextSecondary });if ( not v1472 and v692) then task.spawn(v33,v692,v744);end end v721.MouseButton1Click:Connect(function() v745( not v744,false);end);if (v744 and v692) then task.spawn(v33,v692,true);end return {Set=v745,Get=function() return v744;end};end;v37.CreateSlider=function(v746,v747,v748,v749,v750,v751) local v752=Instance.new("Frame");v752.Parent=v746;v752.BackgroundColor3=v21.CardBg;v752.BackgroundTransparency=v34.uiTransparency * (1358.65 -(1233 + 125)) ;v752.Size=UDim2.new(1 + 0 ,0 + 0 ,0 + 0 ,58);local v758=Instance.new("UICorner");v758.CornerRadius=UDim.new(1645 -(963 + 682) ,9);v758.Parent=v752;local v761=Instance.new("UIStroke");v761.Color=v21.CardStroke;v761.Thickness=1;v761.Transparency=0.4 + 0 ;v761.Parent=v752;v98(v752,v747,v761);local v767=Instance.new("TextLabel");v767.Parent=v752;v767.BackgroundTransparency=1;v767.Position=UDim2.new(1504 -(504 + 1000) ,9 + 3 ,0 + 0 ,1 + 6 );v767.Size=UDim2.new(0.56,0 -0 ,0 + 0 ,12 + 8 );v767.Font=v23.FontBold;v767.Text=v747;v767.TextColor3=v21.TextPrimary;v767.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v767,v23.ItemTitle);local v779=Instance.new("TextButton");v779.Parent=v752;v779.BackgroundColor3=v21.Sidebar;v779.Position=UDim2.new(183 -(156 + 26) , -(50 + 36),0 -0 ,7);v779.Size=UDim2.new(0,184 -(149 + 15) ,0,980 -(890 + 70) );v779.AutoButtonColor=false;v779.Font=v23.FontBold;v779.Text="-";v779.TextColor3=v21.TextSecondary;v779.TextSize=13;local v791=Instance.new("UICorner");v791.CornerRadius=UDim.new(0,122 -(39 + 78) );v791.Parent=v779;local v794=Instance.new("TextLabel");v794.Parent=v752;v794.BackgroundTransparency=1;v794.Position=UDim2.new(1, -64,482 -(14 + 468) ,15 -8 );v794.Size=UDim2.new(0 -0 ,30,0 + 0 ,13 + 7 );v794.Font=v23.FontHeading;v794.Text=tostring(v750);v794.TextColor3=v21.AccentLight;v794.TextXAlignment=Enum.TextXAlignment.Center;v37.RegisterText(v794,v23.ItemTitle);local v806=Instance.new("TextButton");v806.Parent=v752;v806.BackgroundColor3=v21.Sidebar;v806.Position=UDim2.new(1 + 0 , -32,0 + 0 ,7);v806.Size=UDim2.new(0,6 + 14 ,0 -0 ,20);v806.AutoButtonColor=false;v806.Font=v23.FontBold;v806.Text="+";v806.TextColor3=v21.TextSecondary;v806.TextSize=13;local v816=Instance.new("UICorner");v816.CornerRadius=UDim.new(0 + 0 ,17 -12 );v816.Parent=v806;local v819=Instance.new("TextButton");v819.Parent=v752;v819.BackgroundColor3=v21.Sidebar;v819.Position=UDim2.new(0 + 0 ,63 -(12 + 39) ,0,34 + 2 );v819.Size=UDim2.new(2 -1 , -(85 -61),0 + 0 ,5 + 3 );v819.AutoButtonColor=false;v819.Text="";local v826=Instance.new("UICorner");v826.CornerRadius=UDim.new(1,0);v826.Parent=v819;local v829=math.clamp((v750-v748)/(v749-v748) ,0 -0 ,1);local v830=Instance.new("Frame");v830.Parent=v819;v830.BackgroundColor3=v21.AccentDark;v830.Size=UDim2.new(v829,0 + 0 ,4 -3 ,1710 -(1596 + 114) );local v835=Instance.new("UICorner");v835.CornerRadius=UDim.new(1,0 -0 );v835.Parent=v830;local v838=Instance.new("Frame");v838.Parent=v819;v838.BackgroundColor3=v21.AccentLight;v838.Position=UDim2.new(v829, -(720 -(164 + 549)),1438.5 -(1059 + 379) , -(8 -1));v838.Size=UDim2.new(0 + 0 ,3 + 11 ,0,406 -(145 + 247) );local v843=Instance.new("UICorner");v843.CornerRadius=UDim.new(1,0 + 0 );v843.Parent=v838;local v846=v750;local function v847(v1473,v1474) v846=math.clamp(math.floor(v1473 + 0.5 ),v748,v749);local v1475=math.clamp((v846-v748)/(v749-v748) ,0 + 0 ,2 -1 );v794.Text=tostring(v846);v830.Size=UDim2.new(v1475,0 + 0 ,1 + 0 ,0 -0 );v838.Position=UDim2.new(v1475, -(727 -(254 + 466)),560.5 -(544 + 16) , -(21 -14));if ( not v1474 and v751) then task.spawn(v33,v751,v846);end end v779.MouseButton1Click:Connect(function() v847(v846-(629 -(294 + 334)) ,false);end);v806.MouseButton1Click:Connect(function() v847(v846 + (254 -(236 + 17)) ,false);end);local v848,v849=false,nil;local function v850(v1479) local v1480=0 + 0 ;local v1481;local v1482;local v1483;while true do if (v1480==(0 + 0)) then v1481=v819.AbsolutePosition.X;v1482=v819.AbsoluteSize.X;v1480=3 -2 ;end if (v1480==(9 -7)) then v847(v748 + ((v749-v748) * v1483) ,false);break;end if ((1 + 0)==v1480) then if (v1482<=(0 + 0)) then return;end v1483=math.clamp((v1479.Position.X-v1481)/v1482 ,794 -(413 + 381) ,1 + 0 );v1480=2;end end end v819.InputBegan:Connect(function(v1484) if ((v1484.UserInputType==Enum.UserInputType.MouseButton1) or (v1484.UserInputType==Enum.UserInputType.Touch)) then local v2192=0 -0 ;while true do if (v2192==(0 -0)) then v848=true;v849=v1484;v2192=1971 -(582 + 1388) ;end if (v2192==(1 -0)) then v746.ScrollingEnabled=false;v850(v1484);break;end end end end);v32(v2.InputEnded:Connect(function(v1485) if (v1485==v849) then v848=false;v849=nil;v746.ScrollingEnabled=true;end end));v32(v2.InputChanged:Connect(function(v1486) if (v848 and (v1486==v849)) then v850(v1486);end end));return {Set=v847,Get=function() return v846;end};end;v37.CreateDropdown=function(v851,v852,v853,v854,v855,v856) local v857=Instance.new("Frame");v857.Parent=v851;v857.BackgroundColor3=v21.CardBg;v857.BackgroundTransparency=v34.uiTransparency * (0.65 + 0) ;v857.Size=UDim2.new(1,364 -(326 + 38) ,0 -0 ,88 -26 );v857.ClipsDescendants=true;local v864=Instance.new("UICorner");v864.CornerRadius=UDim.new(0,9);v864.Parent=v857;local v867=Instance.new("UIStroke");v867.Color=v21.CardStroke;v867.Thickness=621 -(47 + 573) ;v867.Transparency=0.4;v867.Parent=v857;v98(v857,v852,v867);local v873=Instance.new("TextLabel");v873.Parent=v857;v873.BackgroundTransparency=1 + 0 ;v873.Position=UDim2.new(0 -0 ,19 -7 ,1664 -(1269 + 395) ,6);v873.Size=UDim2.new(493 -(76 + 416) , -(467 -(319 + 124)),0 -0 ,1025 -(564 + 443) );v873.Font=v23.FontBold;v873.Text=v852;v873.TextColor3=v21.TextPrimary;v873.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v873,v23.ItemTitle);local v885=Instance.new("TextButton");v885.Parent=v857;v885.BackgroundColor3=v21.Sidebar;v885.Position=UDim2.new(0 -0 ,470 -(337 + 121) ,0,28);v885.Size=UDim2.new(1, -(69 -45),0 -0 ,1937 -(1261 + 650) );v885.AutoButtonColor=false;v885.Text="";local v893=Instance.new("UICorner");v893.CornerRadius=UDim.new(0 + 0 ,8 -2 );v893.Parent=v885;local v896=Instance.new("UIStroke");v896.Color=v21.Stroke;v896.Thickness=1818 -(772 + 1045) ;v896.Transparency=0.35 + 0 ;v896.Parent=v885;local v902=Instance.new("TextLabel");v902.Parent=v885;v902.BackgroundTransparency=1;v902.Position=UDim2.new(144 -(102 + 42) ,10,1844 -(1524 + 320) ,1270 -(1049 + 221) );v902.Size=UDim2.new(1, -(186 -(18 + 138)),1,0);v902.Font=v23.FontMedium;v902.Text=v855 or "แตะเพื่อเลือก..." ;v902.TextColor3=v21.TextPrimary;v902.TextXAlignment=Enum.TextXAlignment.Left;v902.TextTruncate=Enum.TextTruncate.AtEnd;v37.RegisterText(v902,v23.ControlText);local v914=Instance.new("TextLabel");v914.Parent=v885;v914.BackgroundTransparency=2 -1 ;v914.Position=UDim2.new(1103 -(67 + 1035) , -24,348 -(136 + 212) ,0);v914.Size=UDim2.new(0 -0 ,17 + 3 ,1,0 + 0 );v914.Font=v23.FontBold;v914.Text="▾";v914.TextColor3=v21.AccentLight;v914.TextSize=13;local v924=Instance.new("ScrollingFrame");v924.Parent=v857;v924.BackgroundColor3=v21.Sidebar;v924.BorderSizePixel=1604 -(240 + 1364) ;v924.Position=UDim2.new(1082 -(1050 + 32) ,42 -30 ,0 + 0 ,1115 -(331 + 724) );v924.Size=UDim2.new(1 + 0 , -(668 -(269 + 375)),725 -(267 + 458) ,110);v924.CanvasSize=UDim2.new(0 + 0 ,0 -0 ,0,0);v924.ScrollBarThickness=820 -(667 + 151) ;v924.ScrollBarImageColor3=v21.AccentLight;v924.Visible=false;local v934=Instance.new("UICorner");v934.CornerRadius=UDim.new(0,1503 -(1410 + 87) );v934.Parent=v924;local v937=Instance.new("UIListLayout");v937.Parent=v924;v937.SortOrder=Enum.SortOrder.LayoutOrder;v937.Padding=UDim.new(1897 -(1504 + 393) ,8 -5 );local v942=Instance.new("UIPadding");v942.PaddingTop=UDim.new(0,4);v942.PaddingBottom=UDim.new(0,10 -6 );v942.PaddingLeft=UDim.new(0,800 -(461 + 335) );v942.PaddingRight=UDim.new(0,1 + 3 );v942.Parent=v924;local v948,v949,v950,v951,v952=false,nil,{},{},{};local function v953() if ( #v951==0) then v902.Text=v855 or "แตะเพื่อเลือก..." ;elseif ( #v951==(1762 -(1730 + 31))) then v902.Text=v950[v951[1668 -(728 + 939) ]].text;else v902.Text="เลือกแล้ว "   ..  #v951   .. " รายการ" ;end end local function v954() local v1487=0 -0 ;local v1488;local v1489;while true do if (v1487==(1 -0)) then for v2570,v2571 in ipairs(v1488 or {} ) do if (type(v2571)=="table") then v1489[ #v1489 + (2 -1) ]=v2571;else v1489[ #v1489 + (1069 -(138 + 930)) ]={text=tostring(v2571),value=v2571};end end return v1489;end if (v1487==(0 + 0)) then v1488=((type(v853)=="function") and v853()) or v853 ;v1489={};v1487=1 + 0 ;end end end local function v955() for v1912,v1913 in ipairs(v924:GetChildren()) do if (v1913:IsA("TextButton") or v1913:IsA("TextLabel")) then v1913:Destroy();end end local v1490=v954();if ( #v1490==0) then local v2195=0 + 0 ;local v2196;while true do if (v2195==(4 -3)) then v2196.Size=UDim2.new(1767 -(459 + 1307) ,1870 -(474 + 1396) ,0 -0 ,24);v2196.Font=v23.FontMedium;v2196.Text="(ไม่มีรายการ)";v2195=2 + 0 ;end if (v2195==(1 + 2)) then v924.Size=UDim2.new(2 -1 , -(4 + 20),0 -0 ,34);if v948 then v26(v857,v25,{Size=UDim2.new(1,0,0 -0 ,100)});end return;end if (v2195==(591 -(562 + 29))) then v2196=Instance.new("TextLabel");v2196.Parent=v924;v2196.BackgroundTransparency=1;v2195=1 + 0 ;end if (v2195==2) then v2196.TextColor3=v21.TextSecondary;v2196.TextSize=1430 -(374 + 1045) ;v924.CanvasSize=UDim2.new(0 + 0 ,0,0 -0 ,670 -(448 + 190) );v2195=1 + 2 ;end end end for v1914,v1915 in ipairs(v1490) do local v1916=Instance.new("TextButton");v1916.Parent=v924;v1916.Text="  "   .. v1915.text ;v1916.Font=v23.FontMedium;v1916.TextSize=5 + 6 ;v1916.TextColor3=v21.TextPrimary;v1916.TextXAlignment=Enum.TextXAlignment.Left;v1916.TextTruncate=Enum.TextTruncate.AtEnd;v1916.AutoButtonColor=false;v1916.Size=UDim2.new(1 + 0 ,0 -0 ,0 -0 ,1518 -(1307 + 187) );v1916.LayoutOrder=v1914;v1916.BorderSizePixel=0 -0 ;local v1932=Instance.new("UICorner");v1932.CornerRadius=UDim.new(0 -0 ,5);v1932.Parent=v1916;local function v1935() local v2197=0 -0 ;local v2198;while true do if (v2197==(684 -(232 + 451))) then v1916.TextColor3=(v2198 and v21.Background) or v21.TextPrimary ;break;end if (v2197==0) then v2198=v856 and (v950[v1915.value]~=nil) ;v1916.BackgroundColor3=(v2198 and v21.AccentDark) or v21.CardBg ;v2197=1;end end end v1935();v1916.MouseButton1Click:Connect(function() local v2199=0 + 0 ;while true do if ((1 + 0)==v2199) then v902.Text=v1915.text;v948=false;v2199=2;end if (0==v2199) then if v856 then local v2963=564 -(510 + 54) ;while true do if (v2963==(0 -0)) then if v950[v1915.value] then local v3166=0;while true do if (v3166==(36 -(13 + 23))) then v950[v1915.value]=nil;for v3233,v3234 in ipairs(v951) do if (v3234==v1915.value) then table.remove(v951,v3233);break;end end break;end end else v950[v1915.value]=v1915;v951[ #v951 + (1 -0) ]=v1915.value;end v1935();v2963=1 -0 ;end if (v2963==(3 -1)) then return;end if (v2963==(1089 -(830 + 258))) then v953();task.spawn(v33,v854,v952.GetAll());v2963=2;end end end v949=v1915;v2199=3 -2 ;end if (v2199==(2 + 1)) then v26(v857,v25,{Size=UDim2.new(1,0 + 0 ,1441 -(860 + 581) ,228 -166 )});task.spawn(v33,v854,v1915.value,v1915.text);break;end if (v2199==(2 + 0)) then v914.Text="▾";v924.Visible=false;v2199=244 -(237 + 4) ;end end end);end local v1491=math.min(math.max( #v1490,2 -1 ),9 -5 );local v1492=(v1491 * 27) + (14 -6) ;v924.Size=UDim2.new(1 + 0 , -(14 + 10),0 -0 ,v1492);v924.CanvasSize=UDim2.new(0 + 0 ,0 + 0 ,1426 -(85 + 1341) ,( #v1490 * 27) + (13 -5) );if v948 then v26(v857,v25,{Size=UDim2.new(2 -1 ,372 -(45 + 327) ,0 -0 ,66 + v1492 )});end end v952.Refresh=function() if (v948 and v924.Visible) then v955();end end;v952.Get=function() local v1495=502 -(444 + 58) ;while true do if (v1495==(0 + 0)) then if v856 then return v951[1 + 0 ];end return (v949 and v949.value) or nil ;end end end;v952.GetAll=function() if v856 then return v29(v951);end local v1496=v949 and v949.value ;return ((v1496~=nil) and {v1496}) or {} ;end;v952.GetText=function() return (v949 and v949.text) or nil ;end;v952.SetText=function(v1497) v902.Text=v1497;end;v952.Set=function(v1499) for v1936,v1937 in ipairs(v954()) do if ((v1937.value==v1499) or (v1937.text==v1499)) then if v856 then if  not v950[v1937.value] then v950[v1937.value]=v1937;v951[ #v951 + 1 ]=v1937.value;end v953();else local v2785=0 -0 ;while true do if (v2785==(1732 -(64 + 1668))) then v949=v1937;v902.Text=v1937.text;break;end end end return;end end end;v952.Clear=function() v949=nil;v950,v951={},{};v902.Text=v855 or "แตะเพื่อเลือก..." ;end;v885.MouseButton1Click:Connect(function() v948= not v948;v914.Text=(v948 and "▴") or "▾" ;if v948 then local v2200=1973 -(1227 + 746) ;while true do if (v2200==(0 -0)) then v955();v924.Visible=true;break;end end else local v2201=0 -0 ;while true do if (v2201==0) then v924.Visible=false;v26(v857,v25,{Size=UDim2.new(495 -(415 + 79) ,0 + 0 ,0,62)});break;end end end end);return v952;end;v37.CreateButton=function(v963,v964,v965,v966) local v967=491 -(142 + 349) ;local v968;local v969;local v970;local v971;local v972;local v973;while true do if (v967==(3 + 2)) then v972=Instance.new("TextButton");v972.Parent=v968;v972.BackgroundColor3=v21.AccentDark;v972.Position=UDim2.new(0.58 -0 ,0,0.5 + 0 , -(10 + 3));v972.Size=UDim2.new(0.42, -12,0 -0 ,26);v967=1870 -(1710 + 154) ;end if (v967==(325 -(200 + 118))) then v973=Instance.new("UICorner");v973.CornerRadius=UDim.new(0 + 0 ,10 -4 );v973.Parent=v972;v972.MouseButton1Click:Connect(function() local v2426=0 -0 ;while true do if (v2426==(1 + 0)) then task.spawn(v33,v966,v972);break;end if (v2426==0) then v26(v972,v25,{BackgroundColor3=v21.AccentLight});task.delay(0.14 + 0 ,function() if v972.Parent then v26(v972,v25,{BackgroundColor3=v21.AccentDark});end end);v2426=1 + 0 ;end end end);break;end if (v967==(1 + 1)) then v970.Thickness=2 -1 ;v970.Transparency=1250.4 -(363 + 887) ;v970.Parent=v968;v98(v968,v964   .. " "   .. v965 ,v970);v971=Instance.new("TextLabel");v967=3;end if (v967==(0 -0)) then v968=Instance.new("Frame");v968.Parent=v963;v968.BackgroundColor3=v21.CardBg;v968.BackgroundTransparency=v34.uiTransparency * (0.65 -0) ;v968.Size=UDim2.new(1,0,0 + 0 ,107 -61 );v967=1;end if (v967==(3 + 1)) then v971.Text=v964;v971.TextColor3=v21.TextPrimary;v971.TextXAlignment=Enum.TextXAlignment.Left;v971.TextTruncate=Enum.TextTruncate.AtEnd;v37.RegisterText(v971,v23.ItemTitle);v967=1669 -(674 + 990) ;end if ((1 + 0)==v967) then v969=Instance.new("UICorner");v969.CornerRadius=UDim.new(0 + 0 ,13 -4 );v969.Parent=v968;v970=Instance.new("UIStroke");v970.Color=v21.CardStroke;v967=1057 -(507 + 548) ;end if (v967==(843 -(289 + 548))) then v972.AutoButtonColor=false;v972.Font=v23.FontBold;v972.Text=v965;v972.TextColor3=v21.Background;v37.RegisterText(v972,v23.ControlText);v967=1825 -(821 + 997) ;end if (v967==3) then v971.Parent=v968;v971.BackgroundTransparency=256 -(195 + 60) ;v971.Position=UDim2.new(0 + 0 ,1513 -(251 + 1250) ,0 -0 ,0 + 0 );v971.Size=UDim2.new(1032.56 -(809 + 223) ,0 -0 ,2 -1 ,0 -0 );v971.Font=v23.FontBold;v967=3 + 1 ;end end end;v37.CreateColorPalette=function(v974,v975,v976,v977) local v978=Instance.new("Frame");v978.Parent=v974;v978.BackgroundColor3=v21.CardBg;v978.BackgroundTransparency=v34.uiTransparency * (0.65 + 0) ;v978.Size=UDim2.new(1,617 -(14 + 603) ,129 -(118 + 11) ,11 + 55 );local v984=Instance.new("UICorner");v984.CornerRadius=UDim.new(0,8 + 1 );v984.Parent=v978;local v987=Instance.new("UIStroke");v987.Color=v21.CardStroke;v987.Thickness=2 -1 ;v987.Transparency=949.4 -(551 + 398) ;v987.Parent=v978;v98(v978,v975,v987);local v993=Instance.new("TextLabel");v993.Parent=v978;v993.BackgroundTransparency=1 + 0 ;v993.Position=UDim2.new(0 + 0 ,10 + 2 ,0,22 -16 );v993.Size=UDim2.new(0.65,0,0 -0 ,6 + 12 );v993.Font=v23.FontBold;v993.Text=v975;v993.TextColor3=v21.TextPrimary;v993.TextXAlignment=Enum.TextXAlignment.Left;v37.RegisterText(v993,v23.ItemTitle);local v1005=Instance.new("TextLabel");v1005.Parent=v978;v1005.BackgroundTransparency=1;v1005.Position=UDim2.new(0.65,0,0 -0 ,2 + 4 );v1005.Size=UDim2.new(0.35, -(101 -(40 + 49)),0 -0 ,508 -(99 + 391) );v1005.Font=v23.FontBold;v1005.Text=v976[1 + 0 ].Name;v1005.TextColor3=v976[1].Color;v1005.TextXAlignment=Enum.TextXAlignment.Right;v37.RegisterText(v1005,v23.ControlText);local v1017=Instance.new("Frame");v1017.Parent=v978;v1017.BackgroundTransparency=4 -3 ;v1017.Position=UDim2.new(0 -0 ,12 + 0 ,0,78 -48 );v1017.Size=UDim2.new(1605 -(1032 + 572) , -(441 -(203 + 214)),0,1843 -(568 + 1249) );local v1022=Instance.new("UIListLayout");v1022.Parent=v1017;v1022.FillDirection=Enum.FillDirection.Horizontal;v1022.HorizontalAlignment=Enum.HorizontalAlignment.Left;v1022.VerticalAlignment=Enum.VerticalAlignment.Center;v1022.Padding=UDim.new(0 + 0 ,14 -8 );local v1031={};for v1502,v1503 in ipairs(v976) do local v1504=Instance.new("TextButton");v1504.Parent=v1017;v1504.BackgroundColor3=v1503.Color;v1504.Size=UDim2.new(0,22,0 -0 ,22);v1504.AutoButtonColor=false;v1504.Text="";local v1511=Instance.new("UICorner");v1511.CornerRadius=UDim.new(1,1306 -(913 + 393) );v1511.Parent=v1504;local v1514=Instance.new("UIStroke");v1514.Color=Color3.fromRGB(720 -465 ,359 -104 ,665 -(269 + 141) );v1514.Thickness=((v1502==(2 -1)) and 2.2) or 0 ;v1514.Parent=v1504;table.insert(v1031,v1514);v1504.MouseButton1Click:Connect(function() local v1938=0;while true do if (v1938==(1981 -(362 + 1619))) then for v2788,v2789 in ipairs(v1031) do v2789.Thickness=1625 -(950 + 675) ;end v1514.Thickness=1.2000000000000002 + 1 ;v1938=1;end if (v1938==1) then v1005.Text=v1503.Name;v1005.TextColor3=v1503.Color;v1938=1181 -(216 + 963) ;end if (v1938==(1289 -(485 + 802))) then if v977 then task.spawn(v33,v977,v1503.Color);end break;end end end);end end;v37.CreateInfoNote=function(v1032,v1033) local v1034=Instance.new("Frame");v1034.Parent=v1032;v1034.BackgroundColor3=v21.Sidebar;v1034.BackgroundTransparency=559.2 -(432 + 127) ;v1034.AutomaticSize=Enum.AutomaticSize.Y;v1034.Size=UDim2.new(1,1073 -(1065 + 8) ,0,18 + 14 );local v1042=Instance.new("UICorner");v1042.CornerRadius=UDim.new(0,8);v1042.Parent=v1034;local v1045=Instance.new("UIPadding");v1045.PaddingTop=UDim.new(1601 -(635 + 966) ,6 + 1 );v1045.PaddingBottom=UDim.new(0,49 -(5 + 37) );v1045.PaddingLeft=UDim.new(0 -0 ,5 + 5 );v1045.PaddingRight=UDim.new(0,15 -5 );v1045.Parent=v1034;local v1051=Instance.new("TextLabel");v1051.Parent=v1034;v1051.BackgroundTransparency=1;v1051.AutomaticSize=Enum.AutomaticSize.Y;v1051.Size=UDim2.new(1 + 0 ,0 -0 ,0,0 -0 );v1051.Font=v23.FontMedium;v1051.Text=v1033;v1051.TextColor3=v21.TextSecondary;v1051.TextSize=20 -9 ;v1051.TextWrapped=true;v1051.TextXAlignment=Enum.TextXAlignment.Left;return v1051;end;do v38.getRE=function() return v5:FindFirstChild("RemoteEvents") or v5:WaitForChild("RemoteEvents",7 -4 ) ;end;v38.getRemote=function(v1518) local v1519=v38.getRE();return v1519 and v1519:FindFirstChild(v1518) ;end;v38.callRemote=function(v1520,...) local v1521=0;local v1522;local v1523;local v1524;while true do if ((1 + 0)==v1521) then v1523,v1524=pcall(function(...) if v1522:IsA("RemoteFunction") then return v1522:InvokeServer(...);end v1522:FireServer(...);return true;end,...);return v1523,v1524;end if (v1521==(529 -(318 + 211))) then v1522=v38.getRemote(v1520);if  not v1522 then return false;end v1521=4 -3 ;end end end;v38.getChar=function() return v12.Character;end;v38.getHum=function() local v1525=v38.getChar();return v1525 and v1525:FindFirstChildOfClass("Humanoid") ;end;v38.getHRP=function() local v1526=v38.getChar();return v1526 and v1526:FindFirstChild("HumanoidRootPart") ;end;v38.posOf=function(v1527) if  not v1527 then return nil;end if v1527:IsA("BasePart") then return v1527.Position;end if v1527:IsA("Model") then if v1527.PrimaryPart then return v1527.PrimaryPart.Position;end local v2240,v2241=pcall(function() return v1527:GetPivot();end);if v2240 then return v2241.Position;end end return nil;end;v38.dist=function(v1528,v1529) return (v1528-v1529).Magnitude;end;v38.tpTo=function(v1530) local v1531=1587 -(963 + 624) ;local v1532;while true do if (v1531==(0 + 0)) then v1532=v38.getHRP();if (v1532 and v1530) then v1532.AssemblyLinearVelocity=Vector3.zero;v1532.CFrame=v1530 + Vector3.new(846 -(518 + 328) ,4,0 -0 ) ;end break;end end end;v38.rnd=function(v1533) return (math.random() -(0.5 -0)) * (319 -(301 + 16)) * v1533 ;end;v38.itemsFolder=function() return v7:FindFirstChild("Items");end;v38.charactersFolder=function() return v7:FindFirstChild("Characters");end;v38.mapFolder=function() return v7:FindFirstChild("Map");end;v38.fireCache=nil;v38.getFire=function() local v1534=0;local v1535;local v1536;while true do if (1==v1534) then if  not v1535 then return nil;end v1536=v1535:FindFirstChild("Campground");v1534=2;end if (v1534==(5 -3)) then if v1536 then local v2794=v1536:FindFirstChild("MainFire") or v1536:FindFirstChild("Campfire") or v1536:FindFirstChild("Fire") ;if v2794 then local v2967=0 -0 ;while true do if ((0 -0)==v2967) then v38.fireCache=v2794;return v2794;end end end end for v2577,v2578 in ipairs(v1535:GetDescendants()) do if ((v2578:IsA("Model") or v2578:IsA("BasePart")) and ((v2578.Name=="MainFire") or (v2578.Name=="Campfire"))) then local v2906=0 + 0 ;while true do if (v2906==(0 + 0)) then v38.fireCache=v2578;return v2578;end end end end v1534=3;end if ((5 -2)==v1534) then return nil;end if (v1534==0) then if (v38.fireCache and v38.fireCache.Parent) then return v38.fireCache;end v1535=v38.mapFolder();v1534=1 + 0 ;end end end;v38.fireOverride=nil;v38.fireTouchPart=function() local v1537=v38.getFire();if  not v1537 then return nil;end for v1939,v1940 in ipairs({"InnerTouchZone","OuterTouchZone","Center"}) do local v1941=1019 -(829 + 190) ;local v1942;while true do if ((0 -0)==v1941) then v1942=v1537:FindFirstChild(v1940,true);if (v1942 and v1942:IsA("BasePart")) then return v1942;end break;end end end if v1537:IsA("BasePart") then return v1537;end return v1537:FindFirstChildWhichIsA("BasePart",true);end;v38.firePos=function() local v1538=0 -0 ;local v1539;local v1540;while true do if (v1538==(2 -0)) then return (v1540 and v38.posOf(v1540)) or nil ;end if ((2 -1)==v1538) then if v1539 then return v1539.Position;end v1540=v38.getFire();v1538=1 + 1 ;end if ((0 + 0)==v1538) then if v38.fireOverride then return v38.fireOverride;end v1539=v38.fireTouchPart();v1538=1;end end end;v38.benchPos=function() local v1541=v38.mapFolder();local v1542=v1541 and v1541:FindFirstChild("Campground") ;local v1543=v1542 and v1542:FindFirstChild("CraftingBench") ;if  not v1543 then return nil;end local v1544,v1545=Vector3.zero,0;for v1943,v1944 in ipairs(v1543:GetChildren()) do if v1944:IsA("BasePart") then local v2427=0 -0 ;while true do if (v2427==(0 + 0)) then v1544=v1544 + v1944.Position ;v1545=v1545 + 1 ;break;end end end end if (v1545>(613 -(520 + 93))) then return v1544/v1545 ;end return v38.posOf(v1543);end;v38.lowerEq=function(v1546,v1547) return v1546:lower()==v1547:lower() ;end;v38.nameMatches=function(v1548,v1549) if (type(v1549)=="table") then for v2428,v2429 in ipairs(v1549) do if v38.nameMatches(v1548,v2429) then return true;end end return false;end if (v1549:sub(277 -(259 + 17) ,1 + 0 )=="~") then return v1548:lower():find(v1549:sub(1 + 1 ):lower(),3 -2 ,true)~=nil ;end return v38.lowerEq(v1548,v1549);end;v38.findItems=function(v1550) local v1551=591 -(396 + 195) ;local v1552;local v1553;while true do if (v1551==(0 -0)) then v1552,v1553={},v38.itemsFolder();if  not v1553 then return v1552;end v1551=1762 -(440 + 1321) ;end if (v1551==1) then for v2579,v2580 in ipairs(v1553:GetChildren()) do if v38.nameMatches(v2580.Name,v1550) then v1552[ #v1552 + 1 ]=v2580;end end return v1552;end end end;local function v1087(v1554,v1555) local v1556=0;while true do if ((1829 -(1059 + 770))==v1556) then if  not (v1554 and v1554.Parent) then return;end pcall(function() local v2581=0;while true do if (v2581==(0 -0)) then v1554:PivotTo(v1555);if v1554:IsA("BasePart") then v1554.CFrame=v1555;v1554.AssemblyLinearVelocity=Vector3.zero;v1554.AssemblyAngularVelocity=Vector3.zero;else for v3118,v3119 in ipairs(v1554:GetDescendants()) do if v3119:IsA("BasePart") then v3119.AssemblyLinearVelocity=Vector3.zero;v3119.AssemblyAngularVelocity=Vector3.zero;end end end break;end end end);break;end end end v38.touchPartWith=function(v1557,v1558) if  not (v1557 and v1557.Parent and v1558) then return;end if (type(firetouchinterest)~="function") then return;end pcall(function() if v1557:IsA("BasePart") then local v2430=0;while true do if ((545 -(424 + 121))==v2430) then firetouchinterest(v1557,v1558,0);firetouchinterest(v1557,v1558,1 + 0 );break;end end else for v2582,v2583 in ipairs(v1557:GetDescendants()) do if v2583:IsA("BasePart") then firetouchinterest(v2583,v1558,0);firetouchinterest(v2583,v1558,1348 -(641 + 706) );break;end end end end);end;v38.moveItem=function(v1559,v1560,v1561) if  not (v1559 and v1559.Parent) then return;end local v1562=v5:FindFirstChild("TempStorage");v38.callRemote("RequestStartDraggingItem",v1559);local v1563=os.clock();while v30 and v1559.Parent and v1562 and (v1559.Parent~=v1562) and ((os.clock() -v1563)<0.35)  do task.wait(0.02);end v1087(v1559,v1560);v3.Heartbeat:Wait();v1087(v1559,v1560);v38.callRemote("StopDraggingItem",v1559);task.wait(0.03);v1087(v1559,v1560);if v1561 then v38.touchPartWith(v1559,v1561);end end;v38.pullTargetName="ตัวละคร";v38.destinationCF=function(v1564) local v1565=v1564 or v38.pullTargetName ;if (v1565=="กองไฟ") then local v2242=0;local v2243;while true do if (v2242==1) then return nil;end if (v2242==(0 + 0)) then v2243=v38.firePos();if v2243 then return CFrame.new(v2243 + Vector3.new(v38.rnd(0.9),440.7 -(249 + 191) ,v38.rnd(0.9 -0 )) ),v2243,3 + 2 ;end v2242=1;end end end if (v1565=="โต๊ะคราฟ") then local v2244=0;local v2245;while true do if (v2244==(3 -2)) then return nil;end if (v2244==(427 -(183 + 244))) then v2245=v38.benchPos();if v2245 then return CFrame.new(v2245 + Vector3.new(v38.rnd(1.2),1.5 + 1 ,v38.rnd(1.2)) ),v2245,736 -(434 + 296) ;end v2244=2 -1 ;end end end local v1566=v38.getHRP();if v1566 then return v1566.CFrame * CFrame.new(v38.rnd(514.5 -(169 + 343) ),0.8, -(4.5 + 0) + v38.rnd(1.5 -0 ) ) ,v1566.Position,20 -13 ;end return nil;end;local v1092={log=true,coal=true,["fuel canister"]=true,["oil barrel"]=true,biofuel=true};v38.isFuelKey=function(v1567) if (type(v1567)=="table") then for v2431,v2432 in ipairs(v1567) do if v38.isFuelKey(v2432) then return true;end end return false;end return v1092[tostring(v1567):lower()]==true ;end;v38.burnItem=function(v1568) local v1569=0 + 0 ;local v1570;local v1571;local v1572;local v1573;local v1574;local v1575;while true do if (v1569==1) then v1573=CFrame.new((v1571 or Vector3.zero) + Vector3.new(v38.rnd(0.5 -0 ),1123.5 -(651 + 472) ,v38.rnd(0.5 + 0 )) );v1574=v5:FindFirstChild("TempStorage");v38.callRemote("RequestStartDraggingItem",v1568);v1569=2;end if (v1569==2) then v1575=os.clock();while v30 and v1568.Parent and v1574 and (v1568.Parent~=v1574) and ((os.clock() -v1575)<(0.35 + 0))  do task.wait(0.02 -0 );end v1087(v1568,v1573);v1569=486 -(397 + 86) ;end if (v1569==5) then return true;end if (v1569==(880 -(423 + 453))) then v38.callRemote("StopDraggingItem",v1568);task.wait(0.04 + 0 );if v1568.Parent then local v2795=0;while true do if (v2795==(1 + 0)) then v38.callRemote("RequestBurnItem",v1570,v1568);v38.callRemote("RequestBurnItem",v1568);break;end if (v2795==0) then v1087(v1568,v1573);if v1572 then v38.touchPartWith(v1568,v1572);end v2795=1;end end end v1569=5 + 0 ;end if (v1569==(3 + 0)) then v3.Heartbeat:Wait();v1087(v1568,v1573);v38.callRemote("RequestBurnItem",v1570,v1568);v1569=4 + 0 ;end if (v1569==0) then v1570,v1571=v38.getFire(),v38.firePos();if  not (v1570 and v1568 and v1568.Parent) then return false;end v1572=v38.fireTouchPart();v1569=1191 -(50 + 1140) ;end end end;v38.pullCount=9 + 1 ;v38.pullItems=function(v1576,v1577,v1578) local v1579=v1578 or v38.pullTargetName ;local v1580,v1581,v1582=v38.destinationCF(v1579);if  not v1581 then v37.notify("ไม่พบจุดปลายทาง");return 0 + 0 ;end local v1583=(v1579=="กองไฟ") and v38.isFuelKey(v1576) ;local v1584=((v1579=="กองไฟ") and v38.fireTouchPart()) or nil ;if v1583 then local v2246=0;local v2247;local v2248;local v2249;while true do if (v2246==2) then for v2908,v2909 in ipairs(v2247) do if (v2249>=(v1577 or v38.pullCount)) then break;end if (v2909.Parent and v38.burnItem(v2909)) then v2249=v2249 + 1 ;task.wait(0.06 + 0 );end end return v2249;end if (v2246==(0 -0)) then v2247=v38.findItems(v1576);v2248=v1581;v2246=1;end if (v2246==1) then table.sort(v2247,function(v2910,v2911) return v38.dist(v38.posOf(v2910) or Vector3.zero ,v2248)<v38.dist(v38.posOf(v2911) or Vector3.zero ,v2248) ;end);v2249=0 + 0 ;v2246=2;end end end local v1585=v38.findItems(v1576);table.sort(v1585,function(v1945,v1946) local v1947,v1948=v38.posOf(v1945),v38.posOf(v1946);return ((v1947 and v38.dist(v1947,v1581)) or 1000000000)<((v1948 and v38.dist(v1948,v1581)) or 1000000000) ;end);local v1586=596 -(157 + 439) ;for v1949,v1950 in ipairs(v1585) do if (v1586>=(v1577 or v38.pullCount)) then break;end local v1951=v38.posOf(v1950);if (v1951 and (v38.dist(v1951,v1581)>v1582)) then local v2433=v38.destinationCF(v1579);if v2433 then v38.moveItem(v1950,v2433,v1584);if (v1579=="กองไฟ") then v38.callRemote("RequestCookItem",v1950);end v1586=v1586 + (1 -0) ;end task.wait(0.04 -0 );end end return v1586;end;v38.inventoryFolder=function() return v12:FindFirstChild("Inventory");end;v38.allTools=function() local v1587=0 -0 ;local v1588;local v1589;local v1590;local v1591;local v1592;while true do if (v1587==1) then if v1590 then for v2912,v2913 in ipairs(v1590:GetChildren()) do if  not v1589[v2913] then v1589[v2913]=true;v1588[ #v1588 + 1 ]=v2913;end end end v1591=v38.getChar();v1587=920 -(782 + 136) ;end if ((858 -(112 + 743))==v1587) then if v1592 then for v2914,v2915 in ipairs(v1592:GetChildren()) do if (v2915:IsA("Tool") and  not v1589[v2915]) then v1589[v2915]=true;v1588[ #v1588 + (1172 -(1026 + 145)) ]=v2915;end end end return v1588;end if (v1587==(1 + 1)) then if v1591 then for v2916,v2917 in ipairs(v1591:GetChildren()) do if ((v2917:IsA("Tool") or v2917:IsA("Model")) and  not v1589[v2917]) then if (v2917:IsA("Tool") or v2917:FindFirstChild("Owner") or v2917:GetAttribute("Tool")) then v1589[v2917]=true;v1588[ #v1588 + 1 ]=v2917;end end end end v1592=v12:FindFirstChildOfClass("Backpack");v1587=3;end if (v1587==(718 -(493 + 225))) then v1588,v1589={},{};v1590=v38.inventoryFolder();v1587=3 -2 ;end end end;v38.findTool=function(v1593,v1594) local v1595=0 + 0 ;local v1596;while true do if ((2 -1)==v1595) then if v1594 then return nil;end for v2584,v2585 in ipairs(v1593) do for v2796,v2797 in ipairs(v1596) do if v2797.Name:lower():find(v2585:lower(),1,true) then return v2797;end end end v1595=1 + 1 ;end if ((0 -0)==v1595) then v1596=v38.allTools();for v2586,v2587 in ipairs(v1593) do for v2798,v2799 in ipairs(v1596) do if (v2799.Name:lower()==v2587:lower()) then return v2799;end end end v1595=1;end if (v1595==(1 + 1)) then return nil;end end end;local v1100=0;v38.equip=function(v1597) if  not v1597 then return nil;end local v1598=v38.getChar();if (v1598 and (v1598:GetAttribute("Equipped")==v1597.Name)) then return v1597;end if ((os.clock() -v1100)<0.6) then return v1597;end v1100=os.clock();if (v1597.Parent==v38.inventoryFolder()) then v38.callRemote("EquipItemHandle","FireAllClients",v1597);else local v2250=0 -0 ;local v2251;while true do if (v2250==(1595 -(210 + 1385))) then v2251=v38.getHum();if (v2251 and v1597:IsA("Tool") and (v1597.Parent~=v1598)) then pcall(function() v2251:EquipTool(v1597);end);else v38.callRemote("EquipItemHandle","FireAllClients",v1597);end break;end end end task.wait(0.08);return v1597;end;local v1102=0;local function v1103() v1102=v1102 + (1690 -(1201 + 488)) ;return tostring(v1102)   .. "_"   .. tostring(v12.UserId) ;end v38.damage=function(v1599,v1600,v1601) local v1602=v38.getHRP();if  not (v1599 and v1600 and v1602) then return;end local v1603=v38.posOf(v1599);local v1604=(v1603 and CFrame.new(v1603 + Vector3.new(math.random( -(2 + 1),5 -2 ),2 -0 ,math.random( -(588 -(352 + 233)),7 -4 )) ,v1603)) or v1602.CFrame ;local v1605=v1103();task.spawn(function() v38.callRemote("ToolDamageObject",v1599,v1600,v1605,v1604,(v1601 and true) or false );end);end;v38.FUEL={{text="ไม้ฟืน",value="Log"},{text="ถ่าน",value="Coal"},{text="ถังน้ำมันเล็ก",value="Fuel Canister"},{text="ถังน้ำมันใหญ่",value="Oil Barrel"},{text="ไบโอฟูเอล",value="Biofuel"}};v38.FOODS={{text="แครอท",value="Carrot"},{text="เนื้อดิบ",value="Morsel"},{text="เนื้อสุก",value="Cooked Morsel"},{text="สเต็กดิบ",value="Steak"},{text="สเต็กสุก",value="Cooked Steak"},{text="ซี่โครงดิบ",value="Ribs"},{text="ซี่โครงสุก",value="Cooked Ribs"},{text="ปลาแมคเคอเรล",value="Mackerel"},{text="ปลาแซลมอน",value="Salmon"},{text="ข้าวโพด",value="Corn"},{text="ฟักทอง",value="Pumpkin"},{text="เค้ก",value="Cake"},{text="ซุปตุ๋น",value="Stew"},{text="แอปเปิล",value="Apple"},{text="เบอร์รี",value="Berry"},{text="พริก",value="Chili"}};v38.SCRAP={{text="เศษเหล็กทั้งหมด",value={"Bolt","Sheet Metal","Old Radio","Tyre","Broken Fan","Broken Microwave","Washing Machine","Old Car Engine","UFO Scrap","Metal Chair"}},{text="สลักเกลียว",value="Bolt"},{text="แผ่นเหล็ก",value="Sheet Metal"},{text="วิทยุเก่า",value="Old Radio"},{text="ยางรถ",value="Tyre"},{text="พัดลมพัง",value="Broken Fan"},{text="ไมโครเวฟพัง",value="Broken Microwave"},{text="เครื่องซักผ้า",value="Washing Machine"},{text="เครื่องยนต์เก่า",value="Old Car Engine"},{text="เศษยูเอฟโอ",value="UFO Scrap"},{text="เก้าอี้เหล็ก",value="Metal Chair"}};v38.WEAPONS={{text="หอก",value="Spear"},{text="ขวานดี",value="Good Axe"},{text="ขวานแกร่ง",value="Strong Axe"},{text="ปืนไรเฟิล",value="Rifle"},{text="กระสุนไรเฟิล",value="Rifle Ammo"},{text="ปืนลูกโม่",value="Revolver"},{text="กระสุนลูกโม่",value="Revolver Ammo"},{text="ดาบคาตานะ",value="Katana"},{text="เลื่อยยนต์",value="Chainsaw"}};v38.MEDS={{text="ยา/ของรักษาทั้งหมด",value={"Bandage","MedKit"}},{text="ผ้าพันแผล",value="Bandage"},{text="ชุดปฐมพยาบาล",value="MedKit"}};v38.QUEST={{text="กุญแจแดง",value="Red Key"},{text="กุญแจน้ำเงิน",value="Blue Key"},{text="กุญแจทอง",value="Gold Key"},{text="กุญแจเงิน",value="Silver Key"},{text="เพชร",value="Diamond"},{text="กุญแจทั้งหมด",value="~Key"}};v38.SelectedTargetPlayer=nil;v38.SavedWaypointCFrame=nil;v32(v3.Heartbeat:Connect(function() local v1606=0;local v1607;while true do if (v1606==2) then if v34.antiRagdoll then pcall(function() v1607:SetStateEnabled(Enum.HumanoidStateType.FallingDown,false);v1607:SetStateEnabled(Enum.HumanoidStateType.Ragdoll,false);local v2918=v1607:GetState();if ((v2918==Enum.HumanoidStateType.FallingDown) or (v2918==Enum.HumanoidStateType.Ragdoll)) then v1607:ChangeState(Enum.HumanoidStateType.Running);end end);end break;end if (v1606==(0 + 0)) then v1607=v38.getHum();if  not v1607 then return;end v1606=1;end if (v1606==(3 -2)) then if (v34.walk~=(22 -6)) then v1607.WalkSpeed=v34.walk;end if (v34.jump~=50) then local v2802=0;while true do if (v2802==0) then v1607.UseJumpPower=true;v1607.JumpPower=v34.jump;break;end end end v1606=5 -3 ;end end end));v32(v2.JumpRequest:Connect(function() if v34.infJump then local v2252=v38.getHum();if v2252 then v2252:ChangeState(Enum.HumanoidStateType.Jumping);end end end));local function v1113(v1608) local v1609=1947 -(414 + 1533) ;local v1610;local v1611;local v1612;local v1613;local v1614;while true do if (v1609==(3 + 0)) then v1613.FilterDescendantsInstances={v38.getChar()};v1614=v7:Raycast(v1612.Origin,v1612.Direction * (2979 -(888 + 591)) ,v1613);v1609=10 -6 ;end if (v1609==(1 + 3)) then if v1614 then v1611.AssemblyLinearVelocity=Vector3.zero;v1611.CFrame=CFrame.new(v1614.Position + Vector3.new(0,3.5,0 -0 ) );end break;end if (v1609==(1 + 0)) then if  not (v1610 and v1611) then return;end v1612=v1610:ViewportPointToRay(v1608.X,v1608.Y);v1609=2;end if (v1609==(1 + 1)) then v1613=RaycastParams.new();v1613.FilterType=Enum.RaycastFilterType.Exclude;v1609=1 + 2 ;end if (v1609==0) then v1610=v7.CurrentCamera;v1611=v38.getHRP();v1609=1;end end end v32(v2.InputBegan:Connect(function(v1615,v1616) if ( not v1616 and v34.clickTP and  not v37.isWindowOpen) then if (v1615.UserInputType==Enum.UserInputType.Touch) then v1113(v1615.Position);elseif ((v1615.UserInputType==Enum.UserInputType.MouseButton1) and v2:IsKeyDown(Enum.KeyCode.LeftControl)) then v1113(v1615.Position);end end end));local v1114,v1115;v38.stopFly=function() local v1617=0 -0 ;local v1618;while true do if (v1617==(0 -0)) then if v1114 then local v2806=0;while true do if (v2806==0) then pcall(function() v1114:Destroy();end);v1114=nil;break;end end end if v1115 then pcall(function() v1115:Destroy();end);v1115=nil;end v1617=1;end if (v1617==(1679 -(136 + 1542))) then v1618=v38.getHum();if v1618 then v1618.PlatformStand=false;end break;end end end;local function v1117() local v1619,v1620=v38.getHRP(),v38.getHum();if  not (v1619 and v1620) then return;end v38.stopFly();v1114=Instance.new("BodyVelocity");v1114.MaxForce=Vector3.new(2265586541 -1265586541 ,1000000000,992508583 + 7491417 );v1114.Velocity=Vector3.zero;v1114.Parent=v1619;v1115=Instance.new("BodyGyro");v1115.MaxTorque=Vector3.new(1211681201 -211681201 ,1000000000,723702331 + 276297669 );v1115.P=10486 -(68 + 418) ;v1115.CFrame=v1619.CFrame;v1115.Parent=v1619;v1620.PlatformStand=true;end v32(v3.RenderStepped:Connect(function() if (v38.SelectedTargetPlayer and v38.SelectedTargetPlayer.Character) then local v2253=0 -0 ;local v2254;local v2255;local v2256;while true do if (v2253==(1 -0)) then if (v34.spectatePlayer and v2254) then v14.CameraSubject=v2254;end v2256=v38.getHRP();v2253=2 + 0 ;end if (v2253==0) then v2254=v38.SelectedTargetPlayer.Character:FindFirstChildOfClass("Humanoid");v2255=v38.SelectedTargetPlayer.Character:FindFirstChild("HumanoidRootPart");v2253=1093 -(770 + 322) ;end if (v2253==(1 + 1)) then if (v34.followPlayer and v2256 and v2255) then v2256.AssemblyLinearVelocity=Vector3.zero;v2256.CFrame=v2255.CFrame * CFrame.new(0 + 0 ,0.5,1.2000000000000002 + 2 ) ;end break;end end end if  not v34.fly then return;end local v1631,v1632=v38.getHRP(),v38.getHum();if  not (v1631 and v1632) then return;end if  not (v1114 and v1114.Parent) then local v2257=0 -0 ;while true do if (v2257==(0 -0)) then v1117();if  not v1114 then return;end break;end end end local v1633=v7.CurrentCamera;local v1634=v1632.MoveDirection;local v1635=v34.flySpeed * (136 -86) ;local v1636=v1633.CFrame.LookVector;local v1637=Vector3.new(v1636.X,0,v1636.Z);local v1638=Vector3.zero;if ((v1634.Magnitude>0) and (v1637.Magnitude>(0.01 -0))) then local v2258=v1634:Dot(v1637.Unit);local v2259=math.clamp((v1636.Y/v1637.Magnitude) * v2258 * v1635 , -v1635,v1635);v1638=(v1634 * v1635) + Vector3.new(0 + 0 ,v2259,0 -0 ) ;end v1114.Velocity=v1638;v1115.CFrame=v1633.CFrame;end));v32(v3.Stepped:Connect(function() local v1642=0 + 0 ;local v1643;while true do if (v1642==(0 + 0)) then if  not v34.noclip then return;end v1643=v38.getChar();v1642=1 + 0 ;end if (v1642==(3 -2)) then if v1643 then for v2919,v2920 in ipairs(v1643:GetDescendants()) do if (v2920:IsA("BasePart") and v2920.CanCollide) then v2920.CanCollide=false;end end end break;end end end));v38.lightOrig={Brightness=v4.Brightness,Ambient=v4.Ambient,OutdoorAmbient=v4.OutdoorAmbient,GlobalShadows=v4.GlobalShadows,FogEnd=v4.FogEnd,FogStart=v4.FogStart,ClockTime=v4.ClockTime};local v1119={};v38.restoreFog=function() v4.FogEnd=v38.lightOrig.FogEnd;v4.FogStart=v38.lightOrig.FogStart;for v1952,v1953 in pairs(v1119) do if v1952.Parent then local v2438=0;while true do if (v2438==(0 -0)) then v1952.Density=v1953.Density;v1952.Haze=v1953.Haze;break;end end end end end;v38.restoreBright=function() v4.Brightness=v38.lightOrig.Brightness;v4.Ambient=v38.lightOrig.Ambient;v4.OutdoorAmbient=v38.lightOrig.OutdoorAmbient;v4.GlobalShadows=v38.lightOrig.GlobalShadows;end;task.spawn(function() while v30 do task.wait(0.5 + 0 );pcall(function() if v34.noFog then local v2588=0 -0 ;while true do if (v2588==(3 -2)) then for v3054,v3055 in ipairs(v4:GetChildren()) do if v3055:IsA("Atmosphere") then local v3122=0 + 0 ;while true do if ((4 -3)==v3122) then v3055.Haze=831 -(762 + 69) ;break;end if ((0 -0)==v3122) then if  not v1119[v3055] then v1119[v3055]={Density=v3055.Density,Haze=v3055.Haze};end v3055.Density=0 + 0 ;v3122=1;end end end end break;end if (0==v2588) then v4.FogEnd=647421472 + 352578528 ;v4.FogStart=2262696262 -1262696262 ;v2588=1 + 0 ;end end end if v34.bright then v4.Brightness=3;v4.GlobalShadows=false;v4.Ambient=Color3.fromRGB(170,170,3 + 167 );v4.OutdoorAmbient=Color3.fromRGB(662 -492 ,170,170);end if v34.dayLock then v4.ClockTime=14;end end);end end);local function v1122(v1656,v1657) if  not v1656 then return nil;end local v1658=v1656:GetChildren();for v1954,v1955 in ipairs(v1657) do local v1956=v1955:lower();for v2260,v2261 in ipairs(v1658) do if ((v2261.Name:lower()==v1956) and  not v2261.Name:lower():find("rotten",158 -(8 + 149) ,true)) then return v2261;end end end for v1957,v1958 in ipairs(v1657) do local v1959=1320 -(1199 + 121) ;local v1960;while true do if ((0 -0)==v1959) then v1960=v1958:lower();for v2808,v2809 in ipairs(v1658) do if (v2809.Name:lower():find(v1960,1,true) and  not v2809.Name:lower():find("rotten",2 -1 ,true)) then return v2809;end end break;end end end return nil;end local v1123={"Santa Sack","Giant Sack","Infernal Sack","Good Sack","Old Sack"};local function v1124(v1659) if  not (v1659 and v1659.Parent) then return false;end v38.callRemote("EquipItemHandle","FireAllClients",v1659);local v1660=v38.callRemote("RequestConsumeItem",v1659);if v1660 then local v2262=0;while true do if ((0 -0)==v2262) then task.wait(0.06 + 0 );if  not v1659.Parent then return true;end break;end end end local v1661=v38.getChar();if (v1659:IsA("Tool") or (v1661 and (v1659.Parent==v1661))) then local v2263=0 -0 ;while true do if (v2263==2) then return true;end if ((1 + 0)==v2263) then pcall(function() if v1659:IsA("Tool") then v1659:Activate();end end);v38.callRemote("RequestConsumeItem",v1659);v2263=2;end if ((469 -(304 + 165))==v2263) then v38.equip(v1659);task.wait(0.08 + 0 );v2263=161 -(54 + 106) ;end end end return (v1660 and true) or false ;end local function v1125(v1662) local v1663=v38.inventoryFolder();local v1664=v1122(v1663,v1662);if v1664 then return v1124(v1664);end local v1665=v38.getChar();local v1666=v1122(v1665,v1662);if v1666 then return v1124(v1666);end local v1667=v12:FindFirstChildOfClass("Backpack");local v1668=v1122(v1667,v1662);if v1668 then return v1124(v1668);end local v1669=v12:FindFirstChild("ItemBag");local v1670=v1122(v1669,v1662);if v1670 then local v2264=0;local v2265;while true do if (v2264==0) then if (v1124(v1670) and  not v1670.Parent) then return true;end v2265=v38.findTool(v1123,false);v2264=1970 -(1618 + 351) ;end if (v2264==1) then if v2265 then local v2974=v1670.Name;v38.callRemote("RequestBagDropItem",v2265,v1670);local v2975=os.clock();local v2976=nil;while v30 and ((os.clock() -v2975)<0.45)  do v2976=v1122(v38.itemsFolder(),{v2974});if v2976 then break;end task.wait(1016.04 -(10 + 1006) );end if v2976 then return v1124(v2976);end end return true;end end end local v1671=v38.getHRP();if v1671 then for v2439,v2440 in ipairs(v1662) do if  not tostring(v2440):lower():find("rotten",1 + 0 ,true) then local v2810=0 + 0 ;local v2811;while true do if (v2810==(0 -0)) then v2811=v38.findItems(v2440);if ( #v2811>0) then table.sort(v2811,function(v3151,v3152) return v38.dist(v38.posOf(v3151) or v1671.Position ,v1671.Position)<v38.dist(v38.posOf(v3152) or v1671.Position ,v1671.Position) ;end);local v3123=v2811[1];if (v3123 and v3123.Parent) then local v3173=1033 -(912 + 121) ;while true do if (v3173==(0 + 0)) then if (v38.dist(v38.posOf(v3123) or v1671.Position ,v1671.Position)>(1299 -(1140 + 149))) then v38.moveItem(v3123,v1671.CFrame * CFrame.new(0,0.5, -(2.5 + 0)) );task.wait(0.06 -0 );end v38.callRemote("RequestConsumeItem",v3123);v3173=1 + 0 ;end if (v3173==(3 -2)) then task.wait(0.06);if v3123.Parent then local v3238=0 -0 ;local v3239;while true do if (v3238==0) then v38.callRemote("RequestHotbarItem",v3123);task.wait(0.08);v3238=1 + 0 ;end if (v3238==(3 -2)) then v3239=v1122(v1663,{v3123.Name});if v3239 then v1124(v3239);end break;end end end v3173=113 -(61 + 50) ;end if (v3173==(1 + 1)) then return true;end end end end break;end end end end end return false;end v38.healWarned=false;local v1127=0 -0 ;v38.healTick=function() local v1672=v38.getHum();if ( not v1672 or (v1672.Health<=(0 -0)) or (v1672.MaxHealth<=0)) then return;end local v1673=(v1672.Health/v1672.MaxHealth) * (40 + 60) ;if (v1673>v34.healPct) then local v2266=1460 -(1295 + 165) ;while true do if (v2266==(0 + 0)) then v38.healWarned=false;return;end end end if ((os.clock() -v1127)<(0.45 + 0)) then return;end v1127=os.clock();if v1125({"MedKit","Medkit","Bandage"}) then v38.healWarned=false;elseif  not v38.healWarned then local v2594=1282 -(546 + 736) ;while true do if (v2594==(1937 -(1834 + 103))) then v38.healWarned=true;v37.notify("ไม่พบผ้าพันแผล/ชุดปฐมพยาบาล (ในตัว/ถุง/พื้น)");break;end end end end;v38.hungerWarned=false;local function v1130(v1674,v1675) local v1676=0 + 0 ;while true do if (1==v1676) then if ((v1674>(0 -0)) and (v1674<=1.001)) then return math.clamp(v1674 * 100 ,1766 -(1536 + 230) ,591 -(128 + 363) );end return math.clamp(v1674,0 + 0 ,248 -148 );end if (v1676==(0 + 0)) then if (type(v1674)~="number") then return nil;end if ((type(v1675)=="number") and (v1675>0)) then return math.clamp((v1674/v1675) * 100 ,0,100);end v1676=1;end end end local v1131=nil;local function v1132() local v1677=0 -0 ;local v1678;local v1679;local v1680;while true do if ((8 -5)==v1677) then if v1680 then for v2925,v2926 in ipairs(v1680:GetDescendants()) do local v2927=0;local v2928;local v2929;while true do if (v2927==1) then if (v2928:find("hunger",1,true) or v2929:find("hunger",1,true) or v2928:find("stomach",2 -1 ,true)) then if v2926:IsA("TextLabel") then local v3205,v3206=v2926.Text:match("(%d+%.?%d*)%s*/%s*(%d+%.?%d*)");if (v3205 and v3206 and tonumber(v3206) and (tonumber(v3206)>0)) then local v3217=0 + 0 ;while true do if (v3217==(1009 -(615 + 394))) then v1131=v2926;return v1130(tonumber(v3205),tonumber(v3206));end end end local v3207=v2926.Text:match("(%d+%.?%d*)%s*%%");if v3207 then v1131=v2926;return math.clamp(tonumber(v3207),0,91 + 9 );end elseif ((v2926:IsA("Frame") or v2926:IsA("ImageLabel")) and (v2928:find("fill",1 + 0 ,true) or v2928:find("bar",2 -1 ,true) or v2928:find("progress",4 -3 ,true) or v2929:find("hunger",652 -(59 + 592) ,true))) then local v3218=0;local v3219;while true do if (v3218==0) then v3219=v2926.Size.X.Scale;if ((v3219>=0) and (v3219<=1.05) and (v2926.AbsoluteSize.X>(8 -4))) then local v3243=0;while true do if (v3243==0) then v1131=v2926;return math.clamp(v3219 * (184 -84) ,0,71 + 29 );end end end break;end end end end break;end if (v2927==(171 -(70 + 101))) then v2928=v2926.Name:lower();v2929=(v2926.Parent and v2926.Parent.Name:lower()) or "" ;v2927=2 -1 ;end end end end return nil;end if (v1677==(2 + 0)) then if (v1131 and v1131.Parent) then if v1131:IsA("TextLabel") then local v2978=0 -0 ;local v2979;local v2980;local v2981;while true do if (v2978==1) then v2981=v1131.Text:match("(%d+%.?%d*)%s*%%");if v2981 then return math.clamp(tonumber(v2981),241 -(123 + 118) ,25 + 75 );end break;end if (v2978==0) then v2979,v2980=v1131.Text:match("(%d+%.?%d*)%s*/%s*(%d+%.?%d*)");if (v2979 and v2980 and tonumber(v2980) and (tonumber(v2980)>(0 + 0))) then return v1130(tonumber(v2979),tonumber(v2980));end v2978=1400 -(653 + 746) ;end end elseif v1131:IsA("GuiObject") then local v3085=v1131.Size.X.Scale;if ((v3085>=0) and (v3085<=(1.05 -0))) then return math.clamp(v3085 * (144 -44) ,0 -0 ,100);end end end v1680=v12:FindFirstChild("PlayerGui");v1677=3;end if (0==v1677) then v1678=v38.getChar();v1679=v38.getHum();v1677=1 + 0 ;end if (v1677==(1 + 0)) then for v2595,v2596 in ipairs({v12,v1678,v1679}) do if v2596 then for v2982,v2983 in ipairs({"Hunger","Food","Saturation","Stomach"}) do local v2984=v2596:GetAttribute(v2983);if (type(v2984)=="number") then return v1130(v2984,v2596:GetAttribute("Max"   .. v2983 ));end end end end for v2597,v2598 in ipairs({v12,v1678}) do if v2598 then for v2985,v2986 in ipairs(v2598:GetDescendants()) do if (v2986:IsA("NumberValue") or v2986:IsA("IntValue")) then local v3086=v2986.Name:lower();if (v3086:find("hunger",1 -0 ,true) or (v3086=="food")) then return v1130(v2986.Value,100);end end end end end v1677=2;end end end local v1133={"Cooked Steak","Cooked Ribs","Stew","Cake","Cooked Morsel","Cooked Mackerel","Cooked Salmon","Pumpkin","Carrot","Corn","Apple","Berry","Chili","Steak","Ribs","Morsel","Mackerel","Salmon"};local v1134=0;v38.eatTick=function() local v1681=v1132();if v1681 then if ((v1681<=v34.eatPct) and ((os.clock() -v1134)>=(2 -1))) then if v1125((v34.foodChoice and {v34.foodChoice}) or v1133 ) then v1134=os.clock();end end return;end if ((os.clock() -v1134)>=(3 + 3)) then if v1125((v34.foodChoice and {v34.foodChoice}) or v1133 ) then v1134=os.clock();end end end;local v1136=0;v38.noHungerTick=function() local v1682=0 + 0 ;local v1683;while true do if (v1682==1) then v1683=v1132();if v1683 then if ((v1683<90) and ((os.clock() -v1136)>=(1 + 0))) then if v1125((v34.foodChoice and {v34.foodChoice}) or v1133 ) then v1136=os.clock();end end elseif ((os.clock() -v1136)>=(2 + 2)) then if v1125((v34.foodChoice and {v34.foodChoice}) or v1133 ) then v1136=os.clock();end end break;end if (v1682==(0 -0)) then if  not v34.noHunger then return;end pcall(function() local v2599=0;local v2600;while true do if (v2599==0) then v2600=v38.getChar();for v3056,v3057 in ipairs({v12,v2600}) do if v3057 then for v3153,v3154 in ipairs({"Hunger","Food","Saturation","Stomach"}) do local v3155=0 + 0 ;local v3156;while true do if (v3155==0) then v3156=v3057:GetAttribute(v3154);if (type(v3156)=="number") then local v3235=721 -(496 + 225) ;local v3236;while true do if ((0 -0)==v3235) then v3236=v3057:GetAttribute("Max"   .. v3154 );v3057:SetAttribute(v3154,((type(v3236)=="number") and v3236) or ((v3156<=(4 -3)) and 1) or 100 );break;end end end break;end end end for v3157,v3158 in ipairs(v3057:GetDescendants()) do if ((v3158:IsA("NumberValue") or v3158:IsA("IntValue")) and v3158.Name:lower():find("hunger",1,true)) then v3158.Value=1758 -(256 + 1402) ;end end end end break;end end end);v1682=1900 -(30 + 1869) ;end end end;end local function v106(v1138) return (v1138.Name:lower():find("webbed",1370 -(213 + 1156) ,true)~=nil) or (v1138:GetAttribute("Infected")==true) ;end local v107={};do v38.WEAPONS={"Admin Axe","Woodsman's Axe","Strong Axe","Good Axe","Old Axe","Corrupted Axe","Ice Axe","Chainsaw","Trident","Poison Spear","Infernal Sword","Cultist King Mace","Spear","Katana","Laser Sword","Ice Sword","Morningstar","Scythe"};local v1140=10;local v1141,v1142,v1143,v1144={},{},{},838 -(669 + 169) ;v38.weaponWarned=false;local function v1146() local v1684=0;local v1685;local v1686;local v1687;while true do if ((3 -2)==v1684) then for v2601,v2602 in ipairs(v38.WEAPONS) do for v2813,v2814 in ipairs(v1687) do if ( not v1686[v2814] and (v2814.Name:lower()==v2602:lower())) then v1686[v2814]=true;v1685[ #v1685 + 1 ]=v2814;end end end if ( #v1685==0) then for v2930,v2931 in ipairs(v1687) do local v2932=0 -0 ;local v2933;while true do if (v2932==0) then v2933=v2931.Name:lower();if ( not v1686[v2931] and (v2933:find("axe",1 + 0 ,true) or v2933:find("chainsaw",1,true) or v2933:find("sword",1 + 0 ,true) or v2933:find("spear",766 -(181 + 584) ,true))) then v1686[v2931]=true;v1685[ #v1685 + (1396 -(665 + 730)) ]=v2931;end break;end end end end v1684=5 -3 ;end if (v1684==(3 -1)) then return v1685;end if (v1684==(1350 -(540 + 810))) then v1685,v1686={},{};v1687=v38.allTools();v1684=3 -2 ;end end end local function v1147(v1688) local v1689=0 -0 ;local v1690;while true do if (v1689==0) then v1690=v1688 and v1688:FindFirstChild("Owner") ;return (v1690 and v1690.Value) or v12.UserId ;end end end local function v1148(v1691) local v1692=0;while true do if (v1692==(1 + 0)) then v38.equip(v1691);return true;end if (v1692==(203 -(166 + 37))) then if  not v1691 then return false;end v38.callRemote("EquipItemHandle","FireAllClients",v1691);v1692=1882 -(22 + 1859) ;end end end local function v1149(v1693,v1694,v1695,v1696) if  not (v1693 and v1693.Parent and v1694) then return false;end local v1697=v38.getRemote("ToolDamageObject");if  not v1697 then return false;end local v1698=v38.getHRP();local v1699=v1693:GetPivot();local v1700=(v1698 and (v38.dist(v1698.Position,v1699.Position)<=35) and v1698.CFrame) or CFrame.new(v1699.Position + Vector3.new(math.random( -(1776 -(843 + 929)),4),2,math.random( -(266 -(30 + 232)),11 -7 )) ,v1699.Position) ;local v1701=pcall(function() if v1697:IsA("RemoteFunction") then return v1697:InvokeServer(v1693,v1694,tostring(v1695)   .. "_"   .. tostring(v1696) ,v1700);else local v2441=777 -(55 + 722) ;while true do if (v2441==(0 -0)) then v1697:FireServer(v1693,v1694,tostring(v1695)   .. "_"   .. tostring(v1696) ,v1700);return true;end end end end);return v1701;end local function v1150(v1702) local v1703=0;local v1704;local v1705;while true do if (v1703==(1675 -(78 + 1597))) then v1704,v1705=v1702:GetAttribute("Health"),v1702:GetAttribute("MaxHealth");if (v1704==nil) then local v2815=0 + 0 ;local v2816;while true do if ((0 + 0)==v2815) then v2816=v1702:FindFirstChildOfClass("Humanoid");if v2816 then v1704,v1705=v2816.Health,v2816.MaxHealth;end break;end end end v1703=1;end if (v1703==(1 + 0)) then return v1704,v1705;end end end local function v1151(v1706) if  not (v1706 and v1706.Parent and v1706:IsA("Model")) then return false;end local v1707=v1706.Name:lower();if (v1707:find("spider",550 -(305 + 244) ,true) or v1707:find("sapling",1,true) or v1707:find("acorn",1,true) or v1707:find("house",1 + 0 ,true) or v1707:find("stump",1,true) or v1707:find("log",1,true)) then return false;end if  not (v1707:find("tree",106 -(95 + 10) ,true) or v1707:find("pine",1 + 0 ,true) or v1707:find("oak",3 -2 ,true) or v1707:find("birch",1 -0 ,true) or v1707:find("spruce",763 -(592 + 170) ,true)) then return false;end if  not v1706:FindFirstChildWhichIsA("BasePart",true) then return false;end return true;end local function v1152(v1708,v1709) local v1710=0 -0 ;while true do if (v1710==(0 -0)) then if  not v1151(v1708) then return false;end if  not v1709 then if v106(v1708) then if  not v34.chopInfected then return false;end elseif  not v34.autoChop then return false;end end v1710=1 + 0 ;end if (v1710==(1 + 0)) then return true;end end end local function v1153(v1711) local v1712=0;local v1713;local v1714;local v1715;while true do if (v1712==0) then v1713,v1714={},{};v1715=nil;v1712=2 -1 ;end if (v1712==1) then function v1715(v2603) if  not v2603 then return;end for v2817,v2818 in ipairs(v2603:GetDescendants()) do if ( not v1714[v2818] and v2818.Parent and v1152(v2818,v1711)) then v1714[v2818]=true;local v2990=v1150(v2818);if ((v2990==nil) or ((type(v2990)=="number") and (v2990>(0 + 0)))) then v1713[ #v1713 + (1 -0) ]=v2818;end end end end v1715(v38.mapFolder());v1712=2;end if (v1712==(509 -(353 + 154))) then v1715(v7:FindFirstChild("Structures"));return v1713;end end end local v1154={};local function v1155(v1716) if v1154[v1716] then return v1154[v1716];end local v1717=(v1716:IsA("BasePart") and v1716) or v1716:FindFirstChildWhichIsA("BasePart",true) ;if  not v1717 then return nil;end local v1718=Instance.new("Highlight");v1718.FillColor=Color3.fromRGB(95 -23 ,316 -84 ,134);v1718.OutlineColor=Color3.fromRGB(255,176 + 79 ,255);v1718.FillTransparency=0.35 + 0 ;v1718.OutlineTransparency=0 + 0 ;v1718.DepthMode=Enum.HighlightDepthMode.AlwaysOnTop;v1718.Parent=v1716;local v1726=Instance.new("BillboardGui");v1726.Adornee=v1717;v1726.Size=UDim2.new(0,260 -80 ,0,105 -49 );v1726.StudsOffset=Vector3.new(0 -0 ,96 -(7 + 79) ,0);v1726.AlwaysOnTop=true;v1726.LightInfluence=0 + 0 ;v1726.Parent=v1716;local v1733=Instance.new("TextLabel");v1733.Size=UDim2.new(182 -(24 + 157) ,0 -0 ,0.35,0);v1733.BackgroundTransparency=1;v1733.TextColor3=Color3.new(1,2 -1 ,1 + 0 );v1733.TextStrokeTransparency=0 -0 ;v1733.Font=Enum.Font.GothamBold;v1733.TextSize=394 -(262 + 118) ;v1733.Text=v1716.Name;v1733.Parent=v1726;local v1744=Instance.new("Frame");v1744.Size=UDim2.new(0.9,0,0.24,1083 -(1038 + 45) );v1744.Position=UDim2.new(0.05 -0 ,230 -(19 + 211) ,113.38 -(88 + 25) ,0);v1744.BackgroundColor3=Color3.new(0.15,0.15,0.15 -0 );v1744.BorderSizePixel=1;v1744.BorderColor3=Color3.new(1 + 0 ,1 + 0 ,1);v1744.Parent=v1726;local v1751=Instance.new("Frame");v1751.Size=UDim2.new(1,1036 -(1007 + 29) ,1,0);v1751.BackgroundColor3=Color3.fromRGB(20 + 52 ,566 -334 ,633 -499 );v1751.BorderSizePixel=0 + 0 ;v1751.Parent=v1744;local v1756=Instance.new("TextLabel");v1756.Size=UDim2.new(1,811 -(340 + 471) ,0.32,0 -0 );v1756.Position=UDim2.new(589 -(276 + 313) ,0,0.68 -0 ,0 + 0 );v1756.BackgroundTransparency=1;v1756.TextColor3=Color3.new(1,1 + 0 ,1);v1756.TextStrokeTransparency=0 + 0 ;v1756.Font=Enum.Font.Gotham;v1756.TextSize=1984 -(495 + 1477) ;v1756.Parent=v1726;v1154[v1716]={hl=v1718,bb=v1726,bar=v1751,txt=v1756};return v1154[v1716];end local function v1156(v1767,v1768,v1769) local v1770=0;local v1771;local v1772;while true do if (v1770==(5 -3)) then v1767.bar.Size=UDim2.new(v1771,0,1,0 + 0 );v1767.bar.BackgroundColor3=v1772;v1770=3;end if (v1770==(403 -(342 + 61))) then if  not (v1767 and v1767.bar and v1767.bar.Parent) then return;end v1769=(v1769 and (v1769>0) and v1769) or 50 ;v1770=1 + 0 ;end if (v1770==3) then v1767.hl.FillColor=v1772;v1767.txt.Text=string.format("%d / %d (%d%%)",math.floor(v1768),math.floor(v1769),math.floor(v1771 * 100 ));break;end if (v1770==1) then v1771=math.clamp(v1768/v1769 ,165 -(4 + 161) ,1 + 0 );v1772=Color3.fromHSV(math.clamp(v1771 * (0.33 -0) ,0 -0 ,497.33 -(322 + 175) ),564 -(173 + 390) ,1 + 0 );v1770=316 -(203 + 111) ;end end end local function v1157(v1773) local v1774=v1154[v1773];if  not v1774 then return;end v1154[v1773]=nil;pcall(function() v1774.hl:Destroy();end);pcall(function() v1774.bb:Destroy();end);end local function v1158() for v1961 in pairs(v1154) do v1157(v1961);end end local function v1159(v1776) local v1777,v1778=v38.posOf(v1776),v38.getHRP();return (v1777~=nil) and (v1778~=nil) and (v38.dist(v1777,v1778.Position)<=math.max(v34.chopDist,3 + 42 )) ;end local function v1160(v1779) local v1780=0 + 0 ;local v1781;local v1782;while true do if (v1780==0) then v1781,v1782=v38.getHRP(),v38.posOf(v1779);if (v1781 and v1782) then v1781.AssemblyLinearVelocity=Vector3.zero;v1781.CFrame=CFrame.new(v1782 + Vector3.new(0 -0 ,6 + 0 ,5) ,v1782);end break;end end end local function v1161() return v34.autoChop or v34.chopInfected ;end local function v1162(v1783,v1784,v1785) v1143[v1783]=true;v1144=v1144 + (707 -(57 + 649)) ;local v1787=v1785;local v1788=v1784[v1787];local v1789,v1790=pcall(function() local v1962=384 -(328 + 56) ;local v1963;local v1964;local v1965;local v1966;local v1967;local v1968;local v1969;while true do if (v1962==2) then v1968=0;if  not v1148(v1788) then return;end v1962=1 + 2 ;end if (v1962==(515 -(433 + 79))) then v1969=1;while v30 and v1161() and v1783.Parent and (v1969<=v34.chopMaxHits)  do local v2822,v2823=v1150(v1783);if (type(v2822)=="number") then if (v2822<=(0 + 0)) then break;end v1156(v1964,v2822,v2823 or v1966 or (41 + 9) );if ((v1967~=nil) and (v2822>=v1967)) then v1968=v1968 + (3 -2) ;else v1968=0 -0 ;end v1967=v2822;else v1156(v1964,v1966 or 50 ,v1966 or (37 + 13) );v1968=v1968 + 1 ;end if (v1968>=(6 + 0)) then v1142[v1783]=os.clock() + (1051 -(562 + 474)) ;break;end if v34.chopTP then if  not v1159(v1783) then local v3088=0;while true do if (v3088==0) then v1160(v1783);task.wait(0.18 -0 );break;end end end elseif  not v1159(v1783) then break;end if  not v1149(v1783,v1788,v1969,v1963) then local v2992=0 -0 ;while true do if (v2992==0) then v1787=(v1787% #v1784) + 1 ;v1788=v1784[v1787];v2992=906 -(76 + 829) ;end if (v2992==(1674 -(1506 + 167))) then if v1788 then local v3174=0;while true do if (v3174==(0 -0)) then v1963=v1147(v1788);v1148(v1788);break;end end end break;end end end v1969=v1969 + (267 -(58 + 208)) ;task.wait(0.03 + 0 );end break;end if ((1 + 0)==v1962) then v1965,v1966=v1150(v1783);v1967=v1965;v1962=2;end if (v1962==0) then v1963=v1147(v1788);v1964=v1155(v1783);v1962=1 + 0 ;end end end);if  not v1789 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v1790) );end v1157(v1783);v1143[v1783]=nil;v1144=v1144-(3 -2) ;end local function v1163() local v1791=337 -(258 + 79) ;local v1792;local v1793;local v1794;local v1795;local v1796;local v1797;while true do if (v1791==3) then for v2604,v2605 in ipairs(v1794) do if (v2605.Parent and  not v1143[v2605] and ((v1142[v2605] or (0 + 0))<v1795)) then local v2934=v38.posOf(v2605);if v2934 then local v3058=0 -0 ;local v3059;while true do if (v3058==(1470 -(1219 + 251))) then v3059=v38.dist(v2934,v1792.Position);if (v34.chopTP or (v3059<=v34.chopDist)) then v1796[ #v1796 + 1 ]={t=v2605,d=v3059};end break;end end end end end table.sort(v1796,function(v2606,v2607) return v2606.d<v2607.d ;end);v1791=4;end if (v1791==(1671 -(1231 + 440))) then v1792=v38.getHRP();if  not v1792 then return;end v1791=59 -(34 + 24) ;end if (v1791==2) then v1794,v1795=v1153(false),os.clock();v1796={};v1791=3;end if (v1791==1) then v1793=v1146();if ( #v1793==(0 + 0)) then local v2824=0;while true do if (v2824==(0 -0)) then if  not v38.weaponWarned then local v3127=0 + 0 ;while true do if (v3127==(0 -0)) then v38.weaponWarned=true;v37.notify("ไม่พบขวาน/อาวุธในช่องเก็บของ");break;end end end return;end end end v1791=6 -4 ;end if (v1791==4) then v1797=2 -1 ;for v2608,v2609 in ipairs(v1796) do if ( not (v30 and v1161()) or (v1144>=v1140)) then break;end local v2610=v1797;v1797=(v1797% #v1793) + (3 -2) ;task.spawn(v1162,v2609.t,v1793,v2610);task.wait(0.06 -0 );end break;end end end local v1164=false;v107.ensureLoop=function() if v1164 then return;end v1164=true;v38.weaponWarned=false;task.spawn(function() while v30 and v1161()  do local v2268=1589 -(877 + 712) ;local v2269;local v2270;while true do if (v2268==0) then v2269,v2270=pcall(v1163);if  not v2269 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v2270) );end v2268=1;end if (v2268==(1 + 0)) then task.wait(754.35 -(242 + 512) );break;end end end v1164=false;end);end;v107.refresh=function() v1141=v1153(true);end;v107.count=function() return  #v1141;end;v107.reset=function() v1142={};end;v107.nearest=function() local v1799=v38.getHRP();if  not v1799 then return nil;end local v1800,v1801;for v1970,v1971 in ipairs(v1141) do if v1971.Parent then local v2446=v38.posOf(v1971);if v2446 then local v2825=0;local v2826;while true do if (v2825==0) then v2826=v38.dist(v2446,v1799.Position);if ( not v1801 or (v2826<v1801)) then v1800,v1801=v1971,v2826;end break;end end end end end return v1800;end;local v1170,v1171=nil,false;local function v1172() local v1802=0 -0 ;local v1803;while true do if ((628 -(92 + 535))==v1802) then if v1803 then pcall(function() v1803:SetStateEnabled(Enum.HumanoidStateType.FallingDown,true);v1803:SetStateEnabled(Enum.HumanoidStateType.Freefall,true);end);end break;end if (v1802==0) then if v1170 then local v2827=0 + 0 ;while true do if (v2827==0) then pcall(function() v1170:Destroy();end);v1170=nil;break;end end end v1803=v38.getHum();v1802=1;end end end v32(v3.Stepped:Connect(function() local v1804=0 -0 ;local v1805;local v1806;local v1807;local v1808;local v1809;while true do if (v1804==(1 + 1)) then v1808:SetStateEnabled(Enum.HumanoidStateType.Freefall,false);v1809=v1808:GetState();if ((v1809==Enum.HumanoidStateType.FallingDown) or (v1809==Enum.HumanoidStateType.Freefall)) then v1808:ChangeState(Enum.HumanoidStateType.Running);end break;end if (v1804==0) then v1805=v34.explore or v34.autoLoadMap or (v34.chopTP and v1161()) ;if  not v1805 then if v1171 then v1171=false;v1172();end return;end v1171=true;v1806,v1807,v1808=v38.getChar(),v38.getHRP(),v38.getHum();v1804=1;end if (v1804==(3 -2)) then if  not (v1806 and v1807 and v1808) then return;end if  not (v1170 and v1170.Parent) then v1170=Instance.new("BodyVelocity");v1170.Name="BodyClip";v1170.MaxForce=Vector3.new(98048 + 1952 ,69240 + 30760 ,100000);v1170.Velocity=Vector3.zero;v1170.Parent=v1807;end for v2611,v2612 in ipairs(v1806:GetDescendants()) do if v2612:IsA("BasePart") then v2612.CanCollide=false;end end v1808:SetStateEnabled(Enum.HumanoidStateType.FallingDown,false);v1804=1 + 1 ;end end end));local v1173={radius=19 -9 ,radiusStep=45 -15 ,angleStep=1815 -(1476 + 309) ,linearSpeed=1684 -(299 + 985) ,height=36 + 114 ,offset=98 -68 };local v1174,v1175=nil,false;local function v1176() local v1810=v38.mapFolder();local v1811=v1810 and v1810:FindFirstChild("Campground") ;local v1812=v1811 and v1811:FindFirstChild("MainFire") ;local v1813=v1812 and v1812:FindFirstChild("Center") ;if (v1813 and v1813:IsA("BasePart")) then return v1813.Position;end return v38.firePos() or Vector3.zero ;end v107.isExploring=function() return v1175;end;v107.startExplore=function(v1814,v1815,v1816) local v1817=0;local v1818;while true do if (v1817==(93 -(86 + 7))) then v1814=v1814 or "explore" ;if v1175 then return false;end v1817=4 -3 ;end if (v1817==(1 + 1)) then task.spawn(function() local v2613,v2614=v1173.radius,false;while v30 and v34[v1814]  do for v2936=0,(1240 -(672 + 208)) -v1173.angleStep ,v1173.angleStep do if  not (v30 and v34[v1814]) then break;end local v2937=v38.getHRP();if  not v2937 then task.wait(0.5);else local v3060=0 + 0 ;local v3061;local v3062;local v3063;while true do if (v3060==(132 -(14 + 118))) then v3061=math.rad(v2936);v3062=Vector3.new(v1818.X + (math.cos(v3061) * v2613) ,v1173.height,v1818.Z + (math.sin(v3061) * v2613) );v3060=446 -(339 + 106) ;end if (2==v3060) then v1174:Play();v1174.Completed:Wait();v3060=3 + 0 ;end if (v3060==(1 + 0)) then v3063=math.max((v2613 * math.rad(v1173.angleStep))/v1173.linearSpeed ,1395.02 -(440 + 955) );v1174=v1:Create(v2937,TweenInfo.new(v3063,Enum.EasingStyle.Linear,Enum.EasingDirection.InOut),{CFrame=CFrame.new(v3062)});v3060=2 + 0 ;end if (v3060==(4 -1)) then v1174=nil;break;end end end end v2613=v2613 + v1173.radiusStep ;if (v2613>v34.exploreMax) then if v1815 then v2614=true;break;end v2613=v1173.radius;end end v1175=false;if (v2614 and v30) then v107.stopExplore(v1814);v37.notify(v1816 or "โหลดแมพครบแล้ว" );end end);return true;end if (v1817==(1 + 0)) then v1175=true;v1818=v1176();v1817=2;end end end;v107.stopExplore=function(v1819) v34[v1819 or "explore" ]=false;if v1174 then local v2271=0;while true do if (v2271==0) then pcall(function() v1174:Cancel();end);v1174=nil;break;end end end local v1821=v38.getHRP();if v1821 then v1821.CFrame=CFrame.new(v1176() + Vector3.new(0,v1173.offset,0) );end end;v107.cleanup=function() if v1174 then local v2273=0 -0 ;while true do if (v2273==(0 + 0)) then pcall(function() v1174:Cancel();end);v1174=nil;break;end end end v1158();v1172();end;end local v108={"Morsel","Steak","Ribs","Mackerel","Salmon"};v38.cookTick=function() local v1181,v1182=v38.getFire(),v38.firePos();if  not v1182 then return;end local v1183=v38.fireTouchPart();local v1184=0 -0 ;for v1822,v1823 in ipairs(v38.findItems(v108)) do local v1824=v38.posOf(v1823);if (v1824 and (v38.dist(v1824,v1182)>(1978.5 -(1181 + 793)))) then local v2274=CFrame.new(v1182 + Vector3.new(v38.rnd(0.6),0.5 + 0 ,v38.rnd(307.6 -(105 + 202) )) );v38.moveItem(v1823,v2274,v1183);if v1181 then v38.callRemote("RequestCookItem",v1181,v1823);end v38.callRemote("RequestCookItem",v1823);v1184=v1184 + 1 ;if (v1184>=5) then break;end task.wait(0.08 + 0 );end end end;local function v110(v1185,v1186) local v1187=v38.getHRP();if  not v1187 then return;end table.sort(v1185,function(v1825,v1826) return v38.dist(v38.posOf(v1825) or Vector3.zero ,v1187.Position)<v38.dist(v38.posOf(v1826) or Vector3.zero ,v1187.Position) ;end);local v1188=0;for v1827,v1828 in ipairs(v1185) do local v1829=v38.posOf(v1828);if v1829 then if (v38.dist(v1829,v1187.Position)>(845 -(352 + 458))) then v1187.CFrame=CFrame.new(v1829 + Vector3.new(0 -0 ,9 -5 ,0) );task.wait(0.12);end v38.callRemote(v1186,v1828);v1188=v1188 + 1 + 0 ;if (v1188>=(17 -11)) then break;end task.wait(0.08);end end end v38.coinTick=function() v110(v38.findItems("~Coin"),"RequestCollectCoints");end;v38.flowerTick=function() local v1189,v1190={},v38.mapFolder();local v1191=v1190 and v1190:FindFirstChild("Foliage") ;if v1191 then for v2275,v2276 in ipairs(v1191:GetChildren()) do if v2276.Name:find("Flower") then v1189[ #v1189 + (950 -(438 + 511)) ]=v2276;end end end v110(v1189,"RequestPickFlower");end;v32(v11.PromptButtonHoldBegan:Connect(function(v1192) if (v34.instantInteract and v1192) then pcall(function() v1192.HoldDuration=1383 -(1262 + 121) ;if (type(fireproximityprompt)=="function") then fireproximityprompt(v1192);end end);end end));local v113={"Brutal BattleAxe","Laser Sword","Infernal Sword","Katana","Ice Sword","Morningstar","Bee Stinger Spear","Poison Spear","Spear","Shadow Dagger","Kunai","Admin Axe","Woodsman's Axe","Strong Axe","Good Axe","Old Axe","Corrupted Axe","Ice Axe","Chainsaw","Scythe"};local function v114(v1193) local v1194=451 -(115 + 336) ;local v1195;local v1196;while true do if (v1194==(1 -0)) then if ((type(v1195)=="number") and (v1195<=(0 + 0))) then return false;end v1196=v1193:FindFirstChildOfClass("Humanoid");v1194=48 -(45 + 1) ;end if (v1194==2) then if (v1196 and (v1196.Health<=(0 + 0))) then return false;end return true;end if (v1194==(1990 -(1282 + 708))) then if  not v1193.Parent then return false;end v1195=v1193:GetAttribute("Health");v1194=1213 -(583 + 629) ;end end end local function v115() local v1197=0 + 0 ;local v1198;while true do if (v1197==(0 -0)) then v1198=v38.findTool(v113,true);if v1198 then return v1198;end v1197=1 + 0 ;end if (v1197==(1171 -(943 + 227))) then for v2447,v2448 in ipairs(v38.allTools()) do local v2449=0 + 0 ;local v2450;while true do if ((1631 -(1539 + 92))==v2449) then v2450=v2448.Name:lower();if (v2450:find("axe",1947 -(706 + 1240) ,true) or v2450:find("sword",259 -(81 + 177) ,true) or v2450:find("spear",1,true) or v2450:find("katana",1,true) or v2450:find("mace",2 -1 ,true) or v2450:find("scythe",1,true) or v2450:find("dagger",258 -(212 + 45) ,true) or v2450:find("chainsaw",1,true)) then return v2448;end break;end end end return nil;end end end v38.weaponWarned=false;v38.killTick=function() local v1199=0 -0 ;local v1200;local v1201;local v1202;local v1203;while true do if (v1199==0) then v1200,v1201=v38.charactersFolder(),v38.getHRP();if  not (v1200 and v1201) then return;end v1199=1947 -(708 + 1238) ;end if (v1199==(1 + 2)) then for v2451,v2452 in ipairs(v1200:GetChildren()) do if (v2452:IsA("Model") and (v2452~=v38.getChar()) and v114(v2452) and  not v2452:GetAttribute("Owner") and  not v2452:GetAttribute("OwnerId") and (v2452:GetAttribute("Tamed")~=true)) then local v2833=v38.posOf(v2452);if v2833 then local v2994=v38.dist(v2833,v1201.Position);if (v2994<=v34.killRange) then v1203[ #v1203 + 1 ]={m=v2452,d=v2994,p=v2833};end end end end table.sort(v1203,function(v2453,v2454) return v2453.d<v2454.d ;end);v1199=4;end if (v1199==4) then if (v34.killTP and v1203[1] and (v1203[1].d>14)) then v1201.CFrame=CFrame.new(v1203[1 + 0 ].p + Vector3.new(1667 -(586 + 1081) ,3,517 -(348 + 163) ) ,v1203[1 + 0 ].p);task.wait(280.08 -(215 + 65) );end for v2455=1,math.min( #v1203,19 -11 ) do v38.damage(v1203[v2455].m,v1202,false);end break;end if ((1860 -(1541 + 318))==v1199) then v1202=v115();if  not v1202 then if  not v38.weaponWarned then v38.weaponWarned=true;v37.notify("ไม่พบอาวุธ/ขวานในช่องเก็บของ");end return;end v1199=2 + 0 ;end if (v1199==(2 + 0)) then v38.equip(v1202);v1203={};v1199=3;end end end;v38.fuelTick=function() local v1204=0;local v1205;local v1206;local v1207;while true do if (v1204==(2 + 0)) then v1207=0;for v2456,v2457 in ipairs(v1206) do if (v2457.Parent and v38.burnItem(v2457)) then v1207=v1207 + (1751 -(1036 + 714)) ;task.wait(0.06);if (v1207>=(4 + 1)) then break;end end end break;end if (v1204==1) then v1206=v38.findItems("Log");table.sort(v1206,function(v2458,v2459) return v38.dist(v38.posOf(v2458) or Vector3.zero ,v1205)<v38.dist(v38.posOf(v2459) or Vector3.zero ,v1205) ;end);v1204=2;end if (v1204==(0 + 0)) then v1205=v38.firePos();if  not v1205 then return;end v1204=1281 -(883 + 397) ;end end end;local v119={};v119.scanCache={};v119.depthOf=function(v1208) local v1209=0;while v1208.Parent do v1209=v1209 + (591 -(563 + 27)) ;v1208=v1208.Parent;end return v1209;end;v119.scanMap=function(v1210,v1211) local v1212=((type(v1210)=="table") and table.concat(v1210,"|")) or v1210 ;local v1213=v119.scanCache[v1212];if (v1213 and ((os.clock() -v1213.t)<(v1211 or (31 -23)))) then local v1972=0;local v1973;while true do if (v1972==(1986 -(1369 + 617))) then v1973={};for v2834,v2835 in ipairs(v1213.list) do if v2835.Parent then v1973[ #v1973 + (1488 -(85 + 1402)) ]=v2835;end end v1972=1 + 0 ;end if (v1972==1) then v1213.list=v1973;return v1973;end end end local v1214={};local function v1215(v1831) if ((v1831:IsA("Model") or v1831:IsA("BasePart")) and v38.nameMatches(v1831.Name,v1210) and v38.posOf(v1831)) then v1214[ #v1214 + (2 -1) ]=v1831;end end local v1216=v38.mapFolder();if v1216 then for v2279,v2280 in ipairs(v1216:GetChildren()) do if ((v2280.Name~="Foliage") and (v2280.Name~="Ground")) then v1215(v2280);for v2836,v2837 in ipairs(v2280:GetDescendants()) do v1215(v2837);end end end end local v1217=v38.charactersFolder();if v1217 then for v2281,v2282 in ipairs(v1217:GetChildren()) do v1215(v2282);end end for v1832,v1833 in ipairs(v7:GetChildren()) do if ((v1833.Name~="Map") and (v1833.Name~="Characters") and (v1833.Name~="Items") and (v1833.Name~="Camera") and  not v0:GetPlayerFromCharacter(v1833)) then v1215(v1833);end end v119.scanCache[v1212]={t=os.clock(),list=v1214};return v1214;end;v119.findPlace=function(v1219) local v1220,v1221;for v1834,v1835 in ipairs(v119.scanMap(v1219,433 -(274 + 129) )) do local v1836=217 -(12 + 205) ;local v1837;while true do if (v1836==0) then v1837=v119.depthOf(v1835);if ( not v1221 or (v1837<v1221)) then v1220,v1221=v1835,v1837;end break;end end end return v1220;end;v119.PLACE_TH={["Jungle Temple"]="วิหารป่า",["Jungle Fight Pit"]="ลานประลองป่า",["Jungle Mammoth Ruins"]="ซากแมมมอธป่า",["Jungle MiniTemple1"]="วิหารเล็ก 1",["Jungle MiniTemple2"]="วิหารเล็ก 2",["Jungle MiniTemple3"]="วิหารเล็ก 3",["Jungle MiniTemple4"]="วิหารเล็ก 4",["Cave Entrance1"]="ปากถ้ำ 1",["Cave Entrance2"]="ปากถ้ำ 2",["Cave Entrance3"]="ปากถ้ำ 3",["Cave Entrance4"]="ปากถ้ำ 4",["Cave Entrance5"]="ปากถ้ำ 5",Pond="บ่อน้ำ"};v119.PLACE_DUMP={{"Jungle Temple",504 -(27 + 357) ,1457 -(90 + 207) },{"Jungle Fight Pit",160,2395 -(730 + 1065) },{"Jungle Mammoth Ruins",36 + 4 ,920},{"Jungle MiniTemple1", -(549 -349),2965 -(323 + 1482) },{"Jungle MiniTemple2",320,840},{"Jungle MiniTemple3",440,3081 -(962 + 959) },{"Jungle MiniTemple4", -120,840},{"Cave Entrance1", -(147 + 53), -480},{"Cave Entrance2", -640, -(174 + 306)},{"Cave Entrance3", -840, -680},{"Cave Entrance4", -(814 + 26), -(1730 -890)},{"Cave Entrance5", -(248 + 872), -(1769 -1049)},{"Pond",80, -(30 + 10)},{"Pond",398 -(45 + 153) ,1552 -(457 + 95) },{"Pond", -(867 -627),80},{"Pond", -(551 -391), -40},{"Pond",867 -(575 + 132) ,1250 -(445 + 565) },{"Pond",423 -183 ,590 -(189 + 121) },{"Pond", -(1088 -(493 + 475)), -280},{"Pond", -120, -240},{"Pond", -(110 + 170),120},{"Pond",1289 -(179 + 870) , -(168 -48)},{"Pond",0 -0 , -(101 + 99)},{"Pond", -80,440},{"Pond", -(1347 -987), -280},{"Pond", -440,38 + 82 }};v119.CAVE_EXIT={CFrame.new( -(396.6 -198),0.686, -(207.39999999999998 + 256)),CFrame.new( -623.4, -(1957.303 -(1621 + 336)), -481.4),CFrame.new( -823.4,1941.516 -(337 + 1602) , -(2198.4 -(1014 + 503))),CFrame.new( -(36.60000000000002 + 802),5.84 -3 , -823.4),CFrame.new( -(2290.4 -1187),0.301 + 0 , -(1226.4 -(223 + 282)))};v119.CAVE_ENTRANCE1=CFrame.new(296.6919999999991 + 9941 , -(981.05 -364), -187);v119.mapPlaces=function() local v1222=0 -0 ;local v1223;local v1224;while true do if (v1222==(672 -(623 + 47))) then return v1223;end if (1==v1222) then if v1224 then for v2838,v2839 in ipairs(v1224:GetChildren()) do local v2840=v2839:GetAttribute("Position");local v2841=v2839.Name:gsub("%.%d+$","");if ((typeof(v2840)=="Vector3") and  not v2839:GetAttribute("Cave") and  not v2841:find("Halloween")) then v1223[ #v1223 + 1 ]={base=v2841,th=v119.PLACE_TH[v2841] or v2841 ,pos=v2840};end end end if ( #v1223==(45 -(32 + 13))) then for v2842,v2843 in ipairs(v119.PLACE_DUMP) do v1223[ #v1223 + 1 + 0 ]={base=v2843[1 + 0 ],th=v119.PLACE_TH[v2843[1802 -(1070 + 731) ]] or v2843[1 + 0 ] ,pos=Vector3.new(v2843[2],1404 -(1257 + 147) ,v2843[2 + 1 ])};end end v1222=3 -1 ;end if (v1222==(133 -(98 + 35))) then v1223={};v1224=v5:FindFirstChild("Map");v1222=1 + 0 ;end end end;v119.tpGround=function(v1225,v1226) local v1227=v38.getHRP();if  not v1227 then return;end v1227.CFrame=CFrame.new(v1225.X,150,v1225.Z);task.wait(0.8 -0 );v1227=v38.getHRP();if  not v1227 then return;end local v1229=RaycastParams.new();v1229.FilterType=Enum.RaycastFilterType.Exclude;v1229.FilterDescendantsInstances={v38.getChar()};local v1233=v7:Raycast(Vector3.new(v1225.X,400,v1225.Z),Vector3.new(0 + 0 , -(704 + 96),0 + 0 ),v1229);v1227.CFrame=CFrame.new(v1225.X,((v1233 and v1233.Position.Y) or (567 -(395 + 162))) + 5 + 0 ,v1225.Z);if v1226 then v37.notify("วาร์ปไป "   .. v1226 );end end;v119.tpPlaceBase=function(v1234) local v1235=1941 -(816 + 1125) ;local v1236;local v1237;local v1238;while true do if (v1235==(0 -0)) then v1236,v1237,v1238=v38.getHRP(),nil,nil;for v2460,v2461 in ipairs(v119.mapPlaces()) do if (v2461.base==v1234) then local v2845=(v1236 and v38.dist(v2461.pos,v1236.Position)) or 0 ;if ( not v1238 or (v2845<v1238)) then v1237,v1238=v2461,v2845;end end end v1235=1149 -(701 + 447) ;end if (v1235==1) then if v1237 then v119.tpGround(v1237.pos,v1237.th);else v37.notify("ไม่พบ "   .. (v119.PLACE_TH[v1234] or v1234) );end break;end end end;v119.hlList={};v119.addHL=function(v1239,v1240,v1241) local v1242=0 -0 ;local v1243;local v1244;while true do if (v1242==(4 -1)) then v1244.Parent=v1239;v119.hlList[ #v119.hlList + 1 ]=v1244;break;end if (v1242==(1342 -(391 + 950))) then v1244=Instance.new("Highlight");v1244.Name=v1243;v1244.FillColor,v1244.OutlineColor=v1240,Color3.new(2 -1 ,1,2 -1 );v1242=2;end if (v1242==(4 -2)) then v1244.FillTransparency=0.55 + 0 ;v1244.DepthMode=Enum.HighlightDepthMode.AlwaysOnTop;v1244.Adornee=v1239;v1242=3;end if (v1242==(0 + 0)) then if ( not (v1239 and v1239.Parent) or ( #v119.hlList>60)) then return;end v1243="PROSCRIPT_HL_"   .. v1241 ;if v1239:FindFirstChild(v1243) then return;end v1242=3 -2 ;end end end;v119.clearHL=function(v1245) for v1838= #v119.hlList,1, -(1523 -(251 + 1271)) do local v1839=0 + 0 ;local v1840;while true do if ((0 -0)==v1839) then v1840=v119.hlList[v1838];if  not v1840.Parent then table.remove(v119.hlList,v1838);elseif ((v1245==nil) or (v1840.Name==("PROSCRIPT_HL_"   .. v1245))) then local v2997=0 -0 ;while true do if (v2997==(0 -0)) then v1840:Destroy();table.remove(v119.hlList,v1838);break;end end end break;end end end end;v119.groundAt=function(v1246) local v1247=0;local v1248;local v1249;local v1250;local v1251;while true do if (v1247==(1259 -(1147 + 112))) then v1248=RaycastParams.new();v1248.FilterType=Enum.RaycastFilterType.Exclude;v1247=1 + 0 ;end if ((3 -1)==v1247) then if v1250 then v1249[ #v1249 + 1 + 0 ]=v1250;end v1248.FilterDescendantsInstances=v1249;v1247=3;end if (v1247==(698 -(335 + 362))) then v1249={v38.getChar()};v1250=v38.itemsFolder();v1247=2 + 0 ;end if (v1247==(4 -1)) then v1251=v7:Raycast(v1246 + Vector3.new(0,163 -103 ,0 -0 ) ,Vector3.new(0 -0 , -(567 -367),566 -(237 + 329) ),v1248);return (v1251 and v1251.Position) or v1246 ;end end end;v119.warpFire=function() local v1252=0;local v1253;while true do if (v1252==1) then if v1253 then local v2620=0;while true do if (v2620==(0 -0)) then v38.tpTo(CFrame.new(v1253 + Vector3.new(0,2 + 1 ,6) ));return true;end end end return false;end if (v1252==(0 + 0)) then v1253=v38.firePos();if  not v1253 then local v2621=v119.findPlace({"~campground"});v1253=v2621 and v38.posOf(v2621) ;end v1252=3 -2 ;end end end;v119.lowWarpT=821 -(344 + 477) ;v119.lowHpTick=function() local v1254=0 + 0 ;local v1255;local v1256;local v1257;while true do if (v1254==(1763 -(1188 + 573))) then if (v1257 and (v38.dist(v1257,v1256.Position)<25)) then return;end v119.lowWarpT=os.clock();v1254=3;end if (v1254==(0 -0)) then v1255,v1256=v38.getHum(),v38.getHRP();if ( not (v1255 and v1256) or (v1255.Health<=0) or (v1255.MaxHealth<=(0 + 0))) then return;end v1254=3 -2 ;end if (v1254==(1 -0)) then if ((((v1255.Health/v1255.MaxHealth) * (247 -147))>v34.warpHP) or ((os.clock() -v119.lowWarpT)<(1537 -(508 + 1021)))) then return;end v1257=v38.firePos();v1254=2 + 0 ;end if (v1254==3) then v119.warpFire();break;end end end;v119.nightWarped=false;v119.nightTick=function() local v1258=1166 -(228 + 938) ;local v1259;while true do if (v1258==0) then v1259=v7:GetAttribute("State")=="Night" ;if (v1259 and  not v119.nightWarped) then v119.nightWarped=true;local v2623=v38.getHRP();local v2624=v38.firePos();if  not (v2623 and v2624 and (v38.dist(v2624,v2623.Position)<25)) then v119.warpFire();end elseif  not v1259 then v119.nightWarped=false;end break;end end end;v119.perimeter=function(v1260,v1261) local v1262=685 -(332 + 353) ;local v1263;local v1264;local v1265;while true do if (v1262==(0 -0)) then v1263,v1264,v1265={},0 -0 ,{};for v2463=1 + 0 , #v1260 do local v2464,v2465=v1260[v2463],v1260[(v2463% #v1260) + 1 + 0 ];v1265[v2463]={a=v2464,b=v2465,len=(v2465-v2464).Magnitude};v1264=v1264 + v1265[v2463].len ;end v1262=3 -2 ;end if (1==v1262) then for v2467=423 -(18 + 405) ,v1261-(1 + 0)  do local v2468=0 + 0 ;local v2469;while true do if ((0 -0)==v2468) then v2469=(v2467/v1261) * v1264 ;for v2998,v2999 in ipairs(v1265) do if (v2469<=v2999.len) then v1263[ #v1263 + 1 ]=v2999.a:Lerp(v2999.b,v2469/v2999.len );break;end v2469=v2469-v2999.len ;end break;end end end return v1263;end end end;v119.buildShape=function(v1266) local v1267=978 -(194 + 784) ;local v1268;local v1269;local v1270;local v1271;local v1272;local v1273;local v1274;while true do if (v1267==(1773 -(694 + 1076))) then v1274=v119.perimeter(v1272,math.min(v1271, #v1273));for v2470,v2471 in ipairs(v1274) do local v2472=0;local v2473;while true do if (v2472==(1904 -(122 + 1782))) then v2473=v119.groundAt(v2471);v38.moveItem(v1273[v2470],CFrame.new(v2473 + Vector3.new(0 + 0 ,1.2 + 0 ,0) ));v2472=1 + 0 ;end if (v2472==(1 + 0)) then task.wait(0.06);break;end end end v37.notify("วางท่อนไม้ "   ..  #v1274   .. " ท่อน" );break;end if (v1267==2) then if (v1266=="circle") then for v2846=0 -0 ,22 + 1  do local v2847=(v2846/(1994 -(214 + 1756))) * math.pi * 2 ;v1272[ #v1272 + 1 ]=v1268 + Vector3.new(math.cos(v2847) * v1270 ,0,math.sin(v2847) * v1270 ) ;end elseif (v1266=="triangle") then for v3000=0,9 -7  do local v3001=math.rad( -(10 + 80) + (v3000 * 120) );v1272[ #v1272 + 1 ]=v1268 + Vector3.new(math.cos(v3001) * v1270 ,0,math.sin(v3001) * v1270 ) ;end else v1272={v1268 + Vector3.new(v1270,0 + 0 ,v1270) ,v1268 + Vector3.new(v1270,0, -v1270) ,v1268 + Vector3.new( -v1270,585 -(217 + 368) , -v1270) ,v1268 + Vector3.new( -v1270,0 + 0 ,v1270) };end v1273=v38.findItems("Log");if ( #v1273==(0 + 0)) then v37.notify("ไม่พบท่อนไม้ (Log) บนพื้น");return;end v1267=1 + 2 ;end if (v1267==(889 -(844 + 45))) then v1268=v38.firePos();v1269=v38.getHRP();if ( not v1268 and v1269) then v1268=v1269.Position;end v1267=285 -(242 + 42) ;end if ((1 -0)==v1267) then if  not v1268 then v37.notify("ไม่พบจุดศูนย์กลาง");return;end v1270,v1271=v34.buildRadius,v34.buildCount;v1272={};v1267=4 -2 ;end end end;v119.plantOne=function(v1275,v1276) local v1277=1200 -(132 + 1068) ;local v1278;local v1279;local v1280;local v1281;local v1282;local v1283;while true do if (v1277==1) then v38.callRemote("RequestStartDraggingItem",v1275);v1280=v5:FindFirstChild("TempStorage");v1281=os.clock();while v30 and v1275.Parent and v1280 and (v1275.Parent~=v1280) and ((os.clock() -v1281)<(1 -0))  do task.wait(0.05);end v1277=1625 -(214 + 1409) ;end if (v1277==(0 + 0)) then v1278=v38.getHRP();if  not (v1275 and v1275.Parent and v1278) then return false;end v1279=v38.posOf(v1275);if (v1279 and (v38.dist(v1279,v1278.Position)>20)) then local v2626=1634 -(497 + 1137) ;while true do if (v2626==(940 -(9 + 931))) then v1278.CFrame=CFrame.new(v1279 + Vector3.new(289 -(181 + 108) ,4,0 + 0 ) );task.wait(0.15 -0 );break;end end end v1277=1;end if (v1277==(8 -5)) then v1283=v38.callRemote(v1282,v1275,v1276);return v1283;end if (v1277==(1 + 1)) then v1278=v38.getHRP();if (v1278 and (v38.dist(v1276,v1278.Position)>(10 + 5))) then v1278.CFrame=CFrame.new(v1276 + Vector3.new(476 -(296 + 180) ,1407 -(1183 + 220) ,1265 -(1037 + 228) ) );task.wait(0.15 -0 );end v38.callRemote("StopDraggingItem",v1275);v1282=(v1275.Name:lower():find("acorn",2 -1 ,true) and "RequestPlantAcorn") or "RequestPlantItem" ;v1277=10 -7 ;end end end;v119.plantAll=function() local v1284=0;local v1285;local v1286;local v1287;local v1288;local v1289;local v1290;local v1291;local v1292;while true do if ((735 -(527 + 207))==v1284) then if ( #v1286==0) then local v2628=527 -(187 + 340) ;while true do if (v2628==(1870 -(1298 + 572))) then v37.notify("ไม่พบต้นกล้า (Sapling/Acorn) บนพื้น");return;end end end v1287,v1288=v1285.Position,v1285.CFrame;v119.planting=true;v1289=0 -0 ;v1284=172 -(144 + 26) ;end if (v1284==3) then if  not v1290 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v1291) );end v37.notify("สั่งปลูก "   .. v1289   .. " ต้น" );break;end if (v1284==(0 -0)) then if v119.planting then local v2629=0 -0 ;while true do if ((0 + 0)==v2629) then v37.notify("กำลังปลูกอยู่ รอให้เสร็จก่อน");return;end end end v1285=v38.getHRP();if  not v1285 then return;end v1286=v38.findItems({"~sapling","~acorn"});v1284=1;end if ((4 -2)==v1284) then v1290,v1291=pcall(function() for v2630,v2631 in ipairs(v1286) do if  not v30 then break;end local v2632=v119.groundAt(v1287 + Vector3.new(v38.rnd(48 -38 ),0 + 0 ,v38.rnd(13 -3 )) );if v119.plantOne(v2631,v2632) then v1289=v1289 + 1 + 0 ;end task.wait(0.35 + 0 );end end);v1292=v38.getHRP();if v1292 then v1292.CFrame=v1288;end v119.planting=false;v1284=205 -(5 + 197) ;end end end;local v144={ClientTriggerNPCAttack=true,NPCProjectileDamagePlayer=true,RamChargePlayer=true,CheckLightningDamage=true,DamagePlayer=true,JungleSpikeTrapDamage=true,HitByBatScream=true,TriggerArrowTrap=true,EatRottenEgg=true,OwlChasePlayer=true};v119.godWarned=false;local v146=686 -(339 + 347) ;v119.godTick=function() if  not v34.god then return;end local v1293=v38.getHum();if (v1293 and (v1293.Health>(0 -0)) and (v1293.Health<v1293.MaxHealth)) then pcall(function() v1293:SetStateEnabled(Enum.HumanoidStateType.Dead,false);v1293.Health=v1293.MaxHealth;end);if ((os.clock() -v146)>=0.6) then v146=os.clock();consumeBest({"MedKit","Medkit","Bandage"});end end local v1294=getHunger();if (v1294 and (v1294<=(29 + 1))) then if consumeBest(EAT_ORDER) then v119.godWarned=false;elseif  not v119.godWarned then v119.godWarned=true;v37.notify("อมตะ: หลอดหิวต่ำ กรุณาพกอาหารหรือวางอาหารใกล้ตัว");end elseif (v1294 and (v1294>(115 -85))) then v119.godWarned=false;end end;local function v148(v1295) if  not v1295 then return;end local v1296=v1295:FindFirstChildOfClass("Humanoid") or v1295:WaitForChild("Humanoid",11 -6 ) ;if  not v1296 then return;end v32(v1296.HealthChanged:Connect(function(v1841) if (v30 and v34.god and (v1841<v1296.MaxHealth)) then local v2304=924 -(837 + 87) ;while true do if (v2304==(0 -0)) then pcall(function() local v2940=1670 -(837 + 833) ;while true do if (v2940==0) then v1296:SetStateEnabled(Enum.HumanoidStateType.Dead,false);v1296.Health=v1296.MaxHealth;break;end end end);if ((os.clock() -v146)>=(0.5 + 0)) then local v3004=0;while true do if (v3004==(1387 -(356 + 1031))) then v146=os.clock();task.spawn(consumeBest,{"MedKit","Medkit","Bandage"});break;end end end break;end end end end));end if v12.Character then v148(v12.Character);end v32(v12.CharacterAdded:Connect(v148));v32(v3.Heartbeat:Connect(function() local v1297=1646 -(73 + 1573) ;local v1298;while true do if (v1297==(1389 -(1307 + 81))) then if (v1298 and (v1298.Health<v1298.MaxHealth)) then pcall(function() local v2850=234 -(7 + 227) ;while true do if (v2850==(0 -0)) then v1298:SetStateEnabled(Enum.HumanoidStateType.Dead,false);v1298.Health=v1298.MaxHealth;break;end end end);end break;end if ((166 -(90 + 76))==v1297) then if  not (v30 and v34.god) then return;end v1298=v38.getHum();v1297=3 -2 ;end end end));v119.installGod=function() local v1299=(getgenv and getgenv()) or _G ;v1299.__PROSCRIPT_GodOn=function() return v30 and v34.god ;end;if v1299.__PROSCRIPT_GodHook then return true;end local v1301=((type(newcclosure)=="function") and newcclosure) or function(v1842) return v1842;end ;local v1302=type(checkcaller)=="function" ;if ((type(hookmetamethod)=="function") and (type(getnamecallmethod)=="function")) then local v1974;local v1975=pcall(function() v1974=hookmetamethod(game,"__namecall",v1301(function(v2476,...) if  not (v1302 and checkcaller()) then local v2851=getnamecallmethod();if ((v2851=="FireServer") or (v2851=="InvokeServer")) then local v3005=0 + 0 ;local v3006;while true do if (v3005==0) then v3006=v2476.Name;if v144[v3006] then local v3175=0 + 0 ;local v3176;while true do if (v3175==(0 + 0)) then v3176=v1299.__PROSCRIPT_GodOn;if (v3176 and v3176()) then return;end break;end end end break;end end end end return v1974(v2476,...);end));end);if (v1975 and v1974) then v1299.__PROSCRIPT_GodHook=true;return true;end end if (type(hookfunction)=="function") then local v1976=0 -0 ;local v1977;while true do if (v1976==(260 -(197 + 63))) then v1977=false;pcall(function() local v2852=Instance.new("RemoteEvent");local v2853;v2853=hookfunction(v2852.FireServer,v1301(function(v2941,...) local v2942=0 + 0 ;while true do if (v2942==(0 + 0)) then if ((typeof(v2941)=="Instance") and v144[v2941.Name]) then local v3161=0;local v3162;while true do if (v3161==0) then v3162=v1299.__PROSCRIPT_GodOn;if (v3162 and v3162()) then return;end break;end end end return v2853(v2941,...);end end end));v2852:Destroy();v1977=true;end);v1976=1;end if ((1 + 0)==v1976) then pcall(function() local v2854=0;local v2855;local v2856;while true do if (v2854==(0 + 0)) then v2855=Instance.new("RemoteFunction");v2856=nil;v2854=1 -0 ;end if (1==v2854) then v2856=hookfunction(v2855.InvokeServer,v1301(function(v3093,...) local v3094=0;while true do if (v3094==(1369 -(618 + 751))) then if ((typeof(v3093)=="Instance") and v144[v3093.Name]) then local v3213=0 + 0 ;local v3214;while true do if (v3213==0) then v3214=v1299.__PROSCRIPT_GodOn;if (v3214 and v3214()) then return;end break;end end end return v2856(v3093,...);end end end));v2855:Destroy();v2854=2;end if (v2854==(1912 -(206 + 1704))) then v1977=true;break;end end end);if v1977 then v1299.__PROSCRIPT_GodHook=true;return true;end break;end end end if ((type(getrawmetatable)=="function") and (type(getnamecallmethod)=="function")) then local v1978=0 -0 ;local v1979;while true do if ((0 -0)==v1978) then v1979=pcall(function() local v2857=0 + 0 ;local v2858;local v2859;while true do if (v2857==2) then if (type(setreadonly)=="function") then setreadonly(v2858,true);end break;end if ((1275 -(155 + 1120))==v2857) then v2858=getrawmetatable(game);if (type(setreadonly)=="function") then setreadonly(v2858,false);end v2857=1507 -(396 + 1110) ;end if ((2 -1)==v2857) then v2859=v2858.__namecall;v2858.__namecall=v1301(function(v3095,...) if  not (v1302 and checkcaller()) then local v3163=0 + 0 ;local v3164;while true do if (v3163==(0 + 0)) then v3164=getnamecallmethod();if ((v3164=="FireServer") or (v3164=="InvokeServer")) then local v3237=v3095.Name;if v144[v3237] then local v3242=v1299.__PROSCRIPT_GodOn;if (v3242 and v3242()) then return;end end end break;end end end return v2859(v3095,...);end);v2857=2 + 0 ;end end end);if v1979 then local v2944=976 -(230 + 746) ;while true do if ((601 -(473 + 128))==v2944) then v1299.__PROSCRIPT_GodHook=true;return true;end end end break;end end end return false;end;v119.plantAround=function(v1303) if v119.planting then v37.notify("กำลังปลูกอยู่ รอให้เสร็จก่อน");return;end local v1304=v38.firePos();if  not v1304 then v37.notify("ไม่พบกองไฟหลัก");return;end local v1305=v38.getHRP();if  not v1305 then return;end local v1306=v38.findItems({"~sapling","~acorn"});if ( #v1306==(266 -(38 + 228))) then v37.notify("ไม่พบต้นกล้า (Sapling) บนพื้น");return;end local v1307=v34.plantRadius;local v1308={};if (v1303=="circle") then for v2305=0 -0 ,35 do local v2306=0;local v2307;while true do if ((473 -(106 + 367))==v2306) then v2307=(v2305/(4 + 32)) * math.pi * (1864 -(354 + 1508)) ;v1308[ #v1308 + (3 -2) ]=v1304 + Vector3.new(math.cos(v2307) * v1307 ,0 + 0 ,math.sin(v2307) * v1307 ) ;break;end end end elseif (v1303=="triangle") then local v2478=0;local v2479;while true do if (v2478==(0 + 0)) then v2479=v1307 * 1.6 ;for v3007=0,2 -0  do local v3008=math.rad( -(1334 -(334 + 910)) + (v3007 * 120) );v1308[ #v1308 + 1 ]=v1304 + Vector3.new(math.cos(v3008) * v2479 ,895 -(92 + 803) ,math.sin(v3008) * v2479 ) ;end break;end end else v1308={v1304 + Vector3.new(v1307,0,v1307) ,v1304 + Vector3.new(v1307,1181 -(1035 + 146) , -v1307) ,v1304 + Vector3.new( -v1307,616 -(230 + 386) , -v1307) ,v1304 + Vector3.new( -v1307,0,v1307) };end local v1309=v119.perimeter(v1308,math.min(v34.plantCount, #v1306));v119.planting=true;local v1311=v1305.CFrame;local v1312,v1313=pcall(function() local v1843=1510 -(353 + 1157) ;local v1844;while true do if ((1114 -(53 + 1061))==v1843) then v1844=1635 -(1568 + 67) ;for v2634,v2635 in ipairs(v1309) do if  not v30 then break;end local v2636=v119.groundAt(v2635);if v119.plantOne(v1306[v2634],v2636) then v1844=v1844 + 1 + 0 ;end task.wait(0.35 + 0 );end v1843=2 -1 ;end if (v1843==1) then v37.notify("สั่งปลูกรอบกองไฟ "   .. v1844   .. " ต้น" );break;end end end);local v1314=v38.getHRP();if v1314 then v1314.CFrame=v1311;end v119.planting=false;if  not v1312 then warn("[เรื่องโปร Hub | ProScript] "   .. tostring(v1313) );end end;local v151={["Lost Child"]=true,["Lost Child2"]=true,["Lost Child3"]=true,["Lost Child4"]=true};local function v152() local v1315=0 -0 ;local v1316;local v1317;local v1318;local v1319;while true do if (v1315==(0 -0)) then v1316=v38.mapFolder();v1317=v1316 and v1316:FindFirstChild("Campground") ;v1315=1;end if (v1315==(2 + 0)) then if v1319 then return v1319;end return v38.firePos();end if (v1315==(1213 -(615 + 597))) then v1318=v1317 and v1317:FindFirstChild("CraftingBench") and v1317.CraftingBench:FindFirstChild("WoodSign") ;v1319=v1318 and v38.posOf(v1318) ;v1315=2;end end end local v153={"Old Sack","Good Sack","Infernal Sack","Giant Sack","Santa Sack"};local v154=0 + 0 ;local function v155(v1320,v1321) local v1322=v38.findTool(v153,false);if  not v1322 then local v1981=0 + 0 ;while true do if (v1981==(1899 -(1056 + 843))) then if ((os.clock() -v154)>(21 -11)) then local v2945=0 -0 ;while true do if (v2945==0) then v154=os.clock();v37.notify("ไม่มีถุง (Sack) ในกระเป๋า ไม่สามารถขโมยเด็กได้");break;end end end return false;end end end v38.equip(v1322);local v1323=v38.getChar() and v38.getChar():FindFirstChild("Head") ;for v1845=2 -1 ,2 do if  not (v1320 and v1320.Parent) then break;end v38.callRemote("RequestReplicateSound","FireAllClients","BagGet",{Instance=v1323,Volume=0.25 + 0 });v38.callRemote("RequestBagStoreItem",v1322,v1320);v38.callRemote("RequestReplicateSound","FireAllClients","KidInBag",{Position=v1321.Position});task.wait(1976.15 -(286 + 1690) );end return  not (v1320 and (v1320.Parent==v38.charactersFolder()));end v119.resetKids=function() end;v119.kidTick=function() local v1324=911 -(98 + 813) ;local v1325;local v1326;local v1327;while true do if (1==v1324) then if  not (v1325 and v1326) then return;end v1327=v152();v1324=2;end if (v1324==2) then for v2480,v2481 in ipairs(v1326:GetChildren()) do if v151[v2481.Name] then local v2861=0 + 0 ;local v2862;while true do if (v2861==0) then v2862=v2481:FindFirstChild("HumanoidRootPart");if (v2862 and ( not v1327 or (v38.dist(v2862.Position,v1327)>(242 -142)))) then v1325.CFrame=v2862.CFrame * CFrame.new(0 + 0 ,512 -(263 + 244) ,0 + 0 ) ;v155(v2481,v2862);end break;end end end end break;end if (v1324==(1687 -(1502 + 185))) then v1325=v38.getHRP();v1326=v38.charactersFolder();v1324=1;end end end;v119.loadMapTick=function() local v1328=0 + 0 ;while true do if (v1328==(0 -0)) then if v107.isExploring() then local v2637=0 -0 ;while true do if (v2637==(1528 -(629 + 898))) then return;end if (0==v2637) then v34.autoLoadMap=false;v37.notify("ปิดออโต้สำรวจแมพก่อน แล้วค่อยเปิดโหลดแมพ");v2637=2 -1 ;end end end v107.startExplore("autoLoadMap",true);break;end end end;v119.tameTick=function() local v1329,v1330=v38.charactersFolder(),v38.getHRP();if  not (v1329 and v1330) then return;end local v1331,v1332;for v1846,v1847 in ipairs(v1329:GetChildren()) do if (v1847:IsA("Model") and v1847:GetAttribute("CanBeTamed") and v114(v1847)) then local v2308=0;local v2309;local v2310;while true do if (v2308==1) then if (v2310 and (v2310<(102 -62)) and ( not v1332 or (v2310<v1332))) then v1331,v1332=v1847,v2310;end break;end if (v2308==(365 -(12 + 353))) then v2309=v38.posOf(v1847);v2310=v2309 and v38.dist(v2309,v1330.Position) ;v2308=1912 -(1680 + 231) ;end end end end if  not v1331 then return;end local v1333=v1331:GetAttribute("Food1Type");local v1334=v1333 and v38.findTool({v1333},false) ;if v1334 then v38.callRemote("RequestTame_Feed",v1331,v1334);end end;v119.stunDeerTick=function() local v1335=0 + 0 ;local v1336;local v1337;while true do if (v1335==1) then for v2482,v2483 in ipairs(v1336:GetChildren()) do if ((v2483.Name=="Deer") and v114(v2483)) then local v2863=1149 -(212 + 937) ;local v2864;while true do if (v2863==0) then v2864=v38.posOf(v2483);if (v2864 and (v38.dist(v2864,v1337.Position)<80)) then local v3130=v38.findTool({"Strong Flashlight","Good Flashlight","Old Flashlight","Flashlight"},false);if v3130 then v38.equip(v3130);end v38.callRemote("HurtDeerTorch",v2483);v38.callRemote("MonsterHitByTorch",v2483);end break;end end end end break;end if (v1335==(0 + 0)) then v1336,v1337=v38.charactersFolder(),v38.getHRP();if  not (v1336 and v1337) then return;end v1335=28 -(18 + 9) ;end end end;v119.templeTick=function() local v1338=v119.findPlace({"~jungletemple","~jungle temple"});local v1339=v1338 and v38.posOf(v1338) ;if  not v1339 then return;end local v1340=v38.getHRP();if (v1340 and (v38.dist(v1339,v1340.Position)>60)) then v38.tpTo(CFrame.new(v1339 + Vector3.new(0,3,1640 -(595 + 1037) ) ));task.wait(1445 -(189 + 1255) );end if (type(fireproximityprompt)=="function") then for v2311,v2312 in ipairs(v1338:GetDescendants()) do if (v2312:IsA("ProximityPrompt") and v2312.Enabled) then pcall(fireproximityprompt,v2312);end end end end;v119.crystalTick=function() local v1341=v38.getHRP();for v1848,v1849 in ipairs(v119.scanMap({"~crystaltorch","~crystal torch"},1287 -(1170 + 109) )) do local v1850=1817 -(348 + 1469) ;local v1851;while true do if (v1850==0) then v1851=v38.posOf(v1849);if (v1851 and v1341 and (v38.dist(v1851,v1341.Position)<(1349 -(1115 + 174)))) then v38.callRemote("CrystalTorchHit",v1849);end break;end end end end;v119.infectedHLTick=function() local v1342=v38.charactersFolder();if v1342 then for v2313,v2314 in ipairs(v1342:GetChildren()) do if (v2314:IsA("Model") and (v2314:GetAttribute("Infected") or v2314.Name:lower():find("infect",1,true))) then v119.addHL(v2314,Color3.fromRGB(621 -366 ,1074 -(85 + 929) ,60),"inf");end end end local v1343=v38.mapFolder();local v1344=v1343 and v1343:FindFirstChild("Foliage") ;if v1344 then for v2315,v2316 in ipairs(v1344:GetChildren()) do if (v2316:IsA("Model") and v106(v2316)) then v119.addHL(v2316,Color3.fromRGB(150 + 105 ,160,1907 -(1151 + 716) ),"inf");end end end end;v119.openHardMode=function() local v1345=v119.findPlace({"~hardmode","~hard mode"});local v1346=v1345 and v38.posOf(v1345) ;if  not v1346 then local v1982=0 + 0 ;while true do if (v1982==(1704 -(95 + 1609))) then v37.notify("ไม่พบจุดเปิดโหมดยากในแมพ");return;end end end v38.tpTo(CFrame.new(v1346 + Vector3.new(0 -0 ,3,763 -(364 + 394) ) ));task.wait(0.5 + 0 );if (type(fireproximityprompt)=="function") then for v2317,v2318 in ipairs(v1345:GetDescendants()) do if v2318:IsA("ProximityPrompt") then pcall(fireproximityprompt,v2318);end end end end;v119.openedAt={};v119.chestList=function() local v1347={};for v1852,v1853 in ipairs(v38.findItems("~chest")) do v1347[ #v1347 + 1 + 0 ]=v1853;end for v1855,v1856 in ipairs(v119.scanMap({"~chest"},10)) do v1347[ #v1347 + 1 + 0 ]=v1856;end return v1347;end;v119.fastOpenTick=function() local v1348=v38.getHRP();if  not v1348 then return;end for v1858,v1859 in ipairs(v119.chestList()) do local v1860=v38.posOf(v1859);if (v1860 and (v38.dist(v1860,v1348.Position)<(16 + 14))) then local v2319=0 + 0 ;while true do if (v2319==(0 + 0)) then v38.callRemote("RequestOpenItemChest",v1859);v119.openedAt[ #v119.openedAt + 1 + 0 ]=v1860;break;end end end end end;v119.openAllChests=function() local v1349=0;local v1350;local v1351;local v1352;while true do if (v1349==1) then v1351=v1350.CFrame;v1352=0 + 0 ;v1349=958 -(719 + 237) ;end if (v1349==2) then for v2484,v2485 in ipairs(v119.chestList()) do local v2486=0 -0 ;local v2487;while true do if (v2486==0) then v2487=v38.posOf(v2485);if v2487 then v1350.CFrame=CFrame.new(v2487 + Vector3.new(0,4 + 0 ,9 -5 ) );task.wait(0.25);v38.callRemote("RequestOpenItemChest",v2485);v119.openedAt[ #v119.openedAt + (2 -1) ]=v2487;v1352=v1352 + 1 ;task.wait(0.15 -0 );end break;end end end v1350.CFrame=v1351;v1349=1994 -(761 + 1230) ;end if (v1349==(196 -(80 + 113))) then v37.notify("เปิดกล่อง "   .. v1352   .. " ใบ" );break;end if ((0 + 0)==v1349) then v1350=v38.getHRP();if  not v1350 then return;end v1349=1;end end end;v119.pullChestLoot=function() local v1353=v38.getHRP();if  not v1353 then return;end local v1354={};for v1861,v1862 in ipairs(v119.openedAt) do v1354[ #v1354 + 1 + 0 ]=v1862;end if ( #v1354==(0 + 0)) then for v2322,v2323 in ipairs(v119.chestList()) do local v2324=0 -0 ;local v2325;while true do if (v2324==0) then v2325=v38.posOf(v2323);if v2325 then v1354[ #v1354 + 1 + 0 ]=v2325;end break;end end end end local v1355=0 + 0 ;local v1356=v38.itemsFolder();if  not v1356 then return;end for v1864,v1865 in ipairs(v1356:GetChildren()) do if  not v1865.Name:lower():find("chest",1244 -(965 + 278) ,true) then local v2326=v38.posOf(v1865);if v2326 then for v2866,v2867 in ipairs(v1354) do if (v38.dist(v2326,v2867)<20) then v38.moveItem(v1865,v1353.CFrame * CFrame.new(v38.rnd(1732 -(1391 + 338) ),2 -1 , -(5 + 0) + v38.rnd(2) ) );v1355=v1355 + (1 -0) ;task.wait(0.05);break;end end end end if (v1355>=60) then break;end end v37.notify("ดึงของจากกล่อง "   .. v1355   .. " ชิ้น" );end;v119.chestHLTick=function() for v1866,v1867 in ipairs(v119.chestList()) do v119.addHL(v1867,Color3.fromRGB(255,71 + 149 ,1468 -(496 + 912) ),"chest");end end;v119.noColdDays=function() local v1357=0 -0 ;while true do if (v1357==(1 + 0)) then for v2488,v2489 in ipairs(v4:GetDescendants()) do if v2489:IsA("Atmosphere") then v2489.Density=0.2 -0 ;end end v37.notify("สั่งล้างสภาพอากาศแล้ว");break;end if (v1357==0) then v38.callRemote("RequestClearWeather");for v2490,v2491 in ipairs(v7:GetDescendants()) do if (v2491:IsA("ParticleEmitter") and v2491.Name:lower():find("snow",1331 -(1190 + 140) ,true)) then v2491.Enabled=false;end end v1357=1 + 0 ;end end end;v119.setEasyFish=function(v1358) local v1359=718 -(317 + 401) ;local v1360;while true do if (v1359==(951 -(303 + 646))) then if v1360:IsA("RemoteFunction") then pcall(function() v119.oldCatchInvoke=v1360.OnClientInvoke;end);v1360.OnClientInvoke=function(...) local v2872=v28(...);task.delay(0.25,function() if v34.easyFish then local v3069=0 -0 ;while true do if (v3069==(1732 -(1675 + 57))) then v38.callRemote("ConfirmCatchItem",v27(v2872,1 + 0 ,v2872.n));v38.callRemote("EndCatching",true);break;end end end end);return true;end;elseif v1360:IsA("RemoteEvent") then local v2946=0;while true do if (v2946==(0 -0)) then v119.fishConn=v1360.OnClientEvent:Connect(function(...) local v3131=v28(...);task.delay(0.25,function() if v34.easyFish then local v3211=0 + 0 ;while true do if (v3211==(977 -(338 + 639))) then v38.callRemote("ConfirmCatchItem",v27(v3131,380 -(320 + 59) ,v3131.n));v38.callRemote("EndCatching",true);break;end end end end);end);v32(v119.fishConn);break;end end end break;end if (v1359==0) then if v119.fishConn then local v2639=0 + 0 ;while true do if (v2639==(732 -(628 + 104))) then pcall(function() v119.fishConn:Disconnect();end);v119.fishConn=nil;break;end end end v1360=v38.getRemote("StartCatchTimer");v1359=1 -0 ;end if (v1359==(1892 -(439 + 1452))) then if  not v1358 then if (v1360 and v1360:IsA("RemoteFunction") and (v119.oldCatchInvoke~=nil)) then local v2947=1947 -(105 + 1842) ;while true do if ((0 -0)==v2947) then pcall(function() v1360.OnClientInvoke=v119.oldCatchInvoke;end);v119.oldCatchInvoke=nil;break;end end end return;end if  not v1360 then v37.notify("ไม่พบระบบตกปลา");return;end v1359=4 -2 ;end end end;v119.lagCleaned=false;v119.LAG_NAMES={Fern=true,ThickGrass=true,Grass=true,Bush=true,["Fairy Bush"]=true};v119.lagTick=function() local v1361=v38.mapFolder();local v1362=v1361 and v1361:FindFirstChild("Foliage") ;if v1362 then for v2327,v2328 in ipairs(v1362:GetChildren()) do if v119.LAG_NAMES[v2328.Name] then pcall(function() v2328:Destroy();end);end end end pcall(function() v4.GlobalShadows=false;end);pcall(function() settings().Rendering.QualityLevel=Enum.QualityLevel.Level01;end);v119.lagCleaned=true;end;v119.resetNight=function() v119.nightWarped=false;end;v32(v12.Idled:Connect(function() if v34.antiAFK then pcall(function() local v2329=0 -0 ;while true do if (v2329==(0 + 0)) then v6:CaptureController();v6:ClickButton2(Vector2.new());break;end end end);end end));do local v1365=Instance.new("Frame");v1365.Name="ProScriptESPContainer";v1365.Parent=v37.ScreenGui;v1365.BackgroundTransparency=1 -0 ;v1365.Size=UDim2.new(1 + 0 ,1164 -(274 + 890) ,1 + 0 ,0);v1365.ZIndex=1;local v1372={};local function v1373(v1871) local v1872=0;local v1873;local v1874;local v1875;local v1876;local v1877;local v1878;local v1879;while true do if (v1872==(2 + 0)) then v1875.Color=v34.espColor;v1875.Thickness=1.6 + 0 ;v1875.Parent=v1874;v1876=Instance.new("Frame");v1876.Parent=v1874;v1876.BackgroundColor3=Color3.fromRGB(9 + 6 ,15,9 + 6 );v1872=3 -0 ;end if (v1872==7) then v1879.BackgroundColor3=v34.espColor;v1879.BorderSizePixel=819 -(731 + 88) ;v1879.Visible=false;v1372[v1871]={Holder=v1873,Box=v1874,BoxStroke=v1875,HealthBG=v1876,HealthFill=v1877,NameLbl=v1878,Tracer=v1879};break;end if (0==v1872) then v1873=Instance.new("Frame");v1873.Name=v1871.Name   .. "_ESP" ;v1873.Parent=v1365;v1873.BackgroundTransparency=1 + 0 ;v1873.Size=UDim2.new(1 + 0 ,0 + 0 ,1 -0 ,0 -0 );v1873.Visible=false;v1872=1;end if (v1872==(14 -9)) then v1878.Parent=v1874;v1878.BackgroundTransparency=1 -0 ;v1878.Position=UDim2.new(0.5 + 0 , -(1 + 99),0, -18);v1878.Size=UDim2.new(0 + 0 ,135 + 65 ,0,173 -(139 + 19) );v1878.Font=v23.FontBold;v1878.TextColor3=v34.espColor;v1872=6;end if (v1872==4) then v1877.BackgroundColor3=v21.AccentLight;v1877.BorderSizePixel=0 + 0 ;v1877.AnchorPoint=Vector2.new(1993 -(1687 + 306) ,1);v1877.Position=UDim2.new(0 -0 ,1154 -(1018 + 136) ,1 + 0 ,0);v1877.Size=UDim2.new(1,0 -0 ,816 -(117 + 698) ,481 -(305 + 176) );v1878=Instance.new("TextLabel");v1872=1 + 4 ;end if (v1872==(3 + 0)) then v1876.BorderSizePixel=0 -0 ;v1876.Position=UDim2.new(0 + 0 , -(10 -4),0 -0 ,0);v1876.Size=UDim2.new(0,3,1 -0 ,260 -(159 + 101) );v1876.Visible=false;v1877=Instance.new("Frame");v1877.Parent=v1876;v1872=19 -15 ;end if (v1872==(20 -14)) then v1878.TextStrokeTransparency=0.2;v1878.TextSize=6 + 5 ;v1878.Visible=false;v1879=Instance.new("Frame");v1879.Parent=v1873;v1879.AnchorPoint=Vector2.new(0.5,0.5);v1872=7;end if ((3 -2)==v1872) then v1874=Instance.new("Frame");v1874.Parent=v1873;v1874.BackgroundTransparency=1 -0 ;v1874.BorderSizePixel=0;v1874.Visible=false;v1875=Instance.new("UIStroke");v1872=1 + 1 ;end end end v32(v0.PlayerRemoving:Connect(function(v1880) if v1372[v1880] then local v2330=266 -(112 + 154) ;while true do if (0==v2330) then if v1372[v1880].Holder then v1372[v1880].Holder:Destroy();end v1372[v1880]=nil;break;end end end end));v32(v3.RenderStepped:Connect(function() v14=v7.CurrentCamera;if  not v14 then return;end local v1882=v38.getHRP();local v1883=v14.ViewportSize;for v1983,v1984 in ipairs(v0:GetPlayers()) do if (v1984~=v12) then if  not v1372[v1984] then v1373(v1984);end local v2536=v1372[v1984];local v2537=v1984.Character;local v2538=v2537 and v2537:FindFirstChild("HumanoidRootPart") ;local v2539=v2537 and v2537:FindFirstChildOfClass("Humanoid") ;local v2540= not v2539 or (v2539.Health>(0 -0)) ;if (v34.playerESP and v2538 and v2540) then local v2874,v2875=v14:WorldToViewportPoint(v2538.Position);if v2875 then local v3013=31 -(21 + 10) ;local v3014;local v3015;local v3016;local v3017;local v3018;while true do if (v3013==(1723 -(531 + 1188))) then if v34.espName then v2536.NameLbl.Visible=true;v2536.NameLbl.TextColor3=v34.espColor;v2536.NameLbl.Text=string.format("%s [%d ม.]",v1984.DisplayName or v1984.Name ,v3015);else v2536.NameLbl.Visible=false;end if v34.espTracer then local v3182=0 + 0 ;local v3183;local v3184;local v3185;local v3186;while true do if (v3182==(666 -(96 + 567))) then v2536.Tracer.Position=UDim2.new(0 -0 ,v3186.X,0 + 0 ,v3186.Y);v2536.Tracer.Size=UDim2.new(0 -0 ,v3185.Magnitude,0,1696.6 -(867 + 828) );v3182=8 -4 ;end if ((0 -0)==v3182) then v3183=Vector2.new(v1883.X/(4 -2) ,v1883.Y-12 );v3184=Vector2.new(v2874.X,v2874.Y + (v3017/(2 -0)) );v3182=1 + 0 ;end if ((1 -0)==v3182) then v3185=v3184-v3183 ;v3186=(v3183 + v3184)/(773 -(134 + 637)) ;v3182=2;end if (v3182==(1 + 3)) then v2536.Tracer.Rotation=math.deg(math.atan2(v3185.Y,v3185.X));break;end if (v3182==(1159 -(775 + 382))) then v2536.Tracer.Visible=true;v2536.Tracer.BackgroundColor3=v34.espColor;v3182=3;end end else v2536.Tracer.Visible=false;end break;end if (v3013==(0 -0)) then v3014=(v1882 and (v2538.Position-v1882.Position).Magnitude) or (v2538.Position-v14.CFrame.Position).Magnitude ;v3015=math.floor(v3014 * (607.28 -(45 + 562)) );v3016=(1/(v2874.Z * math.tan(math.rad(v14.FieldOfView * 0.5 )) * 2)) * (1862 -(545 + 317)) ;v3013=1 -0 ;end if (v3013==(1028 -(763 + 263))) then v2536.Box.Position=UDim2.new(0,v2874.X-(v3018/(1 + 1)) ,1750 -(512 + 1238) ,v2874.Y-(v3017/(1596 -(272 + 1322))) );v2536.Box.Size=UDim2.new(0 -0 ,v3018,1246 -(533 + 713) ,v3017);v2536.Box.Visible=v34.espBox or v34.espHealth or v34.espName ;v3013=31 -(14 + 14) ;end if (v3013==3) then v2536.BoxStroke.Enabled=v34.espBox;v2536.BoxStroke.Color=v34.espColor;if (v34.espHealth and v2539) then local v3188=825 -(499 + 326) ;local v3189;while true do if (v3188==0) then v2536.HealthBG.Visible=true;v3189=math.clamp(v2539.Health/math.max(v2539.MaxHealth,1 -0 ) ,0,1);v3188=425 -(104 + 320) ;end if (v3188==1) then v2536.HealthFill.Size=UDim2.new(1,1997 -(1929 + 68) ,v3189,0);v2536.HealthFill.BackgroundColor3=Color3.fromRGB((1578 -(1206 + 117)) * (1 -v3189) ,255 * v3189 ,65);break;end end else v2536.HealthBG.Visible=false;end v3013=3 + 1 ;end if (v3013==(1593 -(683 + 909))) then v3017=math.clamp(v3016 * (12.8 -8) ,18,632 -292 );v3018=math.clamp(v3017 * 0.62 ,789 -(772 + 5) ,1647 -(19 + 1408) );v2536.Holder.Visible=true;v3013=290 -(134 + 154) ;end end else v2536.Holder.Visible=false;end else v2536.Holder.Visible=false;end end end end));task.spawn(function() local v1884=0;local v1885;local v1886;local v1887;while true do if (v1884==(0 -0)) then v1885=0;v1886=os.clock();v1884=3 -2 ;end if (v1884==(1 + 0)) then v1887=nil;v1887=v32(v3.RenderStepped:Connect(function() if  not v37.ScreenGui.Parent then v1887:Disconnect();return;end v1885=v1885 + 1 + 0 ;local v2640=os.clock();if ((v2640-v1886)>=0.5) then local v2948=math.floor((v1885/(v2640-v1886)) + (202.5 -(10 + 192)) );v1885=0;v1886=v2640;local v2949=47 -(13 + 34) ;pcall(function() v2949=math.floor(v9.Network.ServerStatsItem["Data Ping"]:GetValue());end);v37.TeleLabel.Text=string.format("%d FPS • %d ms",v2948,v2949);if (v2948>=(1339 -(342 + 947))) then v37.TeleLabel.TextColor3=v21.AccentLight;elseif (v2948>=30) then v37.TeleLabel.TextColor3=Color3.fromRGB(1052 -797 ,1923 -(119 + 1589) ,143 -78 );else v37.TeleLabel.TextColor3=v21.DangerIcon;end end end));break;end end end);v38.shutdown=function() v30=false;for v1985,v1986 in pairs(v34) do if (type(v1986)=="boolean") then v34[v1985]=false;end end pcall(function() v119.setEasyFish(false);end);pcall(v38.stopFly);pcall(v38.restoreFog);pcall(v38.restoreBright);pcall(function() v119.clearHL();end);pcall(function() v107.cleanup();end);pcall(function() v3:Set3dRenderingEnabled(true);end);local v1888=v38.getHum();if v1888 then v14.CameraSubject=v1888;end for v1987,v1988 in ipairs(v31) do pcall(function() v1988:Disconnect();end);end pcall(function() if v37.BlurEffect then v37.BlurEffect:Destroy();end end);pcall(function() if v37.ScreenGui then v37.ScreenGui:Destroy();end end);pcall(function() local v1989=0 -0 ;local v1990;while true do if (v1989==(552 -(545 + 7))) then v1990=(getgenv and getgenv()) or _G ;v1990.PROSCRIPT_99N_UI=nil;break;end end end);end;end do local v1375=v37.CreateCategoryTab("ผู้เล่น","⌂",1,"การเคลื่อนไหว & แสง","สถานะ & วาร์ปหาผู้เล่น");local v1376=v37.CreateCategoryTab("ฟาร์ม","✿",5 -3 ,"ฟาร์มต้นไม้ & เก็บของ","ต่อสู้ (Kill Aura)");local v1377=v37.CreateCategoryTab("ดึงของ / ย้าย","⇄",3,"เป้าหมาย & เชื้อเพลิง / อาวุธ","อาหาร / เศษเหล็ก / ยา / เควสต์");local v1378=v37.CreateCategoryTab("เทเลพอร์ท","➤",2 + 2 ,"วาร์ปอัตโนมัติ & สำรวจแมพ","สถานที่ด่วน / ถ้ำ / ศัตรู");local v1379=v37.CreateCategoryTab("อัตโนมัติ","⚙",1708 -(494 + 1209) ,"สถานะ / สร้างฐาน / ปลูกต้นไม้","หาเด็ก / สัตว์เลี้ยง / วิหารป่า");local v1380=v37.CreateCategoryTab("เพิ่มเติม & ESP","◉",15 -9 ,"ตกปลา / กล่อง / ลดแล็ก","มองทะลุผู้เล่น (Player ESP)");local v1381=v37.CreateCategoryTab("ตั้งค่าเมนู","◈",1005 -(197 + 801) ,"ปรับแต่งธีมและฟอนต์","จัดการหน้าต่าง & บันทึกค่า");do v37.CreateToggle(v1375.Left,"อมตะ (กันดาเมจ + กันหิว)","ป้องกันดาเมจจากมอนสเตอร์/กับดัก ล็อกเลือดเต็ม และกันตายจากความหิว",v34.god,function(v1991) v34.god=v1991;v119.godWarned=false;if v1991 then local v2542=0;while true do if (v2542==0) then v119.installGod();v36("god",0.35 -0 ,v119.godTick);break;end end end end);v37.CreateSlider(v1375.Left,"ความเร็วการเดิน",77 -61 ,1104 -(919 + 35) ,14 + 2 ,function(v1994) v34.walk=v1994;end);v37.CreateSlider(v1375.Left,"พลังการกระโดด",201 -151 ,767 -(369 + 98) ,50,function(v1996) v34.jump=v1996;end);v37.CreateToggle(v1375.Left,"กระโดดไม่จำกัด","กระโดดกลางอากาศได้ไม่จำกัดครั้ง",false,function(v1998) v34.infJump=v1998;end);v37.CreateToggle(v1375.Left,"บินอิสระ (Fly)","บินตามมุมกล้อง รองรับทั้งปุ่มเดิน PC และจอยมือถือ",false,function(v2000) local v2001=1115 -(400 + 715) ;while true do if (v2001==(0 + 0)) then v34.fly=v2000;if  not v2000 then v38.stopFly();end break;end end end);v37.CreateSlider(v1375.Left,"ความเร็วการบิน",1,5 + 5 ,1,function(v2002) v34.flySpeed=v2002;end);v37.CreateToggle(v1375.Left,"เดินทะลุ (Noclip)","เดินทะลุสิ่งกีดขวางและกำแพงได้ทั้งหมด",false,function(v2004) v34.noclip=v2004;end);v37.CreateToggle(v1375.Left,"กันล้ม / กันกระเด็น","ป้องกันตัวละครล้มหรือปลิวกระเด็น",false,function(v2006) v34.antiRagdoll=v2006;end);v37.CreateToggle(v1375.Left,"แตะ/คลิกเพื่อวาร์ป","คอม: กด Ctrl + คลิก | มือถือ: แตะจุดบนพื้น (ตอนปิดเมนู)",false,function(v2008) local v2009=1325 -(744 + 581) ;while true do if (v2009==(0 + 0)) then v34.clickTP=v2008;if v2008 then v37.notify("เปิดโหมดแตะ/คลิกเพื่อวาร์ปแล้ว");end break;end end end);v37.CreateSectionLabel(v1375.Left,"แสงและมุมมอง");v37.CreateToggle(v1375.Left,"ปิดหมอก (No Fog)","ลบหมอกในป่าให้มองเห็นได้ชัดเจน",false,function(v2010) v34.noFog=v2010;if  not v2010 then v38.restoreFog();end end);v37.CreateToggle(v1375.Left,"เพิ่มแสงสว่าง (Fullbright)","เพิ่มความสว่างตอนกลางคืนและในถ้ำ",false,function(v2012) v34.bright=v2012;if  not v2012 then v38.restoreBright();end end);v37.CreateToggle(v1375.Left,"ล็อกเป็นกลางวัน (14:00)","ปรับเวลาในแมพให้สว่างตลอดเวลา",false,function(v2014) local v2015=1622 -(653 + 969) ;while true do if (v2015==(0 -0)) then v34.dayLock=v2014;if  not v2014 then v4.ClockTime=v38.lightOrig.ClockTime;end break;end end end);v37.CreateToggle(v1375.Left,"ซูมกล้องไกลไม่จำกัด","ปลดล็อกระยะซูมกล้องออกได้สูงสุด 2,000 หน่วย",false,function(v2016) v34.unlockZoom=v2016;v12.CameraMaxZoomDistance=(v2016 and (3631 -(12 + 1619))) or 128 ;end);v37.CreateToggle(v1375.Right,"เพิ่มเลือดออโต้ (Auto-Heal)","ใช้ผ้าพันแผลหรือชุดปฐมพยาบาลในกระเป๋า/ถุง/พื้นอัตโนมัติเมื่อเลือดต่ำ",false,function(v2019) v34.autoHeal=v2019;v38.healWarned=false;if v2019 then v36("autoHeal",163.4 -(103 + 60) ,v38.healTick);end end);v37.CreateToggle(v1375.Right,"ไม่หิว (No Hunger / อิ่มตลอด)","ล็อกหลอดความหิวและกินอาหารให้อัตโนมัติไม่ให้หิว",false,function(v2022) local v2023=0 -0 ;while true do if (v2023==(0 -0)) then v34.noHunger=v2022;if v2022 then v36("noHunger",0.3 -0 ,v38.noHungerTick);end break;end end end);v37.CreateSlider(v1375.Right,"ระดับเลือดที่จะป๊มยา (%)",5,95,60,function(v2024) v34.healPct=v2024;end);v37.CreateSectionLabel(v1375.Right,"จัดการผู้เล่นอื่น");local v1889=v37.CreateDropdown(v1375.Right,"เลือกผู้เล่น",function() local v2026={};for v2332,v2333 in ipairs(v0:GetPlayers()) do if (v2333~=v12) then v2026[ #v2026 + (1663 -(710 + 952)) ]={text=(v2333.DisplayName or v2333.Name)   .. " (@"   .. v2333.Name   .. ")" ,value=v2333};end end return v2026;end,function(v2027) v38.SelectedTargetPlayer=v2027;end,"แตะเพื่อเลือกผู้เล่น...");v37.CreateButton(v1375.Right,"วาร์ปไปหาผู้เล่นที่เลือก","วาร์ปไปหา",function() local v2029=v1889.Get();local v2030=v38.getHRP();local v2031=v2029 and v2029.Character and v2029.Character:FindFirstChild("HumanoidRootPart") ;if (v2030 and v2031) then v2030.AssemblyLinearVelocity=Vector3.zero;v2030.CFrame=v2031.CFrame * CFrame.new(1868 -(555 + 1313) ,1 + 0 ,3) ;v37.notify("วาร์ปไปหา "   .. v2029.Name );else v37.notify("กรุณาเลือกผู้เล่นก่อน");end end);v37.CreateToggle(v1375.Right,"แอบส่องมุมมองผู้เล่น (Spectate)","ย้ายกล้องไปดูมุมมองของผู้เล่นที่เลือก",false,function(v2032) v34.spectatePlayer=v2032;if  not v2032 then local v2546=v38.getHum();if v2546 then v14.CameraSubject=v2546;end elseif  not v1889.Get() then v37.notify("กรุณาเลือกผู้เล่นก่อน");end end);v37.CreateToggle(v1375.Right,"วาร์ปเกาะติดหลังผู้เล่น","วาร์ปติดตามหลังผู้เล่นที่เลือกต่อเนื่อง",false,function(v2034) local v2035=0 + 0 ;while true do if (v2035==(0 + 0)) then v34.followPlayer=v2034;if (v2034 and  not v1889.Get()) then v37.notify("กรุณาเลือกผู้เล่นก่อน");end break;end end end);v32(v0.PlayerAdded:Connect(function() v1889.Refresh();end));v32(v0.PlayerRemoving:Connect(function(v2036) if (v38.SelectedTargetPlayer==v2036) then local v2547=1468 -(1261 + 207) ;local v2548;while true do if ((253 -(245 + 7))==v2547) then v34.followPlayer=false;v2548=v38.getHum();v2547=749 -(212 + 535) ;end if (0==v2547) then v38.SelectedTargetPlayer=nil;v34.spectatePlayer=false;v2547=4 -3 ;end if (v2547==(1478 -(905 + 571))) then if v2548 then v14.CameraSubject=v2548;end break;end end end task.defer(v1889.Refresh);end));end do v37.CreateToggle(v1376.Left,"ออโต้ตัดไม้ (ฟาร์มต้นไม้)","ตัดต้นไม้อัตโนมัติพร้อมแสดงแถบเลือดต้นไม้",false,function(v2037) local v2038=0 -0 ;while true do if (v2038==0) then v34.autoChop=v2037;if v2037 then v107.ensureLoop();end break;end end end);v37.CreateToggle(v1376.Left,"วาร์ปไปหาต้นไม้ที่ตัด","วาร์ปเหนือต้นไม้เพื่อตัดให้ครบทั้งแมพ",false,function(v2039) v34.chopTP=v2039;end);v37.CreateSlider(v1376.Left,"ระยะการฟาร์มต้นไม้",1 -0 ,150,150,function(v2041) v34.chopDist=v2041;end);v37.CreateSlider(v1376.Left,"จำนวนครั้งที่ตีต่อต้น",3 -2 ,80,30,function(v2043) v34.chopMaxHits=v2043;end);v37.CreateToggle(v1376.Left,"ออโต้ทำอาหาร","ดึงเนื้อดิบไปย่างเหนือกองไฟอัตโนมัติ",false,function(v2045) v34.autoCook=v2045;if v2045 then v36("autoCook",1 + 2 ,v38.cookTick);end end);v37.CreateSectionLabel(v1376.Left,"เก็บของ & โต้ตอบอัตโนมัติ");v37.CreateToggle(v1376.Left,"ออโต้เก็บเหรียญทอง","วาร์ปและเก็บเหรียญทองรอบแมพอัตโนมัติ",false,function(v2047) local v2048=1463 -(522 + 941) ;while true do if (v2048==0) then v34.autoCoin=v2047;if v2047 then v36("autoCoin",1.5,v38.coinTick);end break;end end end);v37.CreateToggle(v1376.Left,"ออโต้เก็บดอกไม้","เก็บดอกไม้ในป่าอัตโนมัติ",false,function(v2049) local v2050=0;while true do if (v2050==(1511 -(292 + 1219))) then v34.autoFlower=v2049;if v2049 then v36("autoFlower",1113.5 -(787 + 325) ,v38.flowerTick);end break;end end end);v37.CreateToggle(v1376.Left,"กดโต้ตอบทันที (Instant E)","ไม่ต้องกดปุ่มค้างเวลาเปิดกล่องหรือเก็บของ",false,function(v2051) v34.instantInteract=v2051;if v2051 then for v2651,v2652 in ipairs(v7:GetDescendants()) do if v2652:IsA("ProximityPrompt") then pcall(function() v2652.HoldDuration=0;end);end end end end);v37.CreateToggle(v1376.Right,"คิลออร่า (Kill Aura)","โจมตีมอนสเตอร์และศัตรูรอบตัวอัตโนมัติ",false,function(v2053) v34.kill=v2053;v38.weaponWarned=false;if v2053 then v36("kill",0.2 -0 ,v38.killTick);end end);v37.CreateSlider(v1376.Right,"ระยะการคิลออร่า",9 + 1 ,300,229 -129 ,function(v2056) v34.killRange=v2056;end);v37.CreateToggle(v1376.Right,"วาร์ปประชิดเป้าหมาย","วาร์ปเข้าหาศัตรูที่อยู่ไกลโดยอัตโนมัติ",false,function(v2058) v34.killTP=v2058;end);v37.CreateInfoNote(v1376.Right,"ต้องมีอาวุธ (ดาบ / หอก / ขวาน / เลื่อย) อยู่ในกระเป๋าหรือในมือ สคริปต์จะสลับถือให้อัตโนมัติ");end do v37.CreateDropdown(v1377.Left,"เลือกเป้าหมายการดึง",{"ตัวละคร","กองไฟ","โต๊ะคราฟ"},function(v2060) v38.pullTargetName=v2060;end,"ตัวละคร",false);v37.CreateSlider(v1377.Left,"จำนวนที่ต้องการดึงต่อรอบ",1 + 0 ,10 + 40 ,322 -(33 + 279) ,function(v2062) v38.pullCount=v2062;end);v37.CreateButton(v1377.Left,"ตั้งตำแหน่งกองไฟ = จุดที่ยืนอยู่","ตั้งจุดกองไฟ",function() local v2064=0;local v2065;while true do if ((0 + 0)==v2064) then v2065=v38.getHRP();if v2065 then v38.fireOverride=v2065.Position;v37.notify("ตั้งตำแหน่งกองไฟเป็นจุดที่ยืนอยู่แล้ว");end break;end end end);v37.CreateButton(v1377.Left,"รีเซ็ตตำแหน่งกองไฟอัตโนมัติ","รีเซ็ต",function() local v2066=1353 -(1338 + 15) ;while true do if (v2066==(1423 -(528 + 895))) then v38.fireOverride=nil;v38.fireCache=nil;v2066=1 + 0 ;end if (v2066==(1925 -(1606 + 318))) then v37.notify("รีเซ็ตตำแหน่งกองไฟกลับเป็นค่าเริ่มต้นแล้ว");break;end end end);local function v1890(v2067,v2068,v2069,v2070,v2071,v2072) local v2073=1819 -(298 + 1521) ;local v2074;local v2075;while true do if (v2073==1) then v2075=nil;v2075=v37.CreateToggle(v2067,v2071,"",false,function(v2878) local v2879="pull_"   .. v2072 ;v34[v2879]=v2878;if v2878 then if ( #v2074.GetAll()==(0 -0)) then local v3099=310 -(154 + 156) ;while true do if (v3099==0) then v37.notify("กรุณาเลือกรายการก่อน");v34[v2879]=false;v3099=3 -2 ;end if (v3099==(1 -0)) then v2075.Set(false,true);return;end end end v36(v2879,1.5,function() for v3100,v3101 in ipairs(v2074.GetAll()) do if  not (v30 and v34[v2879]) then break;end v38.pullItems(v3101,v38.pullCount);end end);end end);break;end if (v2073==(1115 -(712 + 403))) then v37.CreateSectionLabel(v2067,v2068);v2074=v37.CreateDropdown(v2067,v2069   .. " (เลือกได้หลายอัน)" ,v2070,function() end,"แตะเพื่อเลือก...",true);v2073=451 -(168 + 282) ;end end end v1890(v1377.Left,"เชื้อเพลิง","เลือกเชื้อเพลิง",v38.FUEL,"ดึง / เติมเชื้อเพลิงต่อเนื่อง","fuel");v1890(v1377.Left,"อาวุธ","เลือกอาวุธ",v38.WEAPONS,"ดึงอาวุธต่อเนื่อง","weapon");v37.CreateSectionLabel(v1377.Left,"ไอเทมทั้งหมดบนพื้น (รีเฟรชออโต้)");local v1891=v37.CreateDropdown(v1377.Left,"เลือกไอเทมบนพื้น (เลือกได้หลายอัน)",function() local v2076=0 -0 ;local v2077;local v2078;local v2079;local v2080;while true do if (v2076==(1 + 0)) then if v2079 then for v3021,v3022 in ipairs(v2079:GetChildren()) do local v3023=0;while true do if (v3023==0) then if  not v2077[v3022.Name] then local v3192=0;while true do if (0==v3192) then v2077[v3022.Name]=0;v2078[ #v2078 + 1 + 0 ]=v3022.Name;break;end end end v2077[v3022.Name]=v2077[v3022.Name] + 1 ;break;end end end end table.sort(v2078);v2076=5 -3 ;end if (v2076==(1453 -(1242 + 209))) then v2080={};for v2881,v2882 in ipairs(v2078) do v2080[ #v2080 + (680 -(20 + 659)) ]={text=v2882   .. " ("   .. v2077[v2882]   .. ")" ,value=v2882};end v2076=2 + 1 ;end if (v2076==3) then return v2080;end if (v2076==0) then v2077,v2078={},{};v2079=v38.itemsFolder();v2076=1 + 0 ;end end end,function() end,"แตะเพื่อเลือกไอเทม...",true);v37.CreateButton(v1377.Left,"ดึงไอเทมบนพื้นที่เลือกทั้งหมด","ดึงทันที",function() local v2081=v1891.GetAll();if ( #v2081==(0 -0)) then local v2549=0;while true do if (v2549==(0 -0)) then v37.notify("กรุณาเลือกไอเทมก่อน");return;end end end local v2082=619 -(427 + 192) ;for v2334,v2335 in ipairs(v2081) do v2082=v2082 + v38.pullItems(v2335,v38.pullCount) ;end v37.notify("ดึงแล้ว "   .. v2082   .. " ชิ้น ("   ..  #v2081   .. " ชนิด)" );end);v1890(v1377.Right,"อาหาร","เลือกอาหาร",v38.FOODS,"ดึงอาหารที่เลือกต่อเนื่อง","food");v1890(v1377.Right,"เศษเหล็ก & ชิ้นส่วน","เลือกเศษเหล็ก",v38.SCRAP,"ดึงเศษเหล็กต่อเนื่อง","scrap");v1890(v1377.Right,"ยา & ชุดปฐมพยาบาล","เลือกยา",v38.MEDS,"ดึงยาต่อเนื่อง","med");v1890(v1377.Right,"เควสต์ & กุญแจ","เลือกเควสต์ไอเทม",v38.QUEST,"ดึงเควสต์ไอเทมต่อเนื่อง","quest");task.spawn(function() while v30 do task.wait(6 -3 );if v1891 then pcall(v1891.Refresh);end end end);end do local v1892=0;local v1893;local v1894;local v1895;while true do if (v1892==(2 + 1)) then v1893=v37.CreateDropdown(v1378.Left,"เลือกสถานที่",function() local v2655=1947 -(1427 + 520) ;local v2656;while true do if (v2655==0) then v2656={};for v3073,v3074 in ipairs(v119.mapPlaces()) do v2656[ #v2656 + 1 + 0 ]={text=v3074.th   .. " ("   .. math.floor(v3074.pos.X)   .. ", "   .. math.floor(v3074.pos.Z)   .. ")" ,value=v3074};end v2655=3 -2 ;end if (v2655==(1 + 0)) then return v2656;end end end,function() end,"แตะเพื่อเลือกสถานที่...",false);v37.CreateButton(v1378.Left,"วาร์ปไปสถานที่ที่เลือก","วาร์ปทันที",function() local v2657=1232 -(712 + 520) ;local v2658;while true do if (v2657==0) then v2658=v1893.Get();if v2658 then v119.tpGround(v2658.pos,v2658.th);else v37.notify("กรุณาเลือกสถานที่ก่อน");end break;end end end);v37.CreateToggle(v1378.Left,"ออโต้สำรวจแมพ","บินวนเป็นวงกว้างรอบกองไฟที่ความสูง 150 เมื่อปิดจะกลับกองไฟ",false,function(v2659) v34.explore=v2659;if v2659 then v107.startExplore();else v107.stopExplore();end end);v1892=4;end if (6==v1892) then v37.CreateButton(v1378.Right,"เข้าถ้ำ 1 (ด้านใน)","วาร์ป",function() local v2661=v7:GetAttribute("CaveTeleport_Entrance1");if (typeof(v2661)~="CFrame") then v2661=v119.CAVE_ENTRANCE1;end v38.tpTo(v2661);end);v37.CreateSectionLabel(v1378.Right,"วาร์ปหาศัตรู / มอนสเตอร์");v1895=v37.CreateDropdown(v1378.Right,"เลือกชนิดศัตรู",function() local v2662,v2663,v2664={},{},v38.charactersFolder();if v2664 then for v3024,v3025 in ipairs(v2664:GetChildren()) do if (v3025:IsA("Model") and  not v2662[v3025.Name]) then local v3102=0;while true do if (v3102==(0 -0)) then v2662[v3025.Name]=true;v2663[ #v2663 + 1 ]=v3025.Name;break;end end end end end table.sort(v2663);return v2663;end,function() end,"แตะเพื่อเลือกศัตรู...",false);v1892=1353 -(565 + 781) ;end if (v1892==(569 -(35 + 530))) then v37.CreateSlider(v1378.Left,"รัศมีสำรวจสูงสุด",200,2000,494 + 506 ,function(v2665) v34.exploreMax=v2665;end);v1894={"Jungle Temple","Jungle Fight Pit","Jungle Mammoth Ruins","Jungle MiniTemple1","Jungle MiniTemple2","Jungle MiniTemple3","Jungle MiniTemple4"};for v2667,v2668 in ipairs(v1894) do v37.CreateButton(v1378.Right,v119.PLACE_TH[v2668],"วาร์ป",function() v119.tpPlaceBase(v2668);end);end v1892=5;end if (v1892==(30 -23)) then v37.CreateButton(v1378.Right,"วาร์ปไปหาศัตรูที่ใกล้สุด","วาร์ป",function() local v2669,v2670,v2671=v1895.Get(),v38.charactersFolder(),v38.getHRP();if  not (v2669 and v2670 and v2671) then v37.notify("กรุณาเลือกชนิดศัตรูก่อน");return;end local v2672,v2673;for v2884,v2885 in ipairs(v2670:GetChildren()) do if (v2885.Name==v2669) then local v3026=1169 -(854 + 315) ;local v3027;while true do if (v3026==0) then v3027=v38.posOf(v2885);if v3027 then local v3196=v38.dist(v3027,v2671.Position);if ( not v2673 or (v3196<v2673)) then v2672,v2673=v3027,v3196;end end break;end end end end if v2672 then v38.tpTo(CFrame.new(v2672 + Vector3.new(0 -0 ,1 + 2 ,52 -(31 + 13) ) ));else v37.notify("ไม่พบศัตรูชนิดนี้");end end);break;end if (v1892==2) then v37.CreateButton(v1378.Left,"บันทึกพิกัดจุดยืนปัจจุบัน","เซฟพิกัด",function() local v2674=0 -0 ;local v2675;while true do if (v2674==(0 -0)) then v2675=v38.getHRP();if v2675 then local v3103=0 + 0 ;while true do if (v3103==(563 -(281 + 282))) then v38.SavedWaypointCFrame=v2675.CFrame;v37.notify(string.format("บันทึกพิกัดแล้ว (%.0f, %.0f, %.0f)",v2675.Position.X,v2675.Position.Y,v2675.Position.Z));break;end end end break;end end end);v37.CreateButton(v1378.Left,"วาร์ปกลับไปยังจุดที่บันทึกไว้","วาร์ปกลับ",function() local v2676=0 -0 ;local v2677;while true do if (v2676==(0 + 0)) then v2677=v38.getHRP();if (v2677 and v38.SavedWaypointCFrame) then v2677.AssemblyLinearVelocity=Vector3.zero;v2677.CFrame=v38.SavedWaypointCFrame;v37.notify("วาร์ปกลับจุดที่บันทึกไว้แล้ว");else v37.notify("กรุณากด 'เซฟพิกัด' ก่อน");end break;end end end);v37.CreateSectionLabel(v1378.Left,"สถานที่ในแมพ & สำรวจ");v1892=952 -(216 + 733) ;end if (v1892==0) then v37.CreateToggle(v1378.Left,"วาร์ปไปกองไฟเมื่อเลือดน้อย","หนีกลับกองไฟอัตโนมัติเมื่อเลือดลดต่ำกว่าที่กำหนด",false,function(v2678) local v2679=0;while true do if (v2679==0) then v34.warpLow=v2678;if v2678 then v36("warpLow",0.5,v119.lowHpTick);end break;end end end);v37.CreateSlider(v1378.Left,"เลือดต่ำกว่า (%)",5,1937 -(137 + 1710) ,30,function(v2680) v34.warpHP=v2680;end);v37.CreateToggle(v1378.Left,"วาร์ปไปกองไฟตอนกลางคืน","วาร์ปกลับกองไฟอัตโนมัติเมื่อเข้าสู่ช่วงกลางคืน",false,function(v2682) v34.warpNight=v2682;v119.resetNight();if v2682 then v36("warpNight",1,v119.nightTick);end end);v1892=1;end if (1==v1892) then v37.CreateSectionLabel(v1378.Left,"จุดสำคัญ & พิกัดส่วนตัว");v37.CreateButton(v1378.Left,"วาร์ปไปกองไฟหลัก (Campground)","วาร์ปไปกองไฟ",function() if  not v119.warpFire() then v37.notify("ไม่พบกองไฟหลัก");end end);v37.CreateButton(v1378.Left,"วาร์ปไปต้นไม้ใกล้สุด","วาร์ปไปต้นไม้",function() local v2684=0 -0 ;local v2685;local v2686;while true do if (v2684==0) then v107.refresh();v2685=v107.nearest();v2684=1;end if (v2684==(539 -(100 + 438))) then v2686=v2685 and v38.posOf(v2685) ;if v2686 then v38.tpTo(CFrame.new(v2686 + Vector3.new(1371 -(205 + 1160) ,2 + 0 ,0 + 0 ) ));else v37.notify("ไม่พบต้นไม้");end break;end end end);v1892=1307 -(535 + 770) ;end if (v1892==(1 + 4)) then v37.CreateButton(v1378.Right,"บ่อน้ำที่ใกล้สุด","วาร์ป",function() v119.tpPlaceBase("Pond");end);v37.CreateSectionLabel(v1378.Right,"จุดวาร์ปถ้ำ");for v2687=1 + 0 ,1999 -(211 + 1783)  do v37.CreateButton(v1378.Right,"ปากถ้ำ "   .. v2687   .. " (ทางออกพื้นผิว)" ,"วาร์ป",function() local v2886=v7:GetAttribute("CaveTeleport_Exit"   .. v2687 );if (typeof(v2886)~="CFrame") then v2886=v119.CAVE_EXIT[v2687];end if v2886 then v38.tpTo(v2886);else v37.notify("ยังไม่มีข้อมูลถ้ำ "   .. v2687 );end end);end v1892=1 + 5 ;end end end do local v1896=1429 -(1236 + 193) ;while true do if (v1896==(910 -(793 + 117))) then v37.CreateToggle(v1379.Left,"ไม่หิว (No Hunger / อิ่มตลอด)","ล็อกค่าความหิวและกินอาหารเติมหลอดอัตโนมัติ",false,function(v2688) v34.noHunger=v2688;if v2688 then v36("noHunger",0.3,v38.noHungerTick);end end);v37.CreateDropdown(v1379.Left,"เลือกอาหารอัตโนมัติ",v38.FOODS,function(v2690) v34.foodChoice=v2690;end,"เลือกอาหารอัตโนมัติ...",false);v37.CreateToggle(v1379.Left,"กินข้าวออโต้ (Auto-Eat)","กินอาหารอัตโนมัติเมื่อหลอดความหิวต่ำกว่าที่ตั้งไว้",false,function(v2692) v34.autoEat=v2692;v38.hungerWarned=false;if v2692 then v36("autoEat",1893 -(1607 + 285) ,v38.eatTick);end end);v37.CreateSlider(v1379.Left,"กินเมื่อความหิวต่ำกว่า (%)",865 -(747 + 113) ,2071 -(80 + 1896) ,241 -191 ,function(v2695) v34.eatPct=v2695;end);v1896=1 -0 ;end if (v1896==(6 + 0)) then v37.CreateToggle(v1379.Right,"ออโต้เทมสัตว์","ให้อาหารสัตว์ที่สามารถเชื่องได้อัตโนมัติ",false,function(v2697) local v2698=0;while true do if (v2698==(0 -0)) then v34.autoTame=v2697;if v2697 then v36("autoTame",2 + 0 ,v119.tameTick);end break;end end end);v37.CreateToggle(v1379.Right,"สตั้นกวางอัตโนมัติ","ใช้ไฟฉายส่องสตั้นกวางเมื่อเข้าใกล้",false,function(v2699) v34.stunDeer=v2699;if v2699 then v36("stunDeer",0.6 -0 ,v119.stunDeerTick);end end);v37.CreateToggle(v1379.Right,"แก้วัดป่าอัตโนมัติ (Auto Solve)","วาร์ปและกดกลไกวิหารป่าอัตโนมัติ",false,function(v2701) v34.temple=v2701;if v2701 then v36("temple",3,v119.templeTick);end end);v37.CreateToggle(v1379.Right,"กันหลุดเกม (Anti-AFK)","ป้องกันโดนเตะออกจากเซิร์ฟเวอร์เมื่อยืนนิ่ง",true,function(v2703) v34.antiAFK=v2703;end);break;end if (v1896==(3 + 2)) then v37.CreateToggle(v1379.Left,"ตัดต้นไม้ติดเชื้อ","ฟาร์มต้นไม้ติดเชื้อ (Webbed Tree) อัตโนมัติ",false,function(v2705) local v2706=0;while true do if ((0 + 0)==v2706) then v34.chopInfected=v2705;if v2705 then v107.ensureLoop();end break;end end end);v37.CreateToggle(v1379.Right,"ออโต้ขโมยเด็ก (Auto Kid)","วาร์ปไปหาเด็กที่หายและเก็บใส่ถุงอัตโนมัติ",false,function(v2707) v34.autoKid=v2707;v119.resetKids();if v2707 then v36("autoKid",0.25 -0 ,v119.kidTick);end end);v37.CreateToggle(v1379.Right,"ออโต้โหลดแมพ","บินวนโหลดพื้นที่แมพ 1 รอบแล้วกลับกองไฟอัตโนมัติ",false,function(v2709) local v2710=0;while true do if (v2710==(454 -(246 + 208))) then v34.autoLoadMap=v2709;if v2709 then task.spawn(v119.loadMapTick);elseif v107.isExploring() then v107.stopExplore("autoLoadMap");end break;end end end);v37.CreateSectionLabel(v1379.Right,"สัตว์เลี้ยง / ป้องกันตัว / วิหารป่า");v1896=6;end if (v1896==(1895 -(614 + 1278))) then v37.CreateSlider(v1379.Left,"จำนวนต้นที่ปลูกรอบกองไฟ",2 + 1 ,354 -(249 + 65) ,12,function(v2711) v34.plantCount=v2711;end);v37.CreateButton(v1379.Left,"ปลูกรอบกองไฟเป็นวงกลม","ปลูกวงกลม",function() task.spawn(v119.plantAround,"circle");end);v37.CreateButton(v1379.Left,"ปลูกรอบกองไฟเป็นสี่เหลี่ยม","ปลูกสี่เหลี่ยม",function() task.spawn(v119.plantAround,"square");end);v37.CreateButton(v1379.Left,"ปลูกรอบกองไฟเป็นสามเหลี่ยม","ปลูกสามเหลี่ยม",function() task.spawn(v119.plantAround,"triangle");end);v1896=4;end if (v1896==(2 -1)) then v37.CreateToggle(v1379.Left,"เติมไฟอัตโนมัติ","นำท่อนไม้เติมเข้ากองไฟหลักตามรอบเวลา",false,function(v2713) local v2714=1275 -(726 + 549) ;while true do if (v2714==0) then v34.autoFuel=v2713;if v2713 then task.spawn(function() while v30 and v34.autoFuel  do local v3165=0;while true do if (0==v3165) then pcall(v38.fuelTick);v35("autoFuel",v34.fuelEvery);break;end end end end);end break;end end end);v37.CreateSlider(v1379.Left,"เติมทุก ๆ (วินาที)",4 + 1 ,60,1444 -(916 + 508) ,function(v2715) v34.fuelEvery=v2715;end);v37.CreateSectionLabel(v1379.Left,"ออโต้สร้าง & ปลูกต้นไม้");v37.CreateButton(v1379.Left,"วางท่อนไม้เป็นวงกลม","สร้างวงกลม",function() v119.buildShape("circle");end);v1896=2;end if (v1896==(6 -4)) then v37.CreateButton(v1379.Left,"วางท่อนไม้เป็นสามเหลี่ยม","สร้างสามเหลี่ยม",function() v119.buildShape("triangle");end);v37.CreateButton(v1379.Left,"วางท่อนไม้เป็นสี่เหลี่ยม","สร้างสี่เหลี่ยม",function() v119.buildShape("square");end);v37.CreateButton(v1379.Left,"เริ่มปลูกต้นไม้ออโต้ (รอบตัว)","ปลูกทั้งหมด",function() task.spawn(v119.plantAll);end);v37.CreateSlider(v1379.Left,"ระยะห่างปลูกจากกองไฟ",8 + 4 ,45,345 -(140 + 183) ,function(v2717) v34.plantRadius=v2717;end);v1896=3 + 0 ;end if (v1896==(568 -(297 + 267))) then v37.CreateSectionLabel(v1379.Left,"ถ้ำค้างคาว & Hard Mode");v37.CreateToggle(v1379.Left,"เติมไฟคริสตัล","ตีคบเพลิงคริสตัลอัตโนมัติเมื่ออยู่ใกล้",false,function(v2719) local v2720=0;while true do if (v2720==0) then v34.crystal=v2719;if v2719 then v36("crystal",2 + 0 ,v119.crystalTick);end break;end end end);v37.CreateButton(v1379.Left,"เปิดโหมดยาก (Hard Mode)","วาร์ปและเปิดใช้งาน",v119.openHardMode);v37.CreateToggle(v1379.Left,"ไฮไลท์สิ่งมีชีวิตติดเชื้อ","แสดงไฮไลท์มอนสเตอร์และต้นไม้ติดเชื้อ",false,function(v2721) v34.infectedHL=v2721;if v2721 then v36("infectedHL",3,v119.infectedHLTick);else v119.clearHL("inf");end end);v1896=347 -(37 + 305) ;end end end do local v1897=1266 -(323 + 943) ;while true do if (v1897==(0 + 0)) then v37.CreateToggle(v1380.Left,"ตกปลาง่ายขึ้น (Easy Fish)","จับปลาอัตโนมัติทันทีที่เบ็ดติด",false,function(v2723) local v2724=0 -0 ;while true do if (0==v2724) then v34.easyFish=v2723;v119.setEasyFish(v2723);break;end end end);v37.CreateButton(v1380.Left,"ไม่มีวันหนาว (ล้างสภาพอากาศ)","ล้างหิมะ/อากาศ",v119.noColdDays);v37.CreateSectionLabel(v1380.Left,"จัดการหีบ & กล่องสมบัติ");v37.CreateToggle(v1380.Left,"มองทะลุหีบ (Chest ESP)","ไฮไลท์กล่องสมบัติทั้งหมดให้เห็นทะลุกำแพง",false,function(v2725) v34.chestHL=v2725;if v2725 then v36("chestHL",1538 -(394 + 1141) ,v119.chestHLTick);else v119.clearHL("chest");end end);v1897=1 + 0 ;end if (v1897==(1 + 2)) then v37.CreateToggle(v1380.Right,"แสดงกรอบผู้เล่น (Box ESP)","แสดงกรอบสี่เหลี่ยมรอบตัวผู้เล่น",true,function(v2727) v34.espBox=v2727;end);v37.CreateToggle(v1380.Right,"แสดงชื่อและระยะห่าง","แสดงชื่อและระยะห่างเป็นเมตรเหนือศีรษะ",true,function(v2729) v34.espName=v2729;end);v37.CreateToggle(v1380.Right,"แสดงหลอดเลือด","แสดงแถบพลังชีวิตด้านข้างกรอบ",true,function(v2731) v34.espHealth=v2731;end);v37.CreateToggle(v1380.Right,"แสดงเส้นชี้ตำแหน่ง (Tracer)","ลากเส้นจากด้านล่างจอไปหาผู้เล่น",false,function(v2733) v34.espTracer=v2733;end);break;end if (v1897==(1 + 0)) then v37.CreateToggle(v1380.Left,"เปิดกล่องไวอัตโนมัติ","เปิดกล่องที่อยู่ใกล้ตัวโดยอัตโนมัติ",false,function(v2735) v34.fastOpen=v2735;if v2735 then v36("fastOpen",0.5 -0 ,v119.fastOpenTick);end end);v37.CreateButton(v1380.Left,"เปิดกล่องทั้งแมพ","เปิดทุกกล่อง",function() task.spawn(v119.openAllChests);end);v37.CreateButton(v1380.Left,"ดึงของที่ได้จากกล่อง","ดึงของทั้งหมด",function() task.spawn(v119.pullChestLoot);end);v37.CreateSectionLabel(v1380.Left,"ลดแล็ก & ประหยัดแบต");v1897=2 -0 ;end if (v1897==(2 + 0)) then v37.CreateToggle(v1380.Left,"ลบสิ่งไม่จำเป็น (ลดแล็ก)","ลบหญ้าและพุ่มไม้ลดภาระเครื่อง",false,function(v2737) v34.lag=v2737;if v2737 then v36("lag",10,v119.lagTick);else pcall(function() v4.GlobalShadows=v38.lightOrig.GlobalShadows;end);end end);v37.CreateToggle(v1380.Left,"ปิดเรนเดอร์ 3D (ประหยัดแบต)","ปิดภาพ 3D ชั่วคราวตอนเปิดฟาร์มทิ้งไว้",false,function(v2739) local v2740=0;while true do if (0==v2740) then v34.disable3D=v2739;pcall(function() v3:Set3dRenderingEnabled( not v2739);end);break;end end end);v37.CreateToggle(v1380.Right,"เปิด/ปิด มองทะลุผู้เล่น (ESP)","แสดงกรอบ ชื่อ ระยะ และหลอดเลือดของผู้เล่นอื่น",false,function(v2741) v34.playerESP=v2741;end);v37.CreateColorPalette(v1380.Right,"เลือกสี ESP ผู้เล่น",v22,function(v2743) v34.espColor=v2743;end);v1897=3 + 0 ;end end end do local function v1898(v2083) local v2084=529 -(87 + 442) ;local v2085;while true do if ((807 -(13 + 792))==v2084) then for v2887,v2888 in ipairs(v37.ThemeListeners) do pcall(v2888);end break;end if (v2084==(0 + 0)) then v2085=v20[v2083];if  not v2085 then return;end v2084=1 + 0 ;end if (v2084==1) then v34.uiTheme=v2083;for v2889,v2890 in pairs(v2085) do v21[v2889]=v2890;end v2084=2 + 0 ;end end end local v1899=v37.CreateDropdown(v1381.Left,"เลือกธีมสีเมนู",{"เขียวมรกต-ดำ","เขียวนีออน-ไซเบอร์","ดำมินิมอล","น้ำเงินมิดไนท์","ม่วงอเมทิสต์"},function(v2086) local v2087=0 + 0 ;while true do if (v2087==0) then v1898(v2086);v37.ShowToast("เปลี่ยนธีมเมนูแล้ว",v2086);break;end end end,"เขียวมรกต-ดำ",false);local v1900=v37.CreateSlider(v1381.Left,"ขนาดตัวอักษร (%)",252 -162 ,1141 -(660 + 356) ,v34.uiFontScale,function(v2088) v37.ApplyFontScale(v2088);end);local v1901=v37.CreateSlider(v1381.Left,"ความโปร่งใสพื้นหลัง (%)",0 -0 ,73 + 7 ,4,function(v2089) v37.ApplyTransparency(v2089/(2050 -(1111 + 839)) );end);local v1902=v37.CreateToggle(v1381.Left,"เบลอฉากหลังขณะเปิดเมนู","เปิดเอฟเฟกต์เบลอฉากหลังเพื่อความสบายตา",false,function(v2090) v34.uiBlur=v2090;v37.BlurEffect.Enabled=v2090 and v37.isWindowOpen and  not v37.isMinimized ;if v37.BlurEffect.Enabled then v26(v37.BlurEffect,v24,{Size=963 -(496 + 455) });end end);local v1903="ProScript_99Nights_UIConfig.json";local function v1904() local v2093=0;local v2094;local v2095;while true do if (v2093==(698 -(66 + 632))) then if (type(writefile)~="function") then local v2959=0;while true do if (v2959==(0 -0)) then v37.notify("ตัวรันนี้ไม่รองรับการบันทึกไฟล์");return;end end end v2094={uiTheme=v34.uiTheme,uiFontScale=v34.uiFontScale,uiTransparency=v34.uiTransparency,uiBlur=v34.uiBlur};v2093=1137 -(441 + 695) ;end if (1==v2093) then v2095=pcall(function() writefile(v1903,v10:JSONEncode(v2094));end);v37.notify((v2095 and "บันทึกการตั้งค่าเมนูแล้ว") or "บันทึกไม่สำเร็จ" );break;end end end local function v1905(v2096) if ((type(readfile)~="function") or (type(isfile)~="function")) then return;end if  not isfile(v1903) then if  not v2096 then v37.notify("ยังไม่มีไฟล์ตั้งค่าที่บันทึกไว้");end return;end local v2097,v2098=pcall(function() return v10:JSONDecode(readfile(v1903));end);if (v2097 and (type(v2098)=="table")) then if (v2098.uiTheme and v20[v2098.uiTheme]) then v1898(v2098.uiTheme);v1899.SetText(v2098.uiTheme);end if (type(v2098.uiFontScale)=="number") then local v2892=0 -0 ;while true do if (v2892==(0 -0)) then v37.ApplyFontScale(v2098.uiFontScale);v1900.Set(v2098.uiFontScale,true);break;end end end if (type(v2098.uiTransparency)=="number") then v37.ApplyTransparency(v2098.uiTransparency);v1901.Set(math.floor((v2098.uiTransparency * 100) + (0.5 -0) ),true);end if (type(v2098.uiBlur)=="boolean") then local v2893=0 + 0 ;while true do if (v2893==(1839 -(286 + 1552))) then v37.BlurEffect.Enabled=v2098.uiBlur and v37.isWindowOpen and  not v37.isMinimized ;break;end if (v2893==(1277 -(1016 + 261))) then v34.uiBlur=v2098.uiBlur;v1902.Set(v2098.uiBlur,true);v2893=1;end end end if  not v2096 then v37.notify("โหลดการตั้งค่าเมนูสำเร็จ");end end end v37.CreateButton(v1381.Left,"บันทึกการตั้งค่าหน้าตาเมนู","บันทึกตั้งค่า",v1904);v37.CreateButton(v1381.Left,"โหลดการตั้งค่าหน้าตาเมนู","โหลดตั้งค่า",function() v1905(false);end);v37.CreateButton(v1381.Right,"รีเซ็ตตำแหน่งปุ่มเปิด/ปิด","ซ้ายบนกลางๆ",function() local v2099=1320 -(708 + 612) ;while true do if (v2099==(0 -0)) then v26(v37.OpenButton,v24,{Position=v37.DefaultOpenBtnPos});v37.notify("รีเซ็ตตำแหน่งปุ่มเปิด/ปิดแล้ว");break;end end end);v37.CreateButton(v1381.Right,"คืนค่าขนาดหน้าต่าง","ขนาดมาตรฐาน",function() local v2100=0 + 0 ;while true do if (v2100==(379 -(113 + 266))) then if v37.isMinimized then local v2960=0;while true do if (v2960==2) then v37.BodyFrame.Visible=true;v37.ResizeHandle.Visible=true;break;end if (v2960==(1171 -(979 + 191))) then v37.TopDivider.Visible=true;v37.TopFix.Visible=true;v2960=2 -0 ;end if (v2960==(1735 -(339 + 1396))) then v37.isMinimized=false;v37.MinBarV.Visible=false;v2960=1 + 0 ;end end end v26(v37.MainFrame,v24,{Position=UDim2.new(0.5 + 0 ,0 -0 ,0.5 + 0 ,0 + 0 ),Size=UDim2.new(0,v37.DefaultW,347 -(187 + 160) ,v37.DefaultH)});v2100=2 -1 ;end if (v2100==(3 -2)) then v37.savedSize=UDim2.new(0 + 0 ,v37.DefaultW,0 -0 ,v37.DefaultH);v37.notify("คืนค่าตำแหน่งและขนาดหน้าต่างแล้ว");break;end end end);v37.CreateButton(v1381.Right,"รีเฟรชรายการต้นไม้ / กองไฟ","รีเฟรช",function() v38.fireCache=nil;v107.reset();v107.refresh();v37.notify("รีเฟรชแล้ว (พบต้นไม้ "   .. v107.count()   .. " ต้น)" );end);v37.CreateButton(v1381.Right,"ปิดทุกฟังก์ชันที่เปิดอยู่","ปิดทั้งหมด",function() for v2336,v2337 in pairs(v34) do if ((type(v2337)=="boolean") and (v2336~="antiAFK")) then v34[v2336]=false;end end v38.stopFly();v38.restoreFog();v38.restoreBright();v119.clearHL();v37.notify("ปิดทุกฟังก์ชันเรียบร้อยแล้ว");end);v37.CreateButton(v1381.Right,"ช่องยูทูป: ช่องนี้เรื่องโปร","เรื่องโปร Hub",function() v37.ShowToast("ช่องนี้เรื่องโปร","ขอบคุณที่ติดตามและใช้งาน ProScript Hub!");end);v37.CreateButton(v1381.Right,"ดิสคอร์ดกลุ่มพูดคุย","คัดลอกลิงก์",function(v2102) pcall(function() local v2338=0 + 0 ;local v2339;while true do if ((0 + 0)==v2338) then v2339=((type(setclipboard)=="function") and setclipboard) or ((type(toclipboard)=="function") and toclipboard) ;if v2339 then v2339(v17);v2102.Text="คัดลอกแล้ว!";v37.ShowToast("คัดลอกลิงก์ดิสคอร์ดแล้ว!",v17);task.wait(1.5);if v2102.Parent then v2102.Text="คัดลอกลิงก์";end else v37.ShowToast("ดิสคอร์ด",v17);end break;end end end);end);v37.CreateButton(v1381.Right,"ปิดสคริปต์ถาวร (Unload)","ปิดสคริปต์",v38.shutdown);end end v37.ActivateTab(v37.AllTabs[1]);task.defer(function() LoadUIConfig(true);end);pcall(function() local v1382=(getgenv and getgenv()) or _G ;v1382.PROSCRIPT_99N_UI={Gui=v37.ScreenGui,Shutdown=v38.shutdown,Notify=v37.notify};end);
+-- Services
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+local RS = game:GetService("ReplicatedStorage")
+local VirtualUser = game:GetService("VirtualUser")
+local Workspace = game:GetService("Workspace")
+local CoreGui = game:GetService("CoreGui")
+local Stats = game:GetService("Stats")
+local HttpService = game:GetService("HttpService")
+local ProximityPromptService = game:GetService("ProximityPromptService")
+
+local LocalPlayer = Players.LocalPlayer or Players.PlayerAdded:Wait()
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+local Camera = Workspace.CurrentCamera
+
+local LOGO_URL = "https://i.postimg.cc/BQHJQMyH/loko-kemm-ng-P-re-xng-por-Hub-(1).png"
+local DEFAULT_LOGO = "rbxassetid://10723414902"
+local DISCORD_URL = "https://discord.gg/vUx3GPDEQ6"
+
+-- กันรันซ้ำ: ปิด UI และระบบเก่าทั้งหมดก่อนเริ่มใหม่
+pcall(function()
+    local env = (getgenv and getgenv()) or _G
+    if env.PROSCRIPT_99N_UI and env.PROSCRIPT_99N_UI.Shutdown then
+        env.PROSCRIPT_99N_UI.Shutdown()
+    end
+end)
+
+local function GetExternalGuiParent()
+    local okHui, hui = pcall(function()
+        if type(gethui) == "function" then return gethui() end
+        return nil
+    end)
+    if okHui and hui then return hui end
+
+    local okCore, coreRef = pcall(function()
+        local probe = Instance.new("Folder")
+        probe.Parent = CoreGui
+        probe:Destroy()
+        return CoreGui
+    end)
+    if okCore and coreRef then return coreRef end
+
+    return PlayerGui
+end
+
+local TargetGuiParent = GetExternalGuiParent()
+
+for _, oldName in ipairs({ "ProScriptHub", "ProScript_99Nights", "NAPHUB_99Nights" }) do
+    pcall(function()
+        local f = TargetGuiParent:FindFirstChild(oldName)
+        if f then f:Destroy() end
+    end)
+    pcall(function()
+        local f2 = PlayerGui:FindFirstChild(oldName)
+        if f2 then f2:Destroy() end
+    end)
+end
+if Lighting:FindFirstChild("ProScriptBlur") then
+    Lighting.ProScriptBlur:Destroy()
+end
+
+----------------------------------------------------------------
+-- ธีมสี & การตั้งค่า UI (สไตล์ UI สมบูรณ์แบบ เรื่องโปร Hub)
+----------------------------------------------------------------
+local ThemePresets = {
+    ["เขียวมรกต-ดำ"] = {
+        Background = Color3.fromRGB(11, 16, 13),
+        Sidebar = Color3.fromRGB(15, 22, 18),
+        ColumnBg = Color3.fromRGB(18, 27, 22),
+        CardBg = Color3.fromRGB(24, 36, 29),
+        CardHover = Color3.fromRGB(31, 47, 38),
+        CardStroke = Color3.fromRGB(38, 64, 49),
+        AccentLight = Color3.fromRGB(72, 232, 134),
+        AccentDark = Color3.fromRGB(34, 197, 94),
+        Stroke = Color3.fromRGB(48, 88, 63),
+        TextPrimary = Color3.fromRGB(242, 252, 245),
+        TextSecondary = Color3.fromRGB(166, 202, 178),
+        DangerBg = Color3.fromRGB(64, 22, 28),
+        DangerHover = Color3.fromRGB(220, 48, 60),
+        DangerStroke = Color3.fromRGB(235, 75, 85),
+        DangerIcon = Color3.fromRGB(255, 105, 115)
+    },
+    ["เขียวนีออน-ไซเบอร์"] = {
+        Background = Color3.fromRGB(8, 13, 11),
+        Sidebar = Color3.fromRGB(11, 19, 16),
+        ColumnBg = Color3.fromRGB(14, 24, 20),
+        CardBg = Color3.fromRGB(19, 33, 27),
+        CardHover = Color3.fromRGB(25, 44, 36),
+        CardStroke = Color3.fromRGB(32, 78, 56),
+        AccentLight = Color3.fromRGB(0, 255, 157),
+        AccentDark = Color3.fromRGB(0, 210, 125),
+        Stroke = Color3.fromRGB(36, 115, 80),
+        TextPrimary = Color3.fromRGB(240, 255, 248),
+        TextSecondary = Color3.fromRGB(155, 215, 185),
+        DangerBg = Color3.fromRGB(64, 22, 28),
+        DangerHover = Color3.fromRGB(220, 48, 60),
+        DangerStroke = Color3.fromRGB(235, 75, 85),
+        DangerIcon = Color3.fromRGB(255, 105, 115)
+    },
+    ["ดำมินิมอล"] = {
+        Background = Color3.fromRGB(12, 12, 14),
+        Sidebar = Color3.fromRGB(17, 17, 20),
+        ColumnBg = Color3.fromRGB(21, 21, 25),
+        CardBg = Color3.fromRGB(28, 28, 33),
+        CardHover = Color3.fromRGB(36, 36, 42),
+        CardStroke = Color3.fromRGB(52, 52, 60),
+        AccentLight = Color3.fromRGB(240, 240, 245),
+        AccentDark = Color3.fromRGB(200, 205, 215),
+        Stroke = Color3.fromRGB(68, 68, 78),
+        TextPrimary = Color3.fromRGB(248, 248, 252),
+        TextSecondary = Color3.fromRGB(175, 178, 188),
+        DangerBg = Color3.fromRGB(64, 22, 28),
+        DangerHover = Color3.fromRGB(220, 48, 60),
+        DangerStroke = Color3.fromRGB(235, 75, 85),
+        DangerIcon = Color3.fromRGB(255, 105, 115)
+    },
+    ["น้ำเงินมิดไนท์"] = {
+        Background = Color3.fromRGB(10, 14, 24),
+        Sidebar = Color3.fromRGB(14, 20, 34),
+        ColumnBg = Color3.fromRGB(17, 25, 42),
+        CardBg = Color3.fromRGB(23, 34, 56),
+        CardHover = Color3.fromRGB(30, 44, 72),
+        CardStroke = Color3.fromRGB(42, 64, 104),
+        AccentLight = Color3.fromRGB(86, 180, 255),
+        AccentDark = Color3.fromRGB(46, 138, 235),
+        Stroke = Color3.fromRGB(54, 86, 138),
+        TextPrimary = Color3.fromRGB(240, 247, 255),
+        TextSecondary = Color3.fromRGB(165, 192, 228),
+        DangerBg = Color3.fromRGB(64, 22, 28),
+        DangerHover = Color3.fromRGB(220, 48, 60),
+        DangerStroke = Color3.fromRGB(235, 75, 85),
+        DangerIcon = Color3.fromRGB(255, 105, 115)
+    },
+    ["ม่วงอเมทิสต์"] = {
+        Background = Color3.fromRGB(16, 11, 24),
+        Sidebar = Color3.fromRGB(22, 16, 33),
+        ColumnBg = Color3.fromRGB(27, 20, 41),
+        CardBg = Color3.fromRGB(36, 27, 54),
+        CardHover = Color3.fromRGB(46, 35, 68),
+        CardStroke = Color3.fromRGB(68, 50, 102),
+        AccentLight = Color3.fromRGB(192, 132, 252),
+        AccentDark = Color3.fromRGB(152, 85, 235),
+        Stroke = Color3.fromRGB(88, 64, 132),
+        TextPrimary = Color3.fromRGB(248, 242, 255),
+        TextSecondary = Color3.fromRGB(195, 172, 224),
+        DangerBg = Color3.fromRGB(64, 22, 28),
+        DangerHover = Color3.fromRGB(220, 48, 60),
+        DangerStroke = Color3.fromRGB(235, 75, 85),
+        DangerIcon = Color3.fromRGB(255, 105, 115)
+    }
+}
+
+local Theme = {}
+for k, v in pairs(ThemePresets["เขียวมรกต-ดำ"]) do Theme[k] = v end
+
+local ESPColorPresets = {
+    {Name = "เขียว", Color = Color3.fromRGB(62, 235, 130)},
+    {Name = "เหลือง", Color = Color3.fromRGB(255, 215, 65)},
+    {Name = "แดง", Color = Color3.fromRGB(255, 70, 80)},
+    {Name = "ฟ้า", Color = Color3.fromRGB(55, 195, 255)},
+    {Name = "ม่วง", Color = Color3.fromRGB(185, 105, 255)},
+    {Name = "ชมพู", Color = Color3.fromRGB(255, 105, 195)},
+    {Name = "ส้ม", Color = Color3.fromRGB(255, 145, 50)},
+    {Name = "ขาว", Color = Color3.fromRGB(255, 255, 255)}
+}
+
+local Typography = {
+    FontHeading = Enum.Font.GothamBlack,
+    FontBold = Enum.Font.GothamBold,
+    FontMedium = Enum.Font.GothamMedium,
+    TitleSize = 16,
+    SubTitleSize = 11,
+    SectionHeader = 14,
+    TabText = 13,
+    ItemTitle = 13,
+    ItemDesc = 11,
+    ControlText = 12,
+    ProfileTitle = 13,
+    ProfileSub = 11
+}
+
+local SmoothInfo = TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+local FastInfo = TweenInfo.new(0.14, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+
+local function Tween(instance, info, properties)
+    local tween = TweenService:Create(instance, info, properties)
+    tween:Play()
+    return tween
+end
+
+local alive = true
+local conns = {}
+local function track(c) conns[#conns + 1] = c; return c end
+
+local function safe(cb, ...)
+    if not cb then return end
+    local ok, err = pcall(cb, ...)
+    if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+end
+
+----------------------------------------------------------------
+-- ตัวแปรสถานะของฟีเจอร์ทั้งหมด (แมพ 99 คืนในป่า + UI & ESP)
+----------------------------------------------------------------
+local S = {
+    -- การเคลื่อนไหว & แสง
+    walk = 16, jump = 50, infJump = false, fly = false, flySpeed = 1, noclip = false,
+    antiRagdoll = false, clickTP = false,
+    noFog = false, bright = false, dayLock = false, unlockZoom = false,
+    autoHeal = false, healPct = 60,
+    spectatePlayer = false, followPlayer = false,
+
+    -- ฟาร์ม & ต่อสู้
+    autoChop = false, chopTP = false, autoCook = false,
+    chopDist = 150, chopMaxHits = 30, explore = false, exploreMax = 1000,
+    autoCoin = false, autoFlower = false, instantInteract = false,
+    kill = false, killRange = 100, killTP = false,
+
+    -- อัตโนมัติ & โหมดพิเศษ
+    noHunger = false, autoEat = false, eatPct = 50, autoFuel = false, fuelEvery = 20, antiAFK = true,
+    chopInfected = false, foodChoice = nil,
+    warpLow = false, warpHP = 30, warpNight = false,
+    buildCount = 12, buildRadius = 12,
+    god = true, plantRadius = 22, plantCount = 12,
+    crystal = false, infectedHL = false, autoKid = false, autoLoadMap = false,
+    autoTame = false, stunDeer = false, temple = false,
+
+    -- เพิ่มเติม & มองทะลุ
+    easyFish = false, chestHL = false, fastOpen = false, lag = false, disable3D = false,
+    playerESP = false, espBox = true, espTracer = false, espName = true, espHealth = true, espChams = true,
+    espColor = Color3.fromRGB(62, 235, 130),
+
+    -- ตั้งค่า UI
+    uiTheme = "เขียวมรกต-ดำ",
+    uiFontScale = 100,
+    uiTransparency = 0.04,
+    uiBlur = false,
+}
+
+local function sleepWhile(flagKey, t)
+    local e = 0
+    while alive and S[flagKey] and e < t do task.wait(0.1); e += 0.1 end
+end
+local function loopWhile(flagKey, interval, fn)
+    task.spawn(function()
+        while alive and S[flagKey] do
+            local ok, err = pcall(fn)
+            if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+            sleepWhile(flagKey, interval)
+        end
+    end)
+end
+
+----------------------------------------------------------------
+-- สร้าง External UI.ScreenGui + Blur + Toast + Floating Toggle Button
+----------------------------------------------------------------
+local UI, G = {}, {}
+
+UI.BlurEffect = Instance.new("BlurEffect")
+UI.BlurEffect.Name = "ProScriptBlur"
+UI.BlurEffect.Size = 12
+UI.BlurEffect.Enabled = S.uiBlur
+UI.BlurEffect.Parent = Lighting
+
+UI.ScreenGui = Instance.new("ScreenGui")
+UI.ScreenGui.Name = "ProScriptHub"
+UI.ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+UI.ScreenGui.DisplayOrder = 999999999
+UI.ScreenGui.ResetOnSpawn = false
+UI.ScreenGui.IgnoreGuiInset = true
+
+pcall(function()
+    if syn and syn.protect_gui then syn.protect_gui(UI.ScreenGui) end
+end)
+UI.ScreenGui.Parent = TargetGuiParent
+
+UI.TransparentFrames = { Main = {}, Sub = {}, Cards = {} }
+UI.ThemeListeners = {}
+function UI.OnThemeChanged(fn) table.insert(UI.ThemeListeners, fn) end
+
+local RegisteredTexts = {}
+function UI.RegisterText(label, baseSize)
+    label.TextSize = baseSize
+    table.insert(RegisteredTexts, {Instance = label, BaseSize = baseSize})
+end
+
+function UI.ApplyFontScale(scalePercent)
+    S.uiFontScale = scalePercent
+    local mult = scalePercent / 100
+    for _, item in ipairs(RegisteredTexts) do
+        if item.Instance and item.Instance.Parent then
+            item.Instance.TextSize = math.clamp(math.floor(item.BaseSize * mult + 0.5), 10, 26)
+        end
+    end
+end
+
+function UI.ApplyTransparency(val)
+    S.uiTransparency = val
+    local subTrans = math.clamp(val * 0.85, 0, 0.88)
+    local cardTrans = math.clamp(val * 0.65, 0, 0.82)
+    for _, f in ipairs(UI.TransparentFrames.Main) do Tween(f, FastInfo, {BackgroundTransparency = val}) end
+    for _, f in ipairs(UI.TransparentFrames.Sub) do Tween(f, FastInfo, {BackgroundTransparency = subTrans}) end
+    for _, f in ipairs(UI.TransparentFrames.Cards) do Tween(f, FastInfo, {BackgroundTransparency = cardTrans}) end
+end
+
+local function MakeDraggable(handle, targetFrame, onTapCallback)
+    local dragging, activeInput = false, nil
+    local dragStart, startPos, movedDistance = nil, nil, 0
+
+    track(handle.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            dragging = true
+            activeInput = input
+            dragStart = input.Position
+            startPos = targetFrame.Position
+            movedDistance = 0
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End and activeInput == input then
+                    dragging = false
+                    activeInput = nil
+                    if onTapCallback and movedDistance < 10 then onTapCallback() end
+                end
+            end)
+        end
+    end))
+
+    track(UserInputService.InputChanged:Connect(function(input)
+        if dragging and input == activeInput then
+            local delta = input.Position - dragStart
+            movedDistance = delta.Magnitude
+            targetFrame.Position = UDim2.new(
+                startPos.X.Scale, startPos.X.Offset + delta.X,
+                startPos.Y.Scale, startPos.Y.Offset + delta.Y
+            )
+        end
+    end))
+end
+
+-- Toast Notification System
+local ToastHolder = Instance.new("Frame")
+ToastHolder.Name = "ToastHolder"
+ToastHolder.Parent = UI.ScreenGui
+ToastHolder.AnchorPoint = Vector2.new(1, 1)
+ToastHolder.BackgroundTransparency = 1
+ToastHolder.Position = UDim2.new(1, -18, 1, -18)
+ToastHolder.Size = UDim2.new(0, 290, 0, 180)
+ToastHolder.ZIndex = 250
+
+local ToastList = Instance.new("UIListLayout")
+ToastList.Parent = ToastHolder
+ToastList.HorizontalAlignment = Enum.HorizontalAlignment.Right
+ToastList.VerticalAlignment = Enum.VerticalAlignment.Bottom
+ToastList.Padding = UDim.new(0, 8)
+
+function UI.ShowToast(titleMsg, descMsg)
+    if not UI.ScreenGui.Parent then return end
+    local ToastCard = Instance.new("Frame")
+    ToastCard.Parent = ToastHolder
+    ToastCard.BackgroundColor3 = Theme.Sidebar
+    ToastCard.BackgroundTransparency = 0.05
+    ToastCard.Size = UDim2.new(1, 0, 0, descMsg and 52 or 38)
+    ToastCard.ClipsDescendants = true
+    ToastCard.ZIndex = 251
+    local TC = Instance.new("UICorner"); TC.CornerRadius = UDim.new(0, 10); TC.Parent = ToastCard
+    local TS = Instance.new("UIStroke"); TS.Color = Theme.AccentLight; TS.Thickness = 1.4; TS.Transparency = 0.15; TS.Parent = ToastCard
+    local Strip = Instance.new("Frame"); Strip.Parent = ToastCard; Strip.BackgroundColor3 = Theme.AccentLight; Strip.BorderSizePixel = 0; Strip.Size = UDim2.new(0, 4, 1, 0); Strip.ZIndex = 252
+
+    local TTitle = Instance.new("TextLabel")
+    TTitle.Parent = ToastCard; TTitle.BackgroundTransparency = 1; TTitle.Position = UDim2.new(0, 14, 0, descMsg and 6 or 9)
+    TTitle.Size = UDim2.new(1, -22, 0, 18); TTitle.Font = Typography.FontBold; TTitle.Text = tostring(titleMsg)
+    TTitle.TextColor3 = Theme.AccentLight; TTitle.TextSize = 12; TTitle.TextXAlignment = Enum.TextXAlignment.Left
+    TTitle.TextTruncate = Enum.TextTruncate.AtEnd; TTitle.ZIndex = 252
+
+    local TDesc
+    if descMsg then
+        TDesc = Instance.new("TextLabel")
+        TDesc.Parent = ToastCard; TDesc.BackgroundTransparency = 1; TDesc.Position = UDim2.new(0, 14, 0, 25)
+        TDesc.Size = UDim2.new(1, -22, 0, 18); TDesc.Font = Typography.FontMedium; TDesc.Text = tostring(descMsg)
+        TDesc.TextColor3 = Theme.TextPrimary; TDesc.TextSize = 11; TDesc.TextXAlignment = Enum.TextXAlignment.Left
+        TDesc.TextTruncate = Enum.TextTruncate.AtEnd; TDesc.ZIndex = 252
+    end
+
+    local Bar = Instance.new("Frame")
+    Bar.Parent = ToastCard; Bar.BackgroundColor3 = Theme.AccentDark; Bar.BorderSizePixel = 0; Bar.Position = UDim2.new(0, 0, 1, -2); Bar.Size = UDim2.new(1, 0, 0, 2); Bar.ZIndex = 253
+    Tween(Bar, TweenInfo.new(2.3, Enum.EasingStyle.Linear), {Size = UDim2.new(0, 0, 0, 2)})
+    task.delay(2.35, function()
+        if ToastCard and ToastCard.Parent then
+            Tween(ToastCard, FastInfo, {BackgroundTransparency = 1})
+            Tween(TS, FastInfo, {Transparency = 1})
+            Tween(TTitle, FastInfo, {TextTransparency = 1})
+            if TDesc then Tween(TDesc, FastInfo, {TextTransparency = 1}) end
+            task.delay(0.16, function() if ToastCard then ToastCard:Destroy() end end)
+        end
+    end)
+end
+
+function UI.notify(msg)
+    UI.ShowToast("เรื่องโปร Hub | ProScript", tostring(msg))
+end
+
+-- Floating Toggle Button
+UI.DefaultOpenBtnPos = UDim2.new(0.28, 0, 0.08, 0)
+UI.OpenButton = Instance.new("TextButton")
+UI.OpenButton.Name = "OpenButton"; UI.OpenButton.Parent = UI.ScreenGui
+UI.OpenButton.AnchorPoint = Vector2.new(0.5, 0.5); UI.OpenButton.BackgroundColor3 = Theme.Background
+UI.OpenButton.BackgroundTransparency = 0.03; UI.OpenButton.Position = UI.DefaultOpenBtnPos
+UI.OpenButton.Size = UDim2.new(0, 56, 0, 56); UI.OpenButton.AutoButtonColor = false; UI.OpenButton.Text = ""; UI.OpenButton.ZIndex = 200
+local OC = Instance.new("UICorner"); OC.CornerRadius = UDim.new(1, 0); OC.Parent = UI.OpenButton
+local OS = Instance.new("UIStroke"); OS.Color = Theme.AccentLight; OS.Thickness = 2.2; OS.Transparency = 0.08; OS.Parent = UI.OpenButton
+
+local OpenLogo = Instance.new("ImageLabel")
+OpenLogo.Parent = UI.OpenButton; OpenLogo.BackgroundTransparency = 1; OpenLogo.Position = UDim2.new(0, 4, 0, 4)
+OpenLogo.Size = UDim2.new(1, -8, 1, -8); OpenLogo.Image = DEFAULT_LOGO; OpenLogo.ScaleType = Enum.ScaleType.Fit; OpenLogo.ZIndex = 201
+local OLC = Instance.new("UICorner"); OLC.CornerRadius = UDim.new(1, 0); OLC.Parent = OpenLogo
+
+local OpenStatusDot = Instance.new("Frame")
+OpenStatusDot.Parent = UI.OpenButton; OpenStatusDot.BackgroundColor3 = Theme.AccentLight
+OpenStatusDot.Position = UDim2.new(1, -14, 1, -14); OpenStatusDot.Size = UDim2.new(0, 12, 0, 12); OpenStatusDot.ZIndex = 202
+local ODC = Instance.new("UICorner"); ODC.CornerRadius = UDim.new(1, 0); ODC.Parent = OpenStatusDot
+local ODS = Instance.new("UIStroke"); ODS.Color = Theme.Background; ODS.Thickness = 2; ODS.Parent = OpenStatusDot
+
+-- Main Window Frame
+UI.DefaultW, UI.DefaultH = 760, 465
+local MinW, MinH = 560, 340
+local MaxW, MaxH = 980, 620
+
+UI.MainFrame = Instance.new("Frame")
+UI.MainFrame.Name = "MainFrame"; UI.MainFrame.Parent = UI.ScreenGui
+UI.MainFrame.BackgroundColor3 = Theme.Background; UI.MainFrame.BackgroundTransparency = S.uiTransparency
+UI.MainFrame.BorderSizePixel = 0; UI.MainFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+UI.MainFrame.Position = UDim2.new(0.5, 0, 0.5, 0); UI.MainFrame.Size = UDim2.new(0, UI.DefaultW, 0, UI.DefaultH)
+UI.MainFrame.ClipsDescendants = true; UI.MainFrame.Visible = true; UI.MainFrame.Active = true; UI.MainFrame.ZIndex = 100
+table.insert(UI.TransparentFrames.Main, UI.MainFrame)
+
+local MainGrad = Instance.new("UIGradient")
+MainGrad.Rotation = 135
+MainGrad.Color = ColorSequence.new({
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 255, 255)),
+    ColorSequenceKeypoint.new(0.65, Color3.fromRGB(238, 246, 241)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(218, 238, 226))
+})
+MainGrad.Parent = UI.MainFrame
+
+UI.MainScale = Instance.new("UIScale"); UI.MainScale.Parent = UI.MainFrame
+local function GetResponsiveBaseScale()
+    local vp = Camera and Camera.ViewportSize or Vector2.new(1280, 720)
+    if vp.Y < 430 then return math.clamp(vp.Y / 500, 0.72, 1)
+    elseif vp.Y < 550 then return math.clamp(vp.Y / 525, 0.82, 1) end
+    return 1
+end
+local BaseScale = GetResponsiveBaseScale()
+UI.MainScale.Scale = BaseScale
+track(Camera:GetPropertyChangedSignal("ViewportSize"):Connect(function()
+    BaseScale = GetResponsiveBaseScale()
+    if UI.MainFrame.Visible then UI.MainScale.Scale = BaseScale end
+end))
+
+local MC = Instance.new("UICorner"); MC.CornerRadius = UDim.new(0, 15); MC.Parent = UI.MainFrame
+local MS = Instance.new("UIStroke"); MS.Color = Theme.Stroke; MS.Thickness = 1.8; MS.Transparency = 0.12; MS.Parent = UI.MainFrame
+
+UI.isWindowOpen, UI.isMinimized = true, false
+function UI.SetWindowVisible(state)
+    UI.isWindowOpen = state
+    BaseScale = GetResponsiveBaseScale()
+    if state then
+        UI.MainFrame.Visible = true
+        UI.MainScale.Scale = BaseScale * 0.92
+        Tween(UI.MainScale, SmoothInfo, {Scale = BaseScale})
+        Tween(UI.OpenButton, FastInfo, {Size = UDim2.new(0, 56, 0, 56)})
+        Tween(OpenStatusDot, FastInfo, {BackgroundColor3 = Theme.AccentLight})
+        if S.uiBlur and not UI.isMinimized then UI.BlurEffect.Enabled = true; Tween(UI.BlurEffect, SmoothInfo, {Size = 12}) end
+    else
+        Tween(UI.MainScale, FastInfo, {Scale = BaseScale * 0.92})
+        Tween(UI.OpenButton, FastInfo, {Size = UDim2.new(0, 50, 0, 50)})
+        Tween(OpenStatusDot, FastInfo, {BackgroundColor3 = Theme.DangerHover})
+        if S.uiBlur then
+            Tween(UI.BlurEffect, FastInfo, {Size = 0})
+            task.delay(0.16, function() if not UI.isWindowOpen then UI.BlurEffect.Enabled = false end end)
+        end
+        task.delay(0.15, function() if not UI.isWindowOpen then UI.MainFrame.Visible = false end end)
+    end
+end
+
+MakeDraggable(UI.OpenButton, UI.OpenButton, function() UI.SetWindowVisible(not UI.isWindowOpen) end)
+
+-- Top Header Bar
+local TopBar = Instance.new("Frame")
+TopBar.Name = "TopBar"; TopBar.Parent = UI.MainFrame; TopBar.BackgroundColor3 = Theme.Sidebar
+TopBar.BackgroundTransparency = S.uiTransparency * 0.85; TopBar.BorderSizePixel = 0
+TopBar.Size = UDim2.new(1, 0, 0, 58); TopBar.Active = true
+table.insert(UI.TransparentFrames.Sub, TopBar)
+local TopC = Instance.new("UICorner"); TopC.CornerRadius = UDim.new(0, 15); TopC.Parent = TopBar
+
+UI.TopFix = Instance.new("Frame"); UI.TopFix.Parent = TopBar; UI.TopFix.BackgroundColor3 = Theme.Sidebar
+UI.TopFix.BackgroundTransparency = S.uiTransparency * 0.85; UI.TopFix.BorderSizePixel = 0
+UI.TopFix.Position = UDim2.new(0, 0, 1, -15); UI.TopFix.Size = UDim2.new(1, 0, 0, 15)
+table.insert(UI.TransparentFrames.Sub, UI.TopFix)
+
+UI.TopDivider = Instance.new("Frame"); UI.TopDivider.Parent = TopBar; UI.TopDivider.BackgroundColor3 = Theme.AccentLight
+UI.TopDivider.BackgroundTransparency = 0.25; UI.TopDivider.BorderSizePixel = 0
+UI.TopDivider.Position = UDim2.new(0, 0, 1, -2); UI.TopDivider.Size = UDim2.new(1, 0, 0, 2)
+
+MakeDraggable(TopBar, UI.MainFrame)
+MakeDraggable(UI.MainFrame, UI.MainFrame)
+
+local HeaderLogo = Instance.new("ImageLabel"); HeaderLogo.Parent = TopBar; HeaderLogo.BackgroundColor3 = Theme.CardBg
+HeaderLogo.Position = UDim2.new(0, 14, 0.5, -20); HeaderLogo.Size = UDim2.new(0, 40, 0, 40); HeaderLogo.Image = DEFAULT_LOGO
+local HLC = Instance.new("UICorner"); HLC.CornerRadius = UDim.new(1, 0); HLC.Parent = HeaderLogo
+local HLS = Instance.new("UIStroke"); HLS.Color = Theme.AccentLight; HLS.Thickness = 1.6; HLS.Parent = HeaderLogo
+
+task.spawn(function()
+    pcall(function()
+        local getAsset = getcustomasset or getsynasset
+        if type(getAsset) == "function" and type(writefile) == "function" and type(isfile) == "function" then
+            local fileName = "ProScript_Logo_99N_V4.png"
+            if not isfile(fileName) then
+                local req = (syn and syn.request) or http_request or request
+                local imgData
+                if type(req) == "function" then
+                    local r = req({ Url = LOGO_URL, Method = "GET" })
+                    if r and r.Body then imgData = r.Body end
+                else
+                    imgData = game:HttpGet(LOGO_URL)
+                end
+                if imgData and #imgData > 100 then writefile(fileName, imgData) end
+            end
+            if isfile(fileName) then
+                local customId = getAsset(fileName)
+                if customId then OpenLogo.Image = customId; HeaderLogo.Image = customId end
+            end
+        end
+    end)
+end)
+
+local TitleRow = Instance.new("Frame"); TitleRow.Parent = TopBar; TitleRow.BackgroundTransparency = 1
+TitleRow.Position = UDim2.new(0, 64, 0, 8); TitleRow.Size = UDim2.new(1, -295, 0, 22)
+local TitleLayout = Instance.new("UIListLayout"); TitleLayout.Parent = TitleRow
+TitleLayout.FillDirection = Enum.FillDirection.Horizontal; TitleLayout.VerticalAlignment = Enum.VerticalAlignment.Center; TitleLayout.Padding = UDim.new(0, 8)
+
+local TitleLabel = Instance.new("TextLabel"); TitleLabel.Parent = TitleRow; TitleLabel.BackgroundTransparency = 1
+TitleLabel.AutomaticSize = Enum.AutomaticSize.X; TitleLabel.Size = UDim2.new(0, 0, 1, 0)
+TitleLabel.Font = Typography.FontHeading; TitleLabel.Text = "เรื่องโปร Hub | ProScript"; TitleLabel.TextColor3 = Theme.TextPrimary
+TitleLabel.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(TitleLabel, Typography.TitleSize)
+
+local VerBadge = Instance.new("Frame"); VerBadge.Parent = TitleRow; VerBadge.BackgroundColor3 = Theme.AccentDark; VerBadge.Size = UDim2.new(0, 82, 0, 18)
+local VC = Instance.new("UICorner"); VC.CornerRadius = UDim.new(1, 0); VC.Parent = VerBadge
+local VerText = Instance.new("TextLabel"); VerText.Parent = VerBadge; VerText.BackgroundTransparency = 1; VerText.Size = UDim2.new(1, 0, 1, 0)
+VerText.Font = Typography.FontHeading; VerText.Text = "99 คืนในป่า"; VerText.TextColor3 = Theme.Background; VerText.TextSize = 10
+
+local CreditButton = Instance.new("TextButton"); CreditButton.Parent = TopBar; CreditButton.BackgroundTransparency = 1
+CreditButton.Position = UDim2.new(0, 64, 0, 32); CreditButton.Size = UDim2.new(1, -295, 0, 18)
+CreditButton.Font = Typography.FontMedium; CreditButton.Text = "ช่องนี้เรื่องโปร | ดิสคอร์ด: " .. DISCORD_URL
+CreditButton.TextColor3 = Theme.AccentLight; CreditButton.TextXAlignment = Enum.TextXAlignment.Left; CreditButton.TextTruncate = Enum.TextTruncate.AtEnd
+UI.RegisterText(CreditButton, Typography.SubTitleSize)
+CreditButton.MouseButton1Click:Connect(function()
+    pcall(function()
+        local clip = (type(setclipboard) == "function" and setclipboard) or (type(toclipboard) == "function" and toclipboard)
+        if clip then clip(DISCORD_URL); UI.ShowToast("คัดลอกลิงก์ดิสคอร์ดแล้ว!", DISCORD_URL)
+        else UI.ShowToast("ดิสคอร์ด", DISCORD_URL) end
+    end)
+end)
+
+local TelemetryPill = Instance.new("Frame"); TelemetryPill.Name = "TelemetryPill"; TelemetryPill.Parent = TopBar
+TelemetryPill.AnchorPoint = Vector2.new(1, 0.5); TelemetryPill.BackgroundColor3 = Theme.CardBg; TelemetryPill.BackgroundTransparency = 0.1
+TelemetryPill.Position = UDim2.new(1, -98, 0.5, 0); TelemetryPill.Size = UDim2.new(0, 128, 0, 28)
+local TeleC = Instance.new("UICorner"); TeleC.CornerRadius = UDim.new(0, 8); TeleC.Parent = TelemetryPill
+local TeleS = Instance.new("UIStroke"); TeleS.Color = Theme.CardStroke; TeleS.Thickness = 1; TeleS.Parent = TelemetryPill
+UI.TeleLabel = Instance.new("TextLabel"); UI.TeleLabel.Parent = TelemetryPill; UI.TeleLabel.BackgroundTransparency = 1
+UI.TeleLabel.Size = UDim2.new(1, 0, 1, 0); UI.TeleLabel.Font = Typography.FontBold; UI.TeleLabel.Text = "60 FPS • 45 ms"
+UI.TeleLabel.TextColor3 = Theme.AccentLight; UI.TeleLabel.TextSize = 11
+
+local MinimizeButton = Instance.new("TextButton"); MinimizeButton.Name = "MinimizeButton"; MinimizeButton.Parent = TopBar
+MinimizeButton.BackgroundColor3 = Theme.CardBg; MinimizeButton.BackgroundTransparency = 0.1
+MinimizeButton.Position = UDim2.new(1, -90, 0.5, -17); MinimizeButton.Size = UDim2.new(0, 34, 0, 34)
+MinimizeButton.AutoButtonColor = false; MinimizeButton.Text = ""
+local MinC = Instance.new("UICorner"); MinC.CornerRadius = UDim.new(0, 9); MinC.Parent = MinimizeButton
+local MinS = Instance.new("UIStroke"); MinS.Color = Theme.Stroke; MinS.Thickness = 1.2; MinS.Transparency = 0.25; MinS.Parent = MinimizeButton
+local MinBarH = Instance.new("Frame"); MinBarH.Parent = MinimizeButton; MinBarH.AnchorPoint = Vector2.new(0.5, 0.5)
+MinBarH.BackgroundColor3 = Theme.TextPrimary; MinBarH.BorderSizePixel = 0; MinBarH.Position = UDim2.new(0.5, 0, 0.5, 0); MinBarH.Size = UDim2.new(0, 14, 0, 2.5)
+UI.MinBarV = Instance.new("Frame"); UI.MinBarV.Parent = MinimizeButton; UI.MinBarV.AnchorPoint = Vector2.new(0.5, 0.5)
+UI.MinBarV.BackgroundColor3 = Theme.TextPrimary; UI.MinBarV.BorderSizePixel = 0; UI.MinBarV.Position = UDim2.new(0.5, 0, 0.5, 0); UI.MinBarV.Size = UDim2.new(0, 2.5, 0, 0); UI.MinBarV.Visible = false
+
+local CloseButton = Instance.new("TextButton"); CloseButton.Name = "CloseButton"; CloseButton.Parent = TopBar
+CloseButton.BackgroundColor3 = Theme.DangerBg; CloseButton.BackgroundTransparency = 0.08
+CloseButton.Position = UDim2.new(1, -48, 0.5, -17); CloseButton.Size = UDim2.new(0, 34, 0, 34)
+CloseButton.AutoButtonColor = false; CloseButton.Text = ""
+local CloseC = Instance.new("UICorner"); CloseC.CornerRadius = UDim.new(0, 9); CloseC.Parent = CloseButton
+local CloseS = Instance.new("UIStroke"); CloseS.Color = Theme.DangerStroke; CloseS.Thickness = 1.3; CloseS.Transparency = 0.15; CloseS.Parent = CloseButton
+local X1 = Instance.new("Frame"); X1.Parent = CloseButton; X1.AnchorPoint = Vector2.new(0.5, 0.5); X1.BackgroundColor3 = Theme.DangerIcon; X1.BorderSizePixel = 0; X1.Position = UDim2.new(0.5, 0, 0.5, 0); X1.Size = UDim2.new(0, 16, 0, 2.5); X1.Rotation = 45
+local X2 = Instance.new("Frame"); X2.Parent = CloseButton; X2.AnchorPoint = Vector2.new(0.5, 0.5); X2.BackgroundColor3 = Theme.DangerIcon; X2.BorderSizePixel = 0; X2.Position = UDim2.new(0.5, 0, 0.5, 0); X2.Size = UDim2.new(0, 16, 0, 2.5); X2.Rotation = -45
+
+UI.BodyFrame = Instance.new("Frame"); UI.BodyFrame.Name = "BodyFrame"; UI.BodyFrame.Parent = UI.MainFrame
+UI.BodyFrame.BackgroundTransparency = 1; UI.BodyFrame.Position = UDim2.new(0, 0, 0, 58); UI.BodyFrame.Size = UDim2.new(1, 0, 1, -58)
+
+UI.ResizeHandle = Instance.new("TextButton"); UI.ResizeHandle.Name = "ResizeHandle"; UI.ResizeHandle.Parent = UI.MainFrame
+UI.ResizeHandle.BackgroundTransparency = 1; UI.ResizeHandle.Position = UDim2.new(1, -26, 1, -26); UI.ResizeHandle.Size = UDim2.new(0, 26, 0, 26)
+UI.ResizeHandle.AutoButtonColor = false; UI.ResizeHandle.Text = ""; UI.ResizeHandle.ZIndex = 115
+local RG1 = Instance.new("Frame"); RG1.Parent = UI.ResizeHandle; RG1.AnchorPoint = Vector2.new(0.5, 0.5); RG1.BackgroundColor3 = Theme.AccentLight; RG1.BorderSizePixel = 0; RG1.Position = UDim2.new(0.58, 0, 0.58, 0); RG1.Rotation = -45; RG1.Size = UDim2.new(0, 13, 0, 2)
+local RG2 = Instance.new("Frame"); RG2.Parent = UI.ResizeHandle; RG2.AnchorPoint = Vector2.new(0.5, 0.5); RG2.BackgroundColor3 = Theme.AccentLight; RG2.BorderSizePixel = 0; RG2.Position = UDim2.new(0.74, 0, 0.74, 0); RG2.Rotation = -45; RG2.Size = UDim2.new(0, 7, 0, 2)
+
+UI.savedSize = UDim2.new(0, UI.DefaultW, 0, UI.DefaultH)
+MinimizeButton.MouseButton1Click:Connect(function()
+    UI.isMinimized = not UI.isMinimized
+    if UI.isMinimized then
+        UI.savedSize = UI.MainFrame.Size
+        UI.BodyFrame.Visible = false; UI.ResizeHandle.Visible = false; UI.TopDivider.Visible = false; UI.TopFix.Visible = false
+        UI.MinBarV.Visible = true; Tween(UI.MinBarV, FastInfo, {Size = UDim2.new(0, 2.5, 0, 14)})
+        Tween(UI.MainFrame, SmoothInfo, {Size = UDim2.new(0, UI.savedSize.X.Offset, 0, 58)})
+        if S.uiBlur then Tween(UI.BlurEffect, FastInfo, {Size = 0}) end
+    else
+        Tween(UI.MinBarV, FastInfo, {Size = UDim2.new(0, 2.5, 0, 0)})
+        task.delay(0.12, function() if not UI.isMinimized then UI.MinBarV.Visible = false end end)
+        UI.TopDivider.Visible = true; UI.TopFix.Visible = true
+        Tween(UI.MainFrame, SmoothInfo, {Size = UI.savedSize})
+        if S.uiBlur then UI.BlurEffect.Enabled = true; Tween(UI.BlurEffect, SmoothInfo, {Size = 12}) end
+        task.delay(0.12, function() if not UI.isMinimized then UI.BodyFrame.Visible = true; UI.ResizeHandle.Visible = true end end)
+    end
+end)
+CloseButton.MouseButton1Click:Connect(function() UI.SetWindowVisible(false) end)
+
+do
+    local isResizing, resizeInput, resizeStart, initialSize = false, nil, nil, nil
+    track(UI.ResizeHandle.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            isResizing = true; resizeInput = input; resizeStart = input.Position; initialSize = UI.MainFrame.Size
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End and resizeInput == input then isResizing = false; resizeInput = nil end
+            end)
+        end
+    end))
+    track(UserInputService.InputChanged:Connect(function(input)
+        if input == resizeInput and isResizing and not UI.isMinimized then
+            local delta = input.Position - resizeStart
+            local scaleDiv = UI.MainScale.Scale > 0 and UI.MainScale.Scale or 1
+            local newW = math.clamp(initialSize.X.Offset + (delta.X / scaleDiv), MinW, MaxW)
+            local newH = math.clamp(initialSize.Y.Offset + (delta.Y / scaleDiv), MinH, MaxH)
+            UI.MainFrame.Size = UDim2.new(0, newW, 0, newH)
+            UI.savedSize = UI.MainFrame.Size
+        end
+    end))
+end
+
+-- Sidebar + Search + Profile
+local Sidebar = Instance.new("Frame"); Sidebar.Name = "Sidebar"; Sidebar.Parent = UI.BodyFrame
+Sidebar.BackgroundColor3 = Theme.Sidebar; Sidebar.BackgroundTransparency = S.uiTransparency * 0.85; Sidebar.BorderSizePixel = 0
+Sidebar.Position = UDim2.new(0, 10, 0, 10); Sidebar.Size = UDim2.new(0, 182, 1, -20)
+table.insert(UI.TransparentFrames.Sub, Sidebar)
+local SBC = Instance.new("UICorner"); SBC.CornerRadius = UDim.new(0, 12); SBC.Parent = Sidebar
+local SBS = Instance.new("UIStroke"); SBS.Color = Theme.Stroke; SBS.Thickness = 1.1; SBS.Transparency = 0.28; SBS.Parent = Sidebar
+
+local SearchBoxFrame = Instance.new("Frame"); SearchBoxFrame.Parent = Sidebar; SearchBoxFrame.BackgroundColor3 = Theme.CardBg
+SearchBoxFrame.BackgroundTransparency = 0.1; SearchBoxFrame.Position = UDim2.new(0, 8, 0, 8); SearchBoxFrame.Size = UDim2.new(1, -16, 0, 30)
+local SC = Instance.new("UICorner"); SC.CornerRadius = UDim.new(0, 8); SC.Parent = SearchBoxFrame
+local SS = Instance.new("UIStroke"); SS.Color = Theme.CardStroke; SS.Thickness = 1; SS.Parent = SearchBoxFrame
+
+local SearchInput = Instance.new("TextBox"); SearchInput.Parent = SearchBoxFrame; SearchInput.BackgroundTransparency = 1
+SearchInput.Position = UDim2.new(0, 10, 0, 0); SearchInput.Size = UDim2.new(1, -20, 1, 0); SearchInput.Font = Typography.FontMedium
+SearchInput.PlaceholderText = "ค้นหาฟังก์ชัน..."; SearchInput.PlaceholderColor3 = Theme.TextSecondary
+SearchInput.Text = ""; SearchInput.TextColor3 = Theme.TextPrimary; SearchInput.TextSize = 11
+SearchInput.TextXAlignment = Enum.TextXAlignment.Left; SearchInput.ClearTextOnFocus = false
+
+local SidebarScroll = Instance.new("ScrollingFrame"); SidebarScroll.Parent = Sidebar; SidebarScroll.Active = true
+SidebarScroll.BackgroundTransparency = 1; SidebarScroll.BorderSizePixel = 0; SidebarScroll.Position = UDim2.new(0, 8, 0, 44)
+SidebarScroll.Size = UDim2.new(1, -16, 1, -104); SidebarScroll.CanvasSize = UDim2.new(0, 0, 0, 340)
+SidebarScroll.ScrollBarThickness = 2; SidebarScroll.ScrollBarImageColor3 = Theme.AccentLight
+local SidebarLayout = Instance.new("UIListLayout"); SidebarLayout.Parent = SidebarScroll
+SidebarLayout.SortOrder = Enum.SortOrder.LayoutOrder; SidebarLayout.Padding = UDim.new(0, 5)
+SidebarLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
+    SidebarScroll.CanvasSize = UDim2.new(0, 0, 0, SidebarLayout.AbsoluteContentSize.Y + 12)
+end)
+
+local ProfileFrame = Instance.new("Frame"); ProfileFrame.Parent = Sidebar; ProfileFrame.BackgroundColor3 = Theme.CardBg
+ProfileFrame.BackgroundTransparency = S.uiTransparency * 0.65; ProfileFrame.Position = UDim2.new(0, 8, 1, -54); ProfileFrame.Size = UDim2.new(1, -16, 0, 46)
+table.insert(UI.TransparentFrames.Cards, ProfileFrame)
+local PFC = Instance.new("UICorner"); PFC.CornerRadius = UDim.new(0, 9); PFC.Parent = ProfileFrame
+local PFS = Instance.new("UIStroke"); PFS.Color = Theme.CardStroke; PFS.Thickness = 1; PFS.Transparency = 0.35; PFS.Parent = ProfileFrame
+local AvatarIcon = Instance.new("ImageLabel"); AvatarIcon.Parent = ProfileFrame; AvatarIcon.BackgroundColor3 = Theme.Background
+AvatarIcon.Position = UDim2.new(0, 7, 0.5, -16); AvatarIcon.Size = UDim2.new(0, 32, 0, 32)
+AvatarIcon.Image = "rbxthumb://type=AvatarHeadShot&id=" .. tostring(LocalPlayer.UserId) .. "&w=150&h=150"
+local AC = Instance.new("UICorner"); AC.CornerRadius = UDim.new(1, 0); AC.Parent = AvatarIcon
+local ProfileName = Instance.new("TextLabel"); ProfileName.Parent = ProfileFrame; ProfileName.BackgroundTransparency = 1
+ProfileName.Position = UDim2.new(0, 46, 0, 6); ProfileName.Size = UDim2.new(1, -52, 0, 17)
+ProfileName.Font = Typography.FontBold; ProfileName.Text = string.sub(LocalPlayer.Name, 1, 5) .. "***"
+ProfileName.TextColor3 = Theme.TextPrimary; ProfileName.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(ProfileName, Typography.ProfileTitle)
+local ProfileStatus = Instance.new("TextLabel"); ProfileStatus.Parent = ProfileFrame; ProfileStatus.BackgroundTransparency = 1
+ProfileStatus.Position = UDim2.new(0, 46, 0, 23); ProfileStatus.Size = UDim2.new(1, -52, 0, 16)
+ProfileStatus.Font = Typography.FontMedium; ProfileStatus.Text = "99 คืนในป่า • พร้อมใช้งาน"
+ProfileStatus.TextColor3 = Theme.AccentLight; ProfileStatus.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(ProfileStatus, Typography.ProfileSub)
+
+UI.OnThemeChanged(function()
+    Tween(UI.OpenButton, FastInfo, {BackgroundColor3 = Theme.Background})
+    Tween(OS, FastInfo, {Color = Theme.AccentLight})
+    Tween(ODS, FastInfo, {Color = Theme.Background})
+    Tween(UI.MainFrame, SmoothInfo, {BackgroundColor3 = Theme.Background})
+    Tween(MS, SmoothInfo, {Color = Theme.Stroke})
+    Tween(TopBar, SmoothInfo, {BackgroundColor3 = Theme.Sidebar})
+    Tween(UI.TopFix, SmoothInfo, {BackgroundColor3 = Theme.Sidebar})
+    Tween(UI.TopDivider, SmoothInfo, {BackgroundColor3 = Theme.AccentLight})
+    Tween(TitleLabel, SmoothInfo, {TextColor3 = Theme.TextPrimary})
+    Tween(VerBadge, SmoothInfo, {BackgroundColor3 = Theme.AccentDark})
+    Tween(VerText, SmoothInfo, {TextColor3 = Theme.Background})
+    Tween(CreditButton, SmoothInfo, {TextColor3 = Theme.AccentLight})
+    Tween(TelemetryPill, SmoothInfo, {BackgroundColor3 = Theme.CardBg})
+    Tween(TeleS, SmoothInfo, {Color = Theme.CardStroke})
+    Tween(MinimizeButton, SmoothInfo, {BackgroundColor3 = Theme.CardBg})
+    Tween(MinS, SmoothInfo, {Color = Theme.Stroke})
+    RG1.BackgroundColor3 = Theme.AccentLight
+    RG2.BackgroundColor3 = Theme.AccentLight
+    Tween(Sidebar, SmoothInfo, {BackgroundColor3 = Theme.Sidebar})
+    Tween(SBS, SmoothInfo, {Color = Theme.Stroke})
+    Tween(SearchBoxFrame, SmoothInfo, {BackgroundColor3 = Theme.CardBg})
+    Tween(SS, SmoothInfo, {Color = Theme.CardStroke})
+    SearchInput.PlaceholderColor3 = Theme.TextSecondary
+    SearchInput.TextColor3 = Theme.TextPrimary
+    SidebarScroll.ScrollBarImageColor3 = Theme.AccentLight
+    Tween(ProfileFrame, SmoothInfo, {BackgroundColor3 = Theme.CardBg})
+    Tween(PFS, SmoothInfo, {Color = Theme.CardStroke})
+    ProfileName.TextColor3 = Theme.TextPrimary
+    ProfileStatus.TextColor3 = Theme.AccentLight
+end)
+
+UI.PagesHolder = Instance.new("Frame"); UI.PagesHolder.Name = "PagesHolder"; UI.PagesHolder.Parent = UI.BodyFrame
+UI.PagesHolder.BackgroundTransparency = 1; UI.PagesHolder.Position = UDim2.new(0, 202, 0, 10); UI.PagesHolder.Size = UDim2.new(1, -212, 1, -20)
+
+UI.AllTabs = {}
+UI.ActiveTabEntry = nil
+UI.AllFeatureCards = {}
+
+function UI.ActivateTab(targetEntry)
+    if not targetEntry then return end
+    UI.ActiveTabEntry = targetEntry
+    for _, item in ipairs(UI.AllTabs) do
+        item.Page.Visible = false
+        Tween(item.Button, FastInfo, {BackgroundColor3 = Theme.CardBg})
+        Tween(item.Label, FastInfo, {TextColor3 = Theme.TextSecondary})
+        Tween(item.Badge, FastInfo, {BackgroundColor3 = Theme.Sidebar})
+        Tween(item.BadgeText, FastInfo, {TextColor3 = Theme.AccentLight})
+        Tween(item.Pill, FastInfo, {BackgroundColor3 = Theme.TextSecondary, Size = UDim2.new(0, 3, 0, 12)})
+    end
+    targetEntry.Page.Visible = true
+    targetEntry.Page.Position = UDim2.new(0, 0, 0, 6)
+    Tween(targetEntry.Page, SmoothInfo, {Position = UDim2.new(0, 0, 0, 0)})
+    Tween(targetEntry.Button, FastInfo, {BackgroundColor3 = Theme.AccentDark})
+    Tween(targetEntry.Label, FastInfo, {TextColor3 = Theme.Background})
+    Tween(targetEntry.Badge, FastInfo, {BackgroundColor3 = Theme.Background})
+    Tween(targetEntry.BadgeText, FastInfo, {TextColor3 = Theme.AccentLight})
+    Tween(targetEntry.Pill, FastInfo, {BackgroundColor3 = Theme.Background, Size = UDim2.new(0, 3, 0, 20)})
+end
+
+function UI.CreateCategoryTab(tabName, glyph, orderIndex, leftHeaderTitle, rightHeaderTitle)
+    local TabButton = Instance.new("TextButton"); TabButton.Name = tabName .. "Tab"; TabButton.Parent = SidebarScroll
+    TabButton.BackgroundColor3 = Theme.CardBg; TabButton.BackgroundTransparency = S.uiTransparency * 0.65
+    TabButton.BorderSizePixel = 0; TabButton.Size = UDim2.new(1, 0, 0, 36); TabButton.AutoButtonColor = false
+    TabButton.Text = ""; TabButton.LayoutOrder = orderIndex
+    table.insert(UI.TransparentFrames.Cards, TabButton)
+    local TBC = Instance.new("UICorner"); TBC.CornerRadius = UDim.new(0, 8); TBC.Parent = TabButton
+
+    local IndicatorPill = Instance.new("Frame"); IndicatorPill.Parent = TabButton; IndicatorPill.AnchorPoint = Vector2.new(0, 0.5)
+    IndicatorPill.BackgroundColor3 = Theme.TextSecondary; IndicatorPill.Position = UDim2.new(0, 6, 0.5, 0); IndicatorPill.Size = UDim2.new(0, 3, 0, 12)
+    local IPC = Instance.new("UICorner"); IPC.CornerRadius = UDim.new(1, 0); IPC.Parent = IndicatorPill
+
+    local Badge = Instance.new("Frame"); Badge.Parent = TabButton; Badge.AnchorPoint = Vector2.new(0, 0.5)
+    Badge.BackgroundColor3 = Theme.Sidebar; Badge.Position = UDim2.new(0, 13, 0.5, 0); Badge.Size = UDim2.new(0, 22, 0, 22)
+    local BBC = Instance.new("UICorner"); BBC.CornerRadius = UDim.new(0, 6); BBC.Parent = Badge
+    local BadgeText = Instance.new("TextLabel"); BadgeText.Parent = Badge; BadgeText.BackgroundTransparency = 1
+    BadgeText.Size = UDim2.new(1, 0, 1, 0); BadgeText.Font = Typography.FontBold; BadgeText.Text = glyph; BadgeText.TextColor3 = Theme.AccentLight; BadgeText.TextSize = 12
+
+    local TabLabel = Instance.new("TextLabel"); TabLabel.Parent = TabButton; TabLabel.BackgroundTransparency = 1
+    TabLabel.Position = UDim2.new(0, 41, 0, 0); TabLabel.Size = UDim2.new(1, -45, 1, 0)
+    TabLabel.Font = Typography.FontBold; TabLabel.Text = tabName; TabLabel.TextColor3 = Theme.TextSecondary
+    TabLabel.TextXAlignment = Enum.TextXAlignment.Left; TabLabel.TextTruncate = Enum.TextTruncate.AtEnd; UI.RegisterText(TabLabel, Typography.TabText)
+
+    local PageFrame = Instance.new("Frame"); PageFrame.Name = tabName .. "Page"; PageFrame.Parent = UI.PagesHolder
+    PageFrame.BackgroundTransparency = 1; PageFrame.Size = UDim2.new(1, 0, 1, 0); PageFrame.Visible = false
+
+    local function BuildColumn(headerText, posScale, sizeScale)
+        local ColBox = Instance.new("Frame"); ColBox.Parent = PageFrame; ColBox.BackgroundColor3 = Theme.ColumnBg
+        ColBox.BackgroundTransparency = S.uiTransparency * 0.85; ColBox.Position = posScale; ColBox.Size = sizeScale
+        table.insert(UI.TransparentFrames.Sub, ColBox)
+        local CBC = Instance.new("UICorner"); CBC.CornerRadius = UDim.new(0, 12); CBC.Parent = ColBox
+        local CBS = Instance.new("UIStroke"); CBS.Color = Theme.Stroke; CBS.Thickness = 1.1; CBS.Transparency = 0.28; CBS.Parent = ColBox
+
+        local HeaderDot = Instance.new("Frame"); HeaderDot.Parent = ColBox; HeaderDot.BackgroundColor3 = Theme.AccentLight
+        HeaderDot.Position = UDim2.new(0, 12, 0, 14); HeaderDot.Size = UDim2.new(0, 6, 0, 12)
+        local HDC = Instance.new("UICorner"); HDC.CornerRadius = UDim.new(1, 0); HDC.Parent = HeaderDot
+
+        local HeaderLbl = Instance.new("TextLabel"); HeaderLbl.Parent = ColBox; HeaderLbl.BackgroundTransparency = 1
+        HeaderLbl.Position = UDim2.new(0, 24, 0, 9); HeaderLbl.Size = UDim2.new(1, -34, 0, 22)
+        HeaderLbl.Font = Typography.FontHeading; HeaderLbl.Text = headerText; HeaderLbl.TextColor3 = Theme.AccentLight
+        HeaderLbl.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(HeaderLbl, Typography.SectionHeader)
+
+        local HeaderLine = Instance.new("Frame"); HeaderLine.Parent = ColBox; HeaderLine.BackgroundColor3 = Theme.Stroke
+        HeaderLine.BackgroundTransparency = 0.55; HeaderLine.BorderSizePixel = 0; HeaderLine.Position = UDim2.new(0, 12, 0, 35); HeaderLine.Size = UDim2.new(1, -24, 0, 1)
+
+        local Scroll = Instance.new("ScrollingFrame"); Scroll.Parent = ColBox; Scroll.Active = true
+        Scroll.BackgroundTransparency = 1; Scroll.BorderSizePixel = 0; Scroll.Position = UDim2.new(0, 8, 0, 41)
+        Scroll.Size = UDim2.new(1, -16, 1, -48); Scroll.CanvasSize = UDim2.new(0, 0, 0, 340)
+        Scroll.ScrollBarThickness = 2; Scroll.ScrollBarImageColor3 = Theme.AccentLight
+
+        local List = Instance.new("UIListLayout"); List.Parent = Scroll; List.SortOrder = Enum.SortOrder.LayoutOrder; List.Padding = UDim.new(0, 7)
+        List:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
+            Scroll.CanvasSize = UDim2.new(0, 0, 0, List.AbsoluteContentSize.Y + 14)
+        end)
+        return Scroll
+    end
+
+    local LeftColumn = BuildColumn(leftHeaderTitle, UDim2.new(0, 0, 0, 0), UDim2.new(0.5, -5, 1, 0))
+    local RightColumn = BuildColumn(rightHeaderTitle, UDim2.new(0.5, 5, 0, 0), UDim2.new(0.5, -5, 1, 0))
+
+    local tabEntry = {
+        Name = tabName, Button = TabButton, Label = TabLabel, Badge = Badge,
+        BadgeText = BadgeText, Pill = IndicatorPill, Page = PageFrame, Left = LeftColumn, Right = RightColumn
+    }
+    table.insert(UI.AllTabs, tabEntry)
+    TabButton.MouseButton1Click:Connect(function() UI.ActivateTab(tabEntry) end)
+    return tabEntry
+end
+
+local function RegisterCard(card, searchText, strokeObj)
+    table.insert(UI.TransparentFrames.Cards, card)
+    table.insert(UI.AllFeatureCards, {
+        Card = card,
+        Text = string.lower(searchText or ""),
+        Page = card.Parent and card.Parent.Parent and card.Parent.Parent.Parent or nil
+    })
+    card.MouseEnter:Connect(function()
+        Tween(card, FastInfo, {BackgroundColor3 = Theme.CardHover})
+        if strokeObj then Tween(strokeObj, FastInfo, {Color = Theme.AccentLight, Transparency = 0.25}) end
+    end)
+    card.MouseLeave:Connect(function()
+        Tween(card, FastInfo, {BackgroundColor3 = Theme.CardBg})
+        if strokeObj then Tween(strokeObj, FastInfo, {Color = Theme.CardStroke, Transparency = 0.4}) end
+    end)
+end
+
+SearchInput:GetPropertyChangedSignal("Text"):Connect(function()
+    local q = string.lower((SearchInput.Text or ""):gsub("^%s+", ""):gsub("%s+$", ""))
+    if q == "" then
+        for _, item in ipairs(UI.AllFeatureCards) do item.Card.Visible = true end
+        return
+    end
+    local firstMatchedPage = nil
+    for _, item in ipairs(UI.AllFeatureCards) do
+        local matched = string.find(item.Text, q, 1, true) ~= nil
+        item.Card.Visible = matched
+        if matched and not firstMatchedPage and item.Page then firstMatchedPage = item.Page end
+    end
+    if firstMatchedPage and (not UI.ActiveTabEntry or UI.ActiveTabEntry.Page ~= firstMatchedPage) then
+        for _, tab in ipairs(UI.AllTabs) do
+            if tab.Page == firstMatchedPage then UI.ActivateTab(tab); break end
+        end
+    end
+end)
+
+function UI.CreateSectionLabel(parentScroll, text)
+    local Banner = Instance.new("Frame"); Banner.Parent = parentScroll; Banner.BackgroundColor3 = Theme.Sidebar
+    Banner.BackgroundTransparency = 0.25; Banner.Size = UDim2.new(1, 0, 0, 26)
+    local BC = Instance.new("UICorner"); BC.CornerRadius = UDim.new(0, 6); BC.Parent = Banner
+    local Bar = Instance.new("Frame"); Bar.Parent = Banner; Bar.BackgroundColor3 = Theme.AccentLight
+    Bar.BorderSizePixel = 0; Bar.Position = UDim2.new(0, 0, 0, 4); Bar.Size = UDim2.new(0, 3, 1, -8)
+    local Lbl = Instance.new("TextLabel"); Lbl.Parent = Banner; Lbl.BackgroundTransparency = 1
+    Lbl.Position = UDim2.new(0, 10, 0, 0); Lbl.Size = UDim2.new(1, -16, 1, 0)
+    Lbl.Font = Typography.FontBold; Lbl.Text = text; Lbl.TextColor3 = Theme.AccentLight; Lbl.TextSize = 11; Lbl.TextXAlignment = Enum.TextXAlignment.Left
+    return Banner
+end
+
+function UI.CreateToggle(parentScroll, titleText, descText, defaultState, callback)
+    local hasDesc = descText and descText ~= ""
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.CardBg
+    Card.BackgroundTransparency = S.uiTransparency * 0.65; Card.Size = UDim2.new(1, 0, 0, hasDesc and 60 or 44)
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 9); CC.Parent = Card
+    local CS = Instance.new("UIStroke"); CS.Color = Theme.CardStroke; CS.Thickness = 1; CS.Transparency = 0.4; CS.Parent = Card
+    RegisterCard(Card, titleText .. " " .. (descText or ""), CS)
+
+    local Title = Instance.new("TextLabel"); Title.Parent = Card; Title.BackgroundTransparency = 1
+    Title.Position = UDim2.new(0, 12, 0, hasDesc and 7 or 0); Title.Size = UDim2.new(1, -66, 0, hasDesc and 20 or 44)
+    Title.Font = Typography.FontBold; Title.Text = titleText; Title.TextColor3 = Theme.TextPrimary
+    Title.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(Title, Typography.ItemTitle)
+
+    if hasDesc then
+        local Desc = Instance.new("TextLabel"); Desc.Parent = Card; Desc.BackgroundTransparency = 1
+        Desc.Position = UDim2.new(0, 12, 0, 27); Desc.Size = UDim2.new(1, -66, 0, 28)
+        Desc.Font = Typography.FontMedium; Desc.Text = descText; Desc.TextColor3 = Theme.TextSecondary
+        Desc.TextWrapped = true; Desc.TextXAlignment = Enum.TextXAlignment.Left; Desc.TextYAlignment = Enum.TextYAlignment.Top
+        UI.RegisterText(Desc, Typography.ItemDesc)
+    end
+
+    local SwitchBtn = Instance.new("TextButton"); SwitchBtn.Parent = Card
+    SwitchBtn.BackgroundColor3 = defaultState and Theme.AccentDark or Theme.Sidebar
+    SwitchBtn.Position = UDim2.new(1, -50, 0.5, -11); SwitchBtn.Size = UDim2.new(0, 40, 0, 22)
+    SwitchBtn.AutoButtonColor = false; SwitchBtn.Text = ""
+    local SWC = Instance.new("UICorner"); SWC.CornerRadius = UDim.new(1, 0); SWC.Parent = SwitchBtn
+    local SWS = Instance.new("UIStroke"); SWS.Color = defaultState and Theme.AccentLight or Theme.Stroke; SWS.Thickness = 1.2; SWS.Transparency = 0.3; SWS.Parent = SwitchBtn
+
+    local Circle = Instance.new("Frame"); Circle.Parent = SwitchBtn
+    Circle.BackgroundColor3 = defaultState and Theme.Background or Theme.TextSecondary
+    Circle.Position = defaultState and UDim2.new(1, -20, 0.5, -9) or UDim2.new(0, 2, 0.5, -9)
+    Circle.Size = UDim2.new(0, 18, 0, 18)
+    local CRC = Instance.new("UICorner"); CRC.CornerRadius = UDim.new(1, 0); CRC.Parent = Circle
+
+    local toggled = defaultState or false
+    local function SetState(val, silent)
+        toggled = val and true or false
+        Tween(SwitchBtn, SmoothInfo, {BackgroundColor3 = toggled and Theme.AccentDark or Theme.Sidebar})
+        Tween(SWS, SmoothInfo, {Color = toggled and Theme.AccentLight or Theme.Stroke})
+        Tween(Circle, SmoothInfo, {
+            Position = toggled and UDim2.new(1, -20, 0.5, -9) or UDim2.new(0, 2, 0.5, -9),
+            BackgroundColor3 = toggled and Theme.Background or Theme.TextSecondary
+        })
+        if not silent and callback then task.spawn(safe, callback, toggled) end
+    end
+    SwitchBtn.MouseButton1Click:Connect(function() SetState(not toggled, false) end)
+    if toggled and callback then task.spawn(safe, callback, true) end
+    return { Set = SetState, Get = function() return toggled end }
+end
+
+function UI.CreateSlider(parentScroll, titleText, minVal, maxVal, defaultVal, callback)
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.CardBg
+    Card.BackgroundTransparency = S.uiTransparency * 0.65; Card.Size = UDim2.new(1, 0, 0, 58)
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 9); CC.Parent = Card
+    local CS = Instance.new("UIStroke"); CS.Color = Theme.CardStroke; CS.Thickness = 1; CS.Transparency = 0.4; CS.Parent = Card
+    RegisterCard(Card, titleText, CS)
+
+    local Title = Instance.new("TextLabel"); Title.Parent = Card; Title.BackgroundTransparency = 1
+    Title.Position = UDim2.new(0, 12, 0, 7); Title.Size = UDim2.new(0.56, 0, 0, 20)
+    Title.Font = Typography.FontBold; Title.Text = titleText; Title.TextColor3 = Theme.TextPrimary
+    Title.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(Title, Typography.ItemTitle)
+
+    local MinusBtn = Instance.new("TextButton"); MinusBtn.Parent = Card; MinusBtn.BackgroundColor3 = Theme.Sidebar
+    MinusBtn.Position = UDim2.new(1, -86, 0, 7); MinusBtn.Size = UDim2.new(0, 20, 0, 20)
+    MinusBtn.AutoButtonColor = false; MinusBtn.Font = Typography.FontBold; MinusBtn.Text = "-"; MinusBtn.TextColor3 = Theme.TextSecondary; MinusBtn.TextSize = 13
+    local MBC = Instance.new("UICorner"); MBC.CornerRadius = UDim.new(0, 5); MBC.Parent = MinusBtn
+
+    local ValueLbl = Instance.new("TextLabel"); ValueLbl.Parent = Card; ValueLbl.BackgroundTransparency = 1
+    ValueLbl.Position = UDim2.new(1, -64, 0, 7); ValueLbl.Size = UDim2.new(0, 30, 0, 20)
+    ValueLbl.Font = Typography.FontHeading; ValueLbl.Text = tostring(defaultVal); ValueLbl.TextColor3 = Theme.AccentLight
+    ValueLbl.TextXAlignment = Enum.TextXAlignment.Center; UI.RegisterText(ValueLbl, Typography.ItemTitle)
+
+    local PlusBtn = Instance.new("TextButton"); PlusBtn.Parent = Card; PlusBtn.BackgroundColor3 = Theme.Sidebar
+    PlusBtn.Position = UDim2.new(1, -32, 0, 7); PlusBtn.Size = UDim2.new(0, 20, 0, 20)
+    PlusBtn.AutoButtonColor = false; PlusBtn.Font = Typography.FontBold; PlusBtn.Text = "+"; PlusBtn.TextColor3 = Theme.TextSecondary; PlusBtn.TextSize = 13
+    local PBC = Instance.new("UICorner"); PBC.CornerRadius = UDim.new(0, 5); PBC.Parent = PlusBtn
+
+    local SliderBtn = Instance.new("TextButton"); SliderBtn.Parent = Card; SliderBtn.BackgroundColor3 = Theme.Sidebar
+    SliderBtn.Position = UDim2.new(0, 12, 0, 36); SliderBtn.Size = UDim2.new(1, -24, 0, 8); SliderBtn.AutoButtonColor = false; SliderBtn.Text = ""
+    local SBC = Instance.new("UICorner"); SBC.CornerRadius = UDim.new(1, 0); SBC.Parent = SliderBtn
+
+    local startPercent = math.clamp((defaultVal - minVal) / (maxVal - minVal), 0, 1)
+    local Fill = Instance.new("Frame"); Fill.Parent = SliderBtn; Fill.BackgroundColor3 = Theme.AccentDark; Fill.Size = UDim2.new(startPercent, 0, 1, 0)
+    local FLC = Instance.new("UICorner"); FLC.CornerRadius = UDim.new(1, 0); FLC.Parent = Fill
+    local Knob = Instance.new("Frame"); Knob.Parent = SliderBtn; Knob.BackgroundColor3 = Theme.AccentLight
+    Knob.Position = UDim2.new(startPercent, -7, 0.5, -7); Knob.Size = UDim2.new(0, 14, 0, 14)
+    local KBC = Instance.new("UICorner"); KBC.CornerRadius = UDim.new(1, 0); KBC.Parent = Knob
+
+    local currentVal = defaultVal
+    local function SetValue(val, silent)
+        currentVal = math.clamp(math.floor(val + 0.5), minVal, maxVal)
+        local ratio = math.clamp((currentVal - minVal) / (maxVal - minVal), 0, 1)
+        ValueLbl.Text = tostring(currentVal)
+        Fill.Size = UDim2.new(ratio, 0, 1, 0)
+        Knob.Position = UDim2.new(ratio, -7, 0.5, -7)
+        if not silent and callback then task.spawn(safe, callback, currentVal) end
+    end
+    MinusBtn.MouseButton1Click:Connect(function() SetValue(currentVal - 1, false) end)
+    PlusBtn.MouseButton1Click:Connect(function() SetValue(currentVal + 1, false) end)
+
+    local isSliding, activeInput = false, nil
+    local function UpdateFromInput(input)
+        local barPos = SliderBtn.AbsolutePosition.X
+        local barSize = SliderBtn.AbsoluteSize.X
+        if barSize <= 0 then return end
+        local ratio = math.clamp((input.Position.X - barPos) / barSize, 0, 1)
+        SetValue(minVal + (maxVal - minVal) * ratio, false)
+    end
+    SliderBtn.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            isSliding = true; activeInput = input; parentScroll.ScrollingEnabled = false; UpdateFromInput(input)
+        end
+    end)
+    track(UserInputService.InputEnded:Connect(function(input)
+        if input == activeInput then isSliding = false; activeInput = nil; parentScroll.ScrollingEnabled = true end
+    end))
+    track(UserInputService.InputChanged:Connect(function(input)
+        if isSliding and input == activeInput then UpdateFromInput(input) end
+    end))
+    return { Set = SetValue, Get = function() return currentVal end }
+end
+
+function UI.CreateDropdown(parentScroll, titleText, options, callback, placeholder, multi)
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.CardBg
+    Card.BackgroundTransparency = S.uiTransparency * 0.65; Card.Size = UDim2.new(1, 0, 0, 62); Card.ClipsDescendants = true
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 9); CC.Parent = Card
+    local CS = Instance.new("UIStroke"); CS.Color = Theme.CardStroke; CS.Thickness = 1; CS.Transparency = 0.4; CS.Parent = Card
+    RegisterCard(Card, titleText, CS)
+
+    local Title = Instance.new("TextLabel"); Title.Parent = Card; Title.BackgroundTransparency = 1
+    Title.Position = UDim2.new(0, 12, 0, 6); Title.Size = UDim2.new(1, -24, 0, 18)
+    Title.Font = Typography.FontBold; Title.Text = titleText; Title.TextColor3 = Theme.TextPrimary
+    Title.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(Title, Typography.ItemTitle)
+
+    local DropBtn = Instance.new("TextButton"); DropBtn.Parent = Card; DropBtn.BackgroundColor3 = Theme.Sidebar
+    DropBtn.Position = UDim2.new(0, 12, 0, 28); DropBtn.Size = UDim2.new(1, -24, 0, 26); DropBtn.AutoButtonColor = false; DropBtn.Text = ""
+    local DBC = Instance.new("UICorner"); DBC.CornerRadius = UDim.new(0, 6); DBC.Parent = DropBtn
+    local DBS = Instance.new("UIStroke"); DBS.Color = Theme.Stroke; DBS.Thickness = 1; DBS.Transparency = 0.35; DBS.Parent = DropBtn
+
+    local DropText = Instance.new("TextLabel"); DropText.Parent = DropBtn; DropText.BackgroundTransparency = 1
+    DropText.Position = UDim2.new(0, 10, 0, 0); DropText.Size = UDim2.new(1, -30, 1, 0)
+    DropText.Font = Typography.FontMedium; DropText.Text = placeholder or "แตะเพื่อเลือก..."; DropText.TextColor3 = Theme.TextPrimary
+    DropText.TextXAlignment = Enum.TextXAlignment.Left; DropText.TextTruncate = Enum.TextTruncate.AtEnd; UI.RegisterText(DropText, Typography.ControlText)
+
+    local ArrowLbl = Instance.new("TextLabel"); ArrowLbl.Parent = DropBtn; ArrowLbl.BackgroundTransparency = 1
+    ArrowLbl.Position = UDim2.new(1, -24, 0, 0); ArrowLbl.Size = UDim2.new(0, 20, 1, 0)
+    ArrowLbl.Font = Typography.FontBold; ArrowLbl.Text = "▾"; ArrowLbl.TextColor3 = Theme.AccentLight; ArrowLbl.TextSize = 13
+
+    local ListScroll = Instance.new("ScrollingFrame"); ListScroll.Parent = Card; ListScroll.BackgroundColor3 = Theme.Sidebar
+    ListScroll.BorderSizePixel = 0; ListScroll.Position = UDim2.new(0, 12, 0, 60); ListScroll.Size = UDim2.new(1, -24, 0, 110)
+    ListScroll.CanvasSize = UDim2.new(0, 0, 0, 0); ListScroll.ScrollBarThickness = 2; ListScroll.ScrollBarImageColor3 = Theme.AccentLight; ListScroll.Visible = false
+    local LSC = Instance.new("UICorner"); LSC.CornerRadius = UDim.new(0, 6); LSC.Parent = ListScroll
+    local LLayout = Instance.new("UIListLayout"); LLayout.Parent = ListScroll; LLayout.SortOrder = Enum.SortOrder.LayoutOrder; LLayout.Padding = UDim.new(0, 3)
+    local LPad = Instance.new("UIPadding"); LPad.PaddingTop = UDim.new(0, 4); LPad.PaddingBottom = UDim.new(0, 4); LPad.PaddingLeft = UDim.new(0, 4); LPad.PaddingRight = UDim.new(0, 4); LPad.Parent = ListScroll
+
+    local isOpen, selected, selMap, selOrder, api = false, nil, {}, {}, {}
+    local function updateLbl()
+        if #selOrder == 0 then DropText.Text = placeholder or "แตะเพื่อเลือก..."
+        elseif #selOrder == 1 then DropText.Text = selMap[selOrder[1]].text
+        else DropText.Text = "เลือกแล้ว " .. #selOrder .. " รายการ" end
+    end
+    local function getList()
+        local raw = type(options) == "function" and options() or options
+        local out = {}
+        for _, o in ipairs(raw or {}) do
+            if type(o) == "table" then out[#out + 1] = o else out[#out + 1] = { text = tostring(o), value = o } end
+        end
+        return out
+    end
+    local function build()
+        for _, c in ipairs(ListScroll:GetChildren()) do if c:IsA("TextButton") or c:IsA("TextLabel") then c:Destroy() end end
+        local items = getList()
+        if #items == 0 then
+            local e = Instance.new("TextLabel"); e.Parent = ListScroll; e.BackgroundTransparency = 1; e.Size = UDim2.new(1, 0, 0, 24)
+            e.Font = Typography.FontMedium; e.Text = "(ไม่มีรายการ)"; e.TextColor3 = Theme.TextSecondary; e.TextSize = 11
+            ListScroll.CanvasSize = UDim2.new(0, 0, 0, 32); ListScroll.Size = UDim2.new(1, -24, 0, 34)
+            if isOpen then Tween(Card, FastInfo, {Size = UDim2.new(1, 0, 0, 100)}) end
+            return
+        end
+        for i, o in ipairs(items) do
+            local b = Instance.new("TextButton"); b.Parent = ListScroll; b.Text = "  " .. o.text
+            b.Font = Typography.FontMedium; b.TextSize = 11; b.TextColor3 = Theme.TextPrimary
+            b.TextXAlignment = Enum.TextXAlignment.Left; b.TextTruncate = Enum.TextTruncate.AtEnd
+            b.AutoButtonColor = false; b.Size = UDim2.new(1, 0, 0, 24); b.LayoutOrder = i; b.BorderSizePixel = 0
+            local BC = Instance.new("UICorner"); BC.CornerRadius = UDim.new(0, 5); BC.Parent = b
+            local function paint()
+                local on = multi and selMap[o.value] ~= nil
+                b.BackgroundColor3 = on and Theme.AccentDark or Theme.CardBg
+                b.TextColor3 = on and Theme.Background or Theme.TextPrimary
+            end
+            paint()
+            b.MouseButton1Click:Connect(function()
+                if multi then
+                    if selMap[o.value] then
+                        selMap[o.value] = nil
+                        for i2, v2 in ipairs(selOrder) do if v2 == o.value then table.remove(selOrder, i2); break end end
+                    else
+                        selMap[o.value] = o; selOrder[#selOrder + 1] = o.value
+                    end
+                    paint(); updateLbl(); task.spawn(safe, callback, api.GetAll())
+                    return
+                end
+                selected = o; DropText.Text = o.text; isOpen = false; ArrowLbl.Text = "▾"; ListScroll.Visible = false
+                Tween(Card, FastInfo, {Size = UDim2.new(1, 0, 0, 62)})
+                task.spawn(safe, callback, o.value, o.text)
+            end)
+        end
+        local n = math.min(math.max(#items, 1), 4)
+        local listH = n * 27 + 8
+        ListScroll.Size = UDim2.new(1, -24, 0, listH); ListScroll.CanvasSize = UDim2.new(0, 0, 0, #items * 27 + 8)
+        if isOpen then Tween(Card, FastInfo, {Size = UDim2.new(1, 0, 0, 66 + listH)}) end
+    end
+    function api.Refresh() if isOpen and ListScroll.Visible then build() end end
+    function api.Get() if multi then return selOrder[1] end; return selected and selected.value or nil end
+    function api.GetAll()
+        if multi then return table.clone(selOrder) end
+        local v = selected and selected.value; return v ~= nil and { v } or {}
+    end
+    function api.GetText() return selected and selected.text or nil end
+    function api.SetText(t) DropText.Text = t end
+    function api.Set(value)
+        for _, o in ipairs(getList()) do
+            if o.value == value or o.text == value then
+                if multi then
+                    if not selMap[o.value] then selMap[o.value] = o; selOrder[#selOrder + 1] = o.value end
+                    updateLbl()
+                else
+                    selected = o; DropText.Text = o.text
+                end
+                return
+            end
+        end
+    end
+    function api.Clear() selected = nil; selMap, selOrder = {}, {}; DropText.Text = placeholder or "แตะเพื่อเลือก..." end
+    DropBtn.MouseButton1Click:Connect(function()
+        isOpen = not isOpen; ArrowLbl.Text = isOpen and "▴" or "▾"
+        if isOpen then build(); ListScroll.Visible = true
+        else ListScroll.Visible = false; Tween(Card, FastInfo, {Size = UDim2.new(1, 0, 0, 62)}) end
+    end)
+    return api
+end
+
+function UI.CreateButton(parentScroll, titleText, btnLabel, callback)
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.CardBg
+    Card.BackgroundTransparency = S.uiTransparency * 0.65; Card.Size = UDim2.new(1, 0, 0, 46)
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 9); CC.Parent = Card
+    local CS = Instance.new("UIStroke"); CS.Color = Theme.CardStroke; CS.Thickness = 1; CS.Transparency = 0.4; CS.Parent = Card
+    RegisterCard(Card, titleText .. " " .. btnLabel, CS)
+
+    local Title = Instance.new("TextLabel"); Title.Parent = Card; Title.BackgroundTransparency = 1
+    Title.Position = UDim2.new(0, 12, 0, 0); Title.Size = UDim2.new(0.56, 0, 1, 0)
+    Title.Font = Typography.FontBold; Title.Text = titleText; Title.TextColor3 = Theme.TextPrimary
+    Title.TextXAlignment = Enum.TextXAlignment.Left; Title.TextTruncate = Enum.TextTruncate.AtEnd; UI.RegisterText(Title, Typography.ItemTitle)
+
+    local ActBtn = Instance.new("TextButton"); ActBtn.Parent = Card; ActBtn.BackgroundColor3 = Theme.AccentDark
+    ActBtn.Position = UDim2.new(0.58, 0, 0.5, -13); ActBtn.Size = UDim2.new(0.42, -12, 0, 26)
+    ActBtn.AutoButtonColor = false; ActBtn.Font = Typography.FontBold; ActBtn.Text = btnLabel; ActBtn.TextColor3 = Theme.Background
+    UI.RegisterText(ActBtn, Typography.ControlText)
+    local BC = Instance.new("UICorner"); BC.CornerRadius = UDim.new(0, 6); BC.Parent = ActBtn
+    ActBtn.MouseButton1Click:Connect(function()
+        Tween(ActBtn, FastInfo, {BackgroundColor3 = Theme.AccentLight})
+        task.delay(0.14, function() if ActBtn.Parent then Tween(ActBtn, FastInfo, {BackgroundColor3 = Theme.AccentDark}) end end)
+        task.spawn(safe, callback, ActBtn)
+    end)
+end
+
+function UI.CreateColorPalette(parentScroll, titleText, presets, callback)
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.CardBg
+    Card.BackgroundTransparency = S.uiTransparency * 0.65; Card.Size = UDim2.new(1, 0, 0, 66)
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 9); CC.Parent = Card
+    local CS = Instance.new("UIStroke"); CS.Color = Theme.CardStroke; CS.Thickness = 1; CS.Transparency = 0.4; CS.Parent = Card
+    RegisterCard(Card, titleText, CS)
+
+    local Title = Instance.new("TextLabel"); Title.Parent = Card; Title.BackgroundTransparency = 1
+    Title.Position = UDim2.new(0, 12, 0, 6); Title.Size = UDim2.new(0.65, 0, 0, 18)
+    Title.Font = Typography.FontBold; Title.Text = titleText; Title.TextColor3 = Theme.TextPrimary
+    Title.TextXAlignment = Enum.TextXAlignment.Left; UI.RegisterText(Title, Typography.ItemTitle)
+
+    local SelectedLbl = Instance.new("TextLabel"); SelectedLbl.Parent = Card; SelectedLbl.BackgroundTransparency = 1
+    SelectedLbl.Position = UDim2.new(0.65, 0, 0, 6); SelectedLbl.Size = UDim2.new(0.35, -12, 0, 18)
+    SelectedLbl.Font = Typography.FontBold; SelectedLbl.Text = presets[1].Name; SelectedLbl.TextColor3 = presets[1].Color
+    SelectedLbl.TextXAlignment = Enum.TextXAlignment.Right; UI.RegisterText(SelectedLbl, Typography.ControlText)
+
+    local SwatchRow = Instance.new("Frame"); SwatchRow.Parent = Card; SwatchRow.BackgroundTransparency = 1
+    SwatchRow.Position = UDim2.new(0, 12, 0, 30); SwatchRow.Size = UDim2.new(1, -24, 0, 26)
+    local SwatchLayout = Instance.new("UIListLayout"); SwatchLayout.Parent = SwatchRow
+    SwatchLayout.FillDirection = Enum.FillDirection.Horizontal; SwatchLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+    SwatchLayout.VerticalAlignment = Enum.VerticalAlignment.Center; SwatchLayout.Padding = UDim.new(0, 6)
+
+    local SwatchStrokes = {}
+    for idx, preset in ipairs(presets) do
+        local SwatchBtn = Instance.new("TextButton"); SwatchBtn.Parent = SwatchRow; SwatchBtn.BackgroundColor3 = preset.Color
+        SwatchBtn.Size = UDim2.new(0, 22, 0, 22); SwatchBtn.AutoButtonColor = false; SwatchBtn.Text = ""
+        local SC = Instance.new("UICorner"); SC.CornerRadius = UDim.new(1, 0); SC.Parent = SwatchBtn
+        local SS = Instance.new("UIStroke"); SS.Color = Color3.fromRGB(255, 255, 255); SS.Thickness = (idx == 1) and 2.2 or 0; SS.Parent = SwatchBtn
+        table.insert(SwatchStrokes, SS)
+        SwatchBtn.MouseButton1Click:Connect(function()
+            for _, st in ipairs(SwatchStrokes) do st.Thickness = 0 end
+            SS.Thickness = 2.2; SelectedLbl.Text = preset.Name; SelectedLbl.TextColor3 = preset.Color
+            if callback then task.spawn(safe, callback, preset.Color) end
+        end)
+    end
+end
+
+function UI.CreateInfoNote(parentScroll, text)
+    local Card = Instance.new("Frame"); Card.Parent = parentScroll; Card.BackgroundColor3 = Theme.Sidebar
+    Card.BackgroundTransparency = 0.2; Card.AutomaticSize = Enum.AutomaticSize.Y; Card.Size = UDim2.new(1, 0, 0, 32)
+    local CC = Instance.new("UICorner"); CC.CornerRadius = UDim.new(0, 8); CC.Parent = Card
+    local Pad = Instance.new("UIPadding"); Pad.PaddingTop = UDim.new(0, 7); Pad.PaddingBottom = UDim.new(0, 7)
+    Pad.PaddingLeft = UDim.new(0, 10); Pad.PaddingRight = UDim.new(0, 10); Pad.Parent = Card
+    local Lbl = Instance.new("TextLabel"); Lbl.Parent = Card; Lbl.BackgroundTransparency = 1
+    Lbl.AutomaticSize = Enum.AutomaticSize.Y; Lbl.Size = UDim2.new(1, 0, 0, 0); Lbl.Font = Typography.FontMedium
+    Lbl.Text = text; Lbl.TextColor3 = Theme.TextSecondary; Lbl.TextSize = 11; Lbl.TextWrapped = true; Lbl.TextXAlignment = Enum.TextXAlignment.Left
+    return Lbl
+end
+
+----------------------------------------------------------------
+-- ตัวช่วยเกม 99 คืนในป่า (PlaceId 126509999114328 — Dynamic RemoteEvents)
+----------------------------------------------------------------
+do
+function G.getRE()
+    return RS:FindFirstChild("RemoteEvents") or RS:WaitForChild("RemoteEvents", 3)
+end
+
+function G.getRemote(name)
+    local re = G.getRE()
+    return re and re:FindFirstChild(name)
+end
+
+function G.callRemote(name, ...)
+    local r = G.getRemote(name)
+    if not r then return false end
+    local ok, res = pcall(function(...)
+        if r:IsA("RemoteFunction") then return r:InvokeServer(...) end
+        r:FireServer(...)
+        return true
+    end, ...)
+    return ok, res
+end
+
+function G.getChar() return LocalPlayer.Character end
+function G.getHum()
+    local c = G.getChar()
+    return c and c:FindFirstChildOfClass("Humanoid")
+end
+function G.getHRP()
+    local c = G.getChar()
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+function G.posOf(inst)
+    if not inst then return nil end
+    if inst:IsA("BasePart") then return inst.Position end
+    if inst:IsA("Model") then
+        if inst.PrimaryPart then return inst.PrimaryPart.Position end
+        local ok, cf = pcall(function() return inst:GetPivot() end)
+        if ok then return cf.Position end
+    end
+    return nil
+end
+
+function G.dist(a, b) return (a - b).Magnitude end
+
+function G.tpTo(cf)
+    local hrp = G.getHRP()
+    if hrp and cf then
+        hrp.AssemblyLinearVelocity = Vector3.zero
+        hrp.CFrame = cf + Vector3.new(0, 4, 0)
+    end
+end
+
+function G.rnd(a) return (math.random() - 0.5) * 2 * a end
+
+function G.itemsFolder() return Workspace:FindFirstChild("Items") end
+function G.charactersFolder() return Workspace:FindFirstChild("Characters") end
+function G.mapFolder() return Workspace:FindFirstChild("Map") end
+
+G.fireCache = nil
+function G.getFire()
+    if G.fireCache and G.fireCache.Parent then return G.fireCache end
+    local map = G.mapFolder()
+    if not map then return nil end
+    local camp = map:FindFirstChild("Campground")
+    if camp then
+        local f = camp:FindFirstChild("MainFire") or camp:FindFirstChild("Campfire") or camp:FindFirstChild("Fire")
+        if f then G.fireCache = f; return f end
+    end
+    for _, d in ipairs(map:GetDescendants()) do
+        if (d:IsA("Model") or d:IsA("BasePart")) and (d.Name == "MainFire" or d.Name == "Campfire") then
+            G.fireCache = d; return d
+        end
+    end
+    return nil
+end
+
+G.fireOverride = nil
+function G.fireTouchPart()
+    local fire = G.getFire()
+    if not fire then return nil end
+    for _, n in ipairs({ "InnerTouchZone", "OuterTouchZone", "Center" }) do
+        local c = fire:FindFirstChild(n, true)
+        if c and c:IsA("BasePart") then return c end
+    end
+    if fire:IsA("BasePart") then return fire end
+    return fire:FindFirstChildWhichIsA("BasePart", true)
+end
+
+function G.firePos()
+    if G.fireOverride then return G.fireOverride end
+    local tp = G.fireTouchPart()
+    if tp then return tp.Position end
+    local fire = G.getFire()
+    return fire and G.posOf(fire) or nil
+end
+
+function G.benchPos()
+    local map = G.mapFolder()
+    local cg = map and map:FindFirstChild("Campground")
+    local bench = cg and cg:FindFirstChild("CraftingBench")
+    if not bench then return nil end
+    local sum, n = Vector3.zero, 0
+    for _, c in ipairs(bench:GetChildren()) do
+        if c:IsA("BasePart") then sum += c.Position; n += 1 end
+    end
+    if n > 0 then return sum / n end
+    return G.posOf(bench)
+end
+
+function G.lowerEq(a, b) return a:lower() == b:lower() end
+
+function G.nameMatches(name, key)
+    if type(key) == "table" then
+        for _, k in ipairs(key) do if G.nameMatches(name, k) then return true end end
+        return false
+    end
+    if key:sub(1, 1) == "~" then return name:lower():find(key:sub(2):lower(), 1, true) ~= nil end
+    return G.lowerEq(name, key)
+end
+
+function G.findItems(key)
+    local out, f = {}, G.itemsFolder()
+    if not f then return out end
+    for _, it in ipairs(f:GetChildren()) do
+        if G.nameMatches(it.Name, key) then out[#out + 1] = it end
+    end
+    return out
+end
+
+local function setItemPivotAndZeroVel(item, cf)
+    if not (item and item.Parent) then return end
+    pcall(function()
+        item:PivotTo(cf)
+        if item:IsA("BasePart") then
+            item.CFrame = cf
+            item.AssemblyLinearVelocity = Vector3.zero
+            item.AssemblyAngularVelocity = Vector3.zero
+        else
+            for _, bp in ipairs(item:GetDescendants()) do
+                if bp:IsA("BasePart") then
+                    bp.AssemblyLinearVelocity = Vector3.zero
+                    bp.AssemblyAngularVelocity = Vector3.zero
+                end
+            end
+        end
+    end)
+end
+
+function G.touchPartWith(item, targetPart)
+    if not (item and item.Parent and targetPart) then return end
+    if type(firetouchinterest) ~= "function" then return end
+    pcall(function()
+        if item:IsA("BasePart") then
+            firetouchinterest(item, targetPart, 0)
+            firetouchinterest(item, targetPart, 1)
+        else
+            for _, bp in ipairs(item:GetDescendants()) do
+                if bp:IsA("BasePart") then
+                    firetouchinterest(bp, targetPart, 0)
+                    firetouchinterest(bp, targetPart, 1)
+                    break
+                end
+            end
+        end
+    end)
+end
+
+-- ย้ายไอเทม: รอให้เซิร์ฟเวอร์ย้ายเข้า TempStorage (ซิงก์ NetworkOwnership) ก่อนวาง CFrame แล้วค่อย StopDraggingItem
+function G.moveItem(item, cf, touchTarget)
+    if not (item and item.Parent) then return end
+    local temp = RS:FindFirstChild("TempStorage")
+    G.callRemote("RequestStartDraggingItem", item)
+    local t0 = os.clock()
+    while alive and item.Parent and temp and item.Parent ~= temp and (os.clock() - t0) < 0.35 do
+        task.wait(0.02)
+    end
+    setItemPivotAndZeroVel(item, cf)
+    RunService.Heartbeat:Wait()
+    setItemPivotAndZeroVel(item, cf)
+    G.callRemote("StopDraggingItem", item)
+    task.wait(0.03)
+    setItemPivotAndZeroVel(item, cf)
+    if touchTarget then
+        G.touchPartWith(item, touchTarget)
+    end
+end
+
+G.pullTargetName = "ตัวละคร"
+function G.destinationCF(target)
+    local mode = target or G.pullTargetName
+    if mode == "กองไฟ" then
+        local p = G.firePos()
+        if p then return CFrame.new(p + Vector3.new(G.rnd(0.9), 0.7, G.rnd(0.9))), p, 5 end
+        return nil
+    end
+    if mode == "โต๊ะคราฟ" then
+        local p = G.benchPos()
+        if p then return CFrame.new(p + Vector3.new(G.rnd(1.2), 2.5, G.rnd(1.2))), p, 6 end
+        return nil
+    end
+    local hrp = G.getHRP()
+    if hrp then
+        return hrp.CFrame * CFrame.new(G.rnd(2.5), 0.8, -4.5 + G.rnd(1.5)), hrp.Position, 7
+    end
+    return nil
+end
+
+local FUEL_SET = { ["log"] = true, ["coal"] = true, ["fuel canister"] = true, ["oil barrel"] = true, ["biofuel"] = true }
+function G.isFuelKey(key)
+    if type(key) == "table" then
+        for _, k in ipairs(key) do if G.isFuelKey(k) then return true end end
+        return false
+    end
+    return FUEL_SET[tostring(key):lower()] == true
+end
+
+function G.burnItem(item)
+    local fire, fp = G.getFire(), G.firePos()
+    if not (fire and item and item.Parent) then return false end
+    local touchZone = G.fireTouchPart()
+    local burnCF = CFrame.new((fp or Vector3.zero) + Vector3.new(G.rnd(0.5), 0.5, G.rnd(0.5)))
+    local temp = RS:FindFirstChild("TempStorage")
+
+    G.callRemote("RequestStartDraggingItem", item)
+    local t0 = os.clock()
+    while alive and item.Parent and temp and item.Parent ~= temp and (os.clock() - t0) < 0.35 do
+        task.wait(0.02)
+    end
+    setItemPivotAndZeroVel(item, burnCF)
+    RunService.Heartbeat:Wait()
+    setItemPivotAndZeroVel(item, burnCF)
+
+    -- ยิงเผาทั้งตอนกำลังถือใน TempStorage และหลังวางลงบนกองไฟ + แตะ Trigger Zone จริง
+    G.callRemote("RequestBurnItem", fire, item)
+    G.callRemote("StopDraggingItem", item)
+    task.wait(0.04)
+    if item.Parent then
+        setItemPivotAndZeroVel(item, burnCF)
+        if touchZone then G.touchPartWith(item, touchZone) end
+        G.callRemote("RequestBurnItem", fire, item)
+        G.callRemote("RequestBurnItem", item)
+    end
+    return true
+end
+
+G.pullCount = 10
+function G.pullItems(key, count, target)
+    local mode = target or G.pullTargetName
+    local _, center, skipR = G.destinationCF(mode)
+    if not center then UI.notify("ไม่พบจุดปลายทาง"); return 0 end
+    local burnMode = (mode == "กองไฟ") and G.isFuelKey(key)
+    local touchZone = (mode == "กองไฟ") and G.fireTouchPart() or nil
+
+    if burnMode then
+        local found = G.findItems(key)
+        local fp = center
+        table.sort(found, function(a, b)
+            return G.dist(G.posOf(a) or Vector3.zero, fp) < G.dist(G.posOf(b) or Vector3.zero, fp)
+        end)
+        local n = 0
+        for _, it in ipairs(found) do
+            if n >= (count or G.pullCount) then break end
+            if it.Parent and G.burnItem(it) then n += 1; task.wait(0.06) end
+        end
+        return n
+    end
+
+    local found = G.findItems(key)
+    table.sort(found, function(a, b)
+        local pa, pb = G.posOf(a), G.posOf(b)
+        return (pa and G.dist(pa, center) or 1e9) < (pb and G.dist(pb, center) or 1e9)
+    end)
+    local n = 0
+    for _, it in ipairs(found) do
+        if n >= (count or G.pullCount) then break end
+        local p = G.posOf(it)
+        if p and G.dist(p, center) > skipR then
+            local cf = G.destinationCF(mode)
+            if cf then
+                G.moveItem(it, cf, touchZone)
+                if mode == "กองไฟ" then
+                    G.callRemote("RequestCookItem", it)
+                end
+                n += 1
+            end
+            task.wait(0.04)
+        end
+    end
+    return n
+end
+
+function G.inventoryFolder() return LocalPlayer:FindFirstChild("Inventory") end
+
+function G.allTools()
+    local t, seen = {}, {}
+    local inv = G.inventoryFolder()
+    if inv then
+        for _, x in ipairs(inv:GetChildren()) do
+            if not seen[x] then seen[x] = true; t[#t + 1] = x end
+        end
+    end
+    local c = G.getChar()
+    if c then
+        for _, x in ipairs(c:GetChildren()) do
+            if (x:IsA("Tool") or x:IsA("Model")) and not seen[x] then
+                if x:IsA("Tool") or x:FindFirstChild("Owner") or x:GetAttribute("Tool") then
+                    seen[x] = true; t[#t + 1] = x
+                end
+            end
+        end
+    end
+    local bp = LocalPlayer:FindFirstChildOfClass("Backpack")
+    if bp then
+        for _, x in ipairs(bp:GetChildren()) do
+            if x:IsA("Tool") and not seen[x] then seen[x] = true; t[#t + 1] = x end
+        end
+    end
+    return t
+end
+
+function G.findTool(patterns, exactOnly)
+    local tools = G.allTools()
+    for _, p in ipairs(patterns) do
+        for _, t in ipairs(tools) do
+            if t.Name:lower() == p:lower() then return t end
+        end
+    end
+    if exactOnly then return nil end
+    for _, p in ipairs(patterns) do
+        for _, t in ipairs(tools) do
+            if t.Name:lower():find(p:lower(), 1, true) then return t end
+        end
+    end
+    return nil
+end
+
+local equipT = 0
+function G.equip(tool)
+    if not tool then return nil end
+    local c = G.getChar()
+    if c and c:GetAttribute("Equipped") == tool.Name then return tool end
+    if os.clock() - equipT < 0.6 then return tool end
+    equipT = os.clock()
+    if tool.Parent == G.inventoryFolder() then
+        G.callRemote("EquipItemHandle", "FireAllClients", tool)
+    else
+        local hum = G.getHum()
+        if hum and tool:IsA("Tool") and tool.Parent ~= c then
+            pcall(function() hum:EquipTool(tool) end)
+        else
+            G.callRemote("EquipItemHandle", "FireAllClients", tool)
+        end
+    end
+    task.wait(0.08)
+    return tool
+end
+
+local hitCounter = 0
+local function nextHitId()
+    hitCounter += 1
+    return tostring(hitCounter) .. "_" .. tostring(LocalPlayer.UserId)
+end
+
+function G.damage(target, tool, flag)
+    local hrp = G.getHRP()
+    if not (target and tool and hrp) then return end
+    local tp = G.posOf(target)
+    local cf = tp and CFrame.new(tp + Vector3.new(math.random(-3, 3), 2, math.random(-3, 3)), tp) or hrp.CFrame
+    local id = nextHitId()
+    task.spawn(function()
+        G.callRemote("ToolDamageObject", target, tool, id, cf, flag and true or false)
+    end)
+end
+
+----------------------------------------------------------------
+-- รายการชื่อไอเทม (ไทย -> ชื่อในเกม)
+----------------------------------------------------------------
+G.FUEL = {
+    { text = "ไม้ฟืน", value = "Log" }, { text = "ถ่าน", value = "Coal" },
+    { text = "ถังน้ำมันเล็ก", value = "Fuel Canister" }, { text = "ถังน้ำมันใหญ่", value = "Oil Barrel" },
+    { text = "ไบโอฟูเอล", value = "Biofuel" },
+}
+G.FOODS = {
+    { text = "แครอท", value = "Carrot" }, { text = "เนื้อดิบ", value = "Morsel" },
+    { text = "เนื้อสุก", value = "Cooked Morsel" }, { text = "สเต็กดิบ", value = "Steak" },
+    { text = "สเต็กสุก", value = "Cooked Steak" }, { text = "ซี่โครงดิบ", value = "Ribs" },
+    { text = "ซี่โครงสุก", value = "Cooked Ribs" }, { text = "ปลาแมคเคอเรล", value = "Mackerel" },
+    { text = "ปลาแซลมอน", value = "Salmon" }, { text = "ข้าวโพด", value = "Corn" },
+    { text = "ฟักทอง", value = "Pumpkin" }, { text = "เค้ก", value = "Cake" },
+    { text = "ซุปตุ๋น", value = "Stew" }, { text = "แอปเปิล", value = "Apple" },
+    { text = "เบอร์รี", value = "Berry" }, { text = "พริก", value = "Chili" },
+}
+G.SCRAP = {
+    { text = "เศษเหล็กทั้งหมด", value = { "Bolt", "Sheet Metal", "Old Radio", "Tyre", "Broken Fan", "Broken Microwave", "Washing Machine", "Old Car Engine", "UFO Scrap", "Metal Chair" } },
+    { text = "สลักเกลียว", value = "Bolt" }, { text = "แผ่นเหล็ก", value = "Sheet Metal" },
+    { text = "วิทยุเก่า", value = "Old Radio" }, { text = "ยางรถ", value = "Tyre" },
+    { text = "พัดลมพัง", value = "Broken Fan" }, { text = "ไมโครเวฟพัง", value = "Broken Microwave" },
+    { text = "เครื่องซักผ้า", value = "Washing Machine" }, { text = "เครื่องยนต์เก่า", value = "Old Car Engine" },
+    { text = "เศษยูเอฟโอ", value = "UFO Scrap" }, { text = "เก้าอี้เหล็ก", value = "Metal Chair" },
+}
+G.WEAPONS = {
+    { text = "หอก", value = "Spear" }, { text = "ขวานดี", value = "Good Axe" },
+    { text = "ขวานแกร่ง", value = "Strong Axe" }, { text = "ปืนไรเฟิล", value = "Rifle" },
+    { text = "กระสุนไรเฟิล", value = "Rifle Ammo" }, { text = "ปืนลูกโม่", value = "Revolver" },
+    { text = "กระสุนลูกโม่", value = "Revolver Ammo" }, { text = "ดาบคาตานะ", value = "Katana" },
+    { text = "เลื่อยยนต์", value = "Chainsaw" },
+}
+G.MEDS = {
+    { text = "ยา/ของรักษาทั้งหมด", value = { "Bandage", "MedKit" } },
+    { text = "ผ้าพันแผล", value = "Bandage" }, { text = "ชุดปฐมพยาบาล", value = "MedKit" },
+}
+G.QUEST = {
+    { text = "กุญแจแดง", value = "Red Key" }, { text = "กุญแจน้ำเงิน", value = "Blue Key" },
+    { text = "กุญแจทอง", value = "Gold Key" }, { text = "กุญแจเงิน", value = "Silver Key" },
+    { text = "เพชร", value = "Diamond" }, { text = "กุญแจทั้งหมด", value = "~Key" },
+}
+
+----------------------------------------------------------------
+-- ระบบเคลื่อนไหว / แสง / คลิกวาร์ป / ส่องผู้เล่น
+----------------------------------------------------------------
+G.SelectedTargetPlayer = nil
+G.SavedWaypointCFrame = nil
+
+track(RunService.Heartbeat:Connect(function()
+    local hum = G.getHum()
+    if not hum then return end
+    if S.walk ~= 16 then hum.WalkSpeed = S.walk end
+    if S.jump ~= 50 then hum.UseJumpPower = true; hum.JumpPower = S.jump end
+    if S.antiRagdoll then
+        pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+            hum:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, false)
+            local st = hum:GetState()
+            if st == Enum.HumanoidStateType.FallingDown or st == Enum.HumanoidStateType.Ragdoll then
+                hum:ChangeState(Enum.HumanoidStateType.Running)
+            end
+        end)
+    end
+end))
+
+track(UserInputService.JumpRequest:Connect(function()
+    if S.infJump then
+        local hum = G.getHum()
+        if hum then hum:ChangeState(Enum.HumanoidStateType.Jumping) end
+    end
+end))
+
+-- Click / Tap Teleport
+local function PerformClickTeleport(screenPos)
+    local cam = Workspace.CurrentCamera
+    local hrp = G.getHRP()
+    if not (cam and hrp) then return end
+    local ray = cam:ViewportPointToRay(screenPos.X, screenPos.Y)
+    local params = RaycastParams.new()
+    params.FilterType = Enum.RaycastFilterType.Exclude
+    params.FilterDescendantsInstances = {G.getChar()}
+    local hit = Workspace:Raycast(ray.Origin, ray.Direction * 1500, params)
+    if hit then
+        hrp.AssemblyLinearVelocity = Vector3.zero
+        hrp.CFrame = CFrame.new(hit.Position + Vector3.new(0, 3.5, 0))
+    end
+end
+
+track(UserInputService.InputBegan:Connect(function(input, gp)
+    if not gp and S.clickTP and not UI.isWindowOpen then
+        if input.UserInputType == Enum.UserInputType.Touch then
+            PerformClickTeleport(input.Position)
+        elseif input.UserInputType == Enum.UserInputType.MouseButton1 and UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+            PerformClickTeleport(input.Position)
+        end
+    end
+end))
+
+-- บิน
+local flyBV, flyBG
+function G.stopFly()
+    if flyBV then pcall(function() flyBV:Destroy() end); flyBV = nil end
+    if flyBG then pcall(function() flyBG:Destroy() end); flyBG = nil end
+    local hum = G.getHum()
+    if hum then hum.PlatformStand = false end
+end
+local function startFly()
+    local hrp, hum = G.getHRP(), G.getHum()
+    if not (hrp and hum) then return end
+    G.stopFly()
+    flyBV = Instance.new("BodyVelocity")
+    flyBV.MaxForce = Vector3.new(1e9, 1e9, 1e9); flyBV.Velocity = Vector3.zero; flyBV.Parent = hrp
+    flyBG = Instance.new("BodyGyro")
+    flyBG.MaxTorque = Vector3.new(1e9, 1e9, 1e9); flyBG.P = 1e4; flyBG.CFrame = hrp.CFrame; flyBG.Parent = hrp
+    hum.PlatformStand = true
+end
+track(RunService.RenderStepped:Connect(function()
+    if G.SelectedTargetPlayer and G.SelectedTargetPlayer.Character then
+        local tHum = G.SelectedTargetPlayer.Character:FindFirstChildOfClass("Humanoid")
+        local tHrp = G.SelectedTargetPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if S.spectatePlayer and tHum then Camera.CameraSubject = tHum end
+        local myHrp = G.getHRP()
+        if S.followPlayer and myHrp and tHrp then
+            myHrp.AssemblyLinearVelocity = Vector3.zero
+            myHrp.CFrame = tHrp.CFrame * CFrame.new(0, 0.5, 3.2)
+        end
+    end
+
+    if not S.fly then return end
+    local hrp, hum = G.getHRP(), G.getHum()
+    if not (hrp and hum) then return end
+    if not (flyBV and flyBV.Parent) then startFly(); if not flyBV then return end end
+    local cam = Workspace.CurrentCamera
+    local md = hum.MoveDirection
+    local spd = S.flySpeed * 50
+    local look = cam.CFrame.LookVector
+    local flat = Vector3.new(look.X, 0, look.Z)
+    local vel = Vector3.zero
+    if md.Magnitude > 0 and flat.Magnitude > 0.01 then
+        local fwd = md:Dot(flat.Unit)
+        local vy = math.clamp(look.Y / flat.Magnitude * fwd * spd, -spd, spd)
+        vel = md * spd + Vector3.new(0, vy, 0)
+    end
+    flyBV.Velocity = vel
+    flyBG.CFrame = cam.CFrame
+end))
+
+-- เดินทะลุ
+track(RunService.Stepped:Connect(function()
+    if not S.noclip then return end
+    local c = G.getChar()
+    if c then
+        for _, p in ipairs(c:GetDescendants()) do
+            if p:IsA("BasePart") and p.CanCollide then p.CanCollide = false end
+        end
+    end
+end))
+
+-- แสงและเงา
+G.lightOrig = {
+    Brightness = Lighting.Brightness, Ambient = Lighting.Ambient, OutdoorAmbient = Lighting.OutdoorAmbient,
+    GlobalShadows = Lighting.GlobalShadows, FogEnd = Lighting.FogEnd, FogStart = Lighting.FogStart,
+    ClockTime = Lighting.ClockTime,
+}
+local atmoOrig = {}
+function G.restoreFog()
+    Lighting.FogEnd = G.lightOrig.FogEnd; Lighting.FogStart = G.lightOrig.FogStart
+    for a, o in pairs(atmoOrig) do
+        if a.Parent then a.Density = o.Density; a.Haze = o.Haze end
+    end
+end
+function G.restoreBright()
+    Lighting.Brightness = G.lightOrig.Brightness; Lighting.Ambient = G.lightOrig.Ambient
+    Lighting.OutdoorAmbient = G.lightOrig.OutdoorAmbient; Lighting.GlobalShadows = G.lightOrig.GlobalShadows
+end
+task.spawn(function()
+    while alive do
+        task.wait(0.5)
+        pcall(function()
+            if S.noFog then
+                Lighting.FogEnd = 1e9; Lighting.FogStart = 1e9
+                for _, a in ipairs(Lighting:GetChildren()) do
+                    if a:IsA("Atmosphere") then
+                        if not atmoOrig[a] then atmoOrig[a] = { Density = a.Density, Haze = a.Haze } end
+                        a.Density = 0; a.Haze = 0
+                    end
+                end
+            end
+            if S.bright then
+                Lighting.Brightness = 3; Lighting.GlobalShadows = false
+                Lighting.Ambient = Color3.fromRGB(170, 170, 170); Lighting.OutdoorAmbient = Color3.fromRGB(170, 170, 170)
+            end
+            if S.dayLock then Lighting.ClockTime = 14 end
+        end)
+    end
+end)
+
+----------------------------------------------------------------
+-- ฟีเจอร์: รักษา / กิน / ฟาร์ม / คิลออร่า / สัตว์เลี้ยง / กล่อง / ตกปลา
+----------------------------------------------------------------
+local function findInContainer(container, patterns)
+    if not container then return nil end
+    local children = container:GetChildren()
+    for _, p in ipairs(patterns) do
+        local pl = p:lower()
+        for _, item in ipairs(children) do
+            if item.Name:lower() == pl and not item.Name:lower():find("rotten", 1, true) then
+                return item
+            end
+        end
+    end
+    for _, p in ipairs(patterns) do
+        local pl = p:lower()
+        for _, item in ipairs(children) do
+            if item.Name:lower():find(pl, 1, true) and not item.Name:lower():find("rotten", 1, true) then
+                return item
+            end
+        end
+    end
+    return nil
+end
+
+local SACK_NAMES = { "Santa Sack", "Giant Sack", "Infernal Sack", "Good Sack", "Old Sack" }
+
+local function tryConsumeInstance(item)
+    if not (item and item.Parent) then return false end
+    -- ลองถือไอเทมก่อน + เรียก RequestConsumeItem:InvokeServer(item)
+    G.callRemote("EquipItemHandle", "FireAllClients", item)
+    local ok = G.callRemote("RequestConsumeItem", item)
+    if ok then
+        task.wait(0.06)
+        if not item.Parent then return true end
+    end
+    local c = G.getChar()
+    if item:IsA("Tool") or (c and item.Parent == c) then
+        G.equip(item)
+        task.wait(0.08)
+        pcall(function()
+            if item:IsA("Tool") then item:Activate() end
+        end)
+        G.callRemote("RequestConsumeItem", item)
+        return true
+    end
+    return ok and true or false
+end
+
+local function consumeBest(names)
+    local inv = G.inventoryFolder()
+
+    -- 1) ตรวจใน Inventory (ช่องเก็บของหลักของเกม)
+    local invItem = findInContainer(inv, names)
+    if invItem then
+        return tryConsumeInstance(invItem)
+    end
+
+    -- 2) ตรวจใน Character และ Backpack
+    local c = G.getChar()
+    local charItem = findInContainer(c, names)
+    if charItem then
+        return tryConsumeInstance(charItem)
+    end
+
+    local bp = LocalPlayer:FindFirstChildOfClass("Backpack")
+    local bpItem = findInContainer(bp, names)
+    if bpItem then
+        return tryConsumeInstance(bpItem)
+    end
+
+    -- 3) ตรวจในถุงเก็บของ (ItemBag / Sack) -> หยิบออกจากถุงแล้วรอกินทันที
+    local bag = LocalPlayer:FindFirstChild("ItemBag")
+    local bagItem = findInContainer(bag, names)
+    if bagItem then
+        if tryConsumeInstance(bagItem) and not bagItem.Parent then
+            return true
+        end
+        local sack = G.findTool(SACK_NAMES, false)
+        if sack then
+            local targetName = bagItem.Name
+            G.callRemote("RequestBagDropItem", sack, bagItem)
+            local t0 = os.clock()
+            local dropped = nil
+            while alive and (os.clock() - t0) < 0.45 do
+                dropped = findInContainer(G.itemsFolder(), { targetName })
+                if dropped then break end
+                task.wait(0.04)
+            end
+            if dropped then
+                return tryConsumeInstance(dropped)
+            end
+        end
+        return true
+    end
+
+    -- 4) ตรวจไอเทมบนพื้น (Workspace.Items) -> ดึงมาประชิดตัวด้วย TempStorage sync แล้วสั่งกิน/ใช้ทันที
+    local hrp = G.getHRP()
+    if hrp then
+        for _, n in ipairs(names) do
+            if not tostring(n):lower():find("rotten", 1, true) then
+                local list = G.findItems(n)
+                if #list > 0 then
+                    table.sort(list, function(a, b)
+                        return G.dist(G.posOf(a) or hrp.Position, hrp.Position) < G.dist(G.posOf(b) or hrp.Position, hrp.Position)
+                    end)
+                    local groundItem = list[1]
+                    if groundItem and groundItem.Parent then
+                        if G.dist(G.posOf(groundItem) or hrp.Position, hrp.Position) > 10 then
+                            G.moveItem(groundItem, hrp.CFrame * CFrame.new(0, 0.5, -2.5))
+                            task.wait(0.06)
+                        end
+                        G.callRemote("RequestConsumeItem", groundItem)
+                        task.wait(0.06)
+                        if groundItem.Parent then
+                            G.callRemote("RequestHotbarItem", groundItem)
+                            task.wait(0.08)
+                            local hotItem = findInContainer(inv, { groundItem.Name })
+                            if hotItem then
+                                tryConsumeInstance(hotItem)
+                            end
+                        end
+                        return true
+                    end
+                end
+            end
+        end
+    end
+
+    return false
+end
+
+G.healWarned = false
+local lastHealAttempt = 0
+function G.healTick()
+    local hum = G.getHum()
+    if not hum or hum.Health <= 0 or hum.MaxHealth <= 0 then return end
+    local hpPct = (hum.Health / hum.MaxHealth) * 100
+    if hpPct > S.healPct then
+        G.healWarned = false
+        return
+    end
+    if os.clock() - lastHealAttempt < 0.45 then return end
+    lastHealAttempt = os.clock()
+
+    if consumeBest({ "MedKit", "Medkit", "Bandage" }) then
+        G.healWarned = false
+    elseif not G.healWarned then
+        G.healWarned = true
+        UI.notify("ไม่พบผ้าพันแผล/ชุดปฐมพยาบาล (ในตัว/ถุง/พื้น)")
+    end
+end
+
+G.hungerWarned = false
+local function normalizeHunger(val, maxVal)
+    if type(val) ~= "number" then return nil end
+    if type(maxVal) == "number" and maxVal > 0 then
+        return math.clamp((val / maxVal) * 100, 0, 100)
+    end
+    if val > 0 and val <= 1.001 then
+        return math.clamp(val * 100, 0, 100)
+    end
+    return math.clamp(val, 0, 100)
+end
+
+local cachedHungerBar = nil
+local function getHunger()
+    local c = G.getChar()
+    local hum = G.getHum()
+    for _, targetObj in ipairs({ LocalPlayer, c, hum }) do
+        if targetObj then
+            for _, attrName in ipairs({ "Hunger", "Food", "Saturation", "Stomach" }) do
+                local v = targetObj:GetAttribute(attrName)
+                if type(v) == "number" then
+                    return normalizeHunger(v, targetObj:GetAttribute("Max" .. attrName))
+                end
+            end
+        end
+    end
+
+    for _, rootObj in ipairs({ LocalPlayer, c }) do
+        if rootObj then
+            for _, d in ipairs(rootObj:GetDescendants()) do
+                if (d:IsA("NumberValue") or d:IsA("IntValue")) then
+                    local nl = d.Name:lower()
+                    if nl:find("hunger", 1, true) or nl == "food" then
+                        return normalizeHunger(d.Value, 100)
+                    end
+                end
+            end
+        end
+    end
+
+    if cachedHungerBar and cachedHungerBar.Parent then
+        if cachedHungerBar:IsA("TextLabel") then
+            local a, b = cachedHungerBar.Text:match("(%d+%.?%d*)%s*/%s*(%d+%.?%d*)")
+            if a and b and tonumber(b) and tonumber(b) > 0 then
+                return normalizeHunger(tonumber(a), tonumber(b))
+            end
+            local pct = cachedHungerBar.Text:match("(%d+%.?%d*)%s*%%")
+            if pct then return math.clamp(tonumber(pct), 0, 100) end
+        elseif cachedHungerBar:IsA("GuiObject") then
+            local sx = cachedHungerBar.Size.X.Scale
+            if sx >= 0 and sx <= 1.05 then
+                return math.clamp(sx * 100, 0, 100)
+            end
+        end
+    end
+
+    local pg = LocalPlayer:FindFirstChild("PlayerGui")
+    if pg then
+        for _, guiObj in ipairs(pg:GetDescendants()) do
+            local nl = guiObj.Name:lower()
+            local pnl = guiObj.Parent and guiObj.Parent.Name:lower() or ""
+            if nl:find("hunger", 1, true) or pnl:find("hunger", 1, true) or nl:find("stomach", 1, true) then
+                if guiObj:IsA("TextLabel") then
+                    local a, b = guiObj.Text:match("(%d+%.?%d*)%s*/%s*(%d+%.?%d*)")
+                    if a and b and tonumber(b) and tonumber(b) > 0 then
+                        cachedHungerBar = guiObj
+                        return normalizeHunger(tonumber(a), tonumber(b))
+                    end
+                    local pct = guiObj.Text:match("(%d+%.?%d*)%s*%%")
+                    if pct then
+                        cachedHungerBar = guiObj
+                        return math.clamp(tonumber(pct), 0, 100)
+                    end
+                elseif (guiObj:IsA("Frame") or guiObj:IsA("ImageLabel")) and (nl:find("fill", 1, true) or nl:find("bar", 1, true) or nl:find("progress", 1, true) or pnl:find("hunger", 1, true)) then
+                    local sx = guiObj.Size.X.Scale
+                    if sx >= 0 and sx <= 1.05 and guiObj.AbsoluteSize.X > 4 then
+                        cachedHungerBar = guiObj
+                        return math.clamp(sx * 100, 0, 100)
+                    end
+                end
+            end
+        end
+    end
+
+    return nil
+end
+
+local EAT_ORDER = {
+    "Cooked Steak", "Cooked Ribs", "Stew", "Cake", "Cooked Morsel",
+    "Cooked Mackerel", "Cooked Salmon", "Pumpkin", "Carrot", "Corn",
+    "Apple", "Berry", "Chili", "Steak", "Ribs", "Morsel", "Mackerel", "Salmon"
+}
+
+local lastAutoEatTime = 0
+function G.eatTick()
+    local h = getHunger()
+    if h then
+        if h <= S.eatPct and os.clock() - lastAutoEatTime >= 1.0 then
+            if consumeBest(S.foodChoice and { S.foodChoice } or EAT_ORDER) then
+                lastAutoEatTime = os.clock()
+            end
+        end
+        return
+    end
+    if os.clock() - lastAutoEatTime >= 6 then
+        if consumeBest(S.foodChoice and { S.foodChoice } or EAT_ORDER) then
+            lastAutoEatTime = os.clock()
+        end
+    end
+end
+
+local lastNoHungerEat = 0
+function G.noHungerTick()
+    if not S.noHunger then return end
+    pcall(function()
+        local c = G.getChar()
+        for _, targetObj in ipairs({ LocalPlayer, c }) do
+            if targetObj then
+                for _, attrName in ipairs({ "Hunger", "Food", "Saturation", "Stomach" }) do
+                    local v = targetObj:GetAttribute(attrName)
+                    if type(v) == "number" then
+                        local maxV = targetObj:GetAttribute("Max" .. attrName)
+                        targetObj:SetAttribute(attrName, type(maxV) == "number" and maxV or (v <= 1 and 1 or 100))
+                    end
+                end
+                for _, d in ipairs(targetObj:GetDescendants()) do
+                    if (d:IsA("NumberValue") or d:IsA("IntValue")) and d.Name:lower():find("hunger", 1, true) then
+                        d.Value = 100
+                    end
+                end
+            end
+        end
+    end)
+
+    local h = getHunger()
+    if h then
+        if h < 90 and os.clock() - lastNoHungerEat >= 1.0 then
+            if consumeBest(S.foodChoice and { S.foodChoice } or EAT_ORDER) then
+                lastNoHungerEat = os.clock()
+            end
+        end
+    elseif os.clock() - lastNoHungerEat >= 4 then
+        if consumeBest(S.foodChoice and { S.foodChoice } or EAT_ORDER) then
+            lastNoHungerEat = os.clock()
+        end
+    end
+end
+
+end
+
+local function isInfectedTree(m)
+    return m.Name:lower():find("webbed", 1, true) ~= nil or m:GetAttribute("Infected") == true
+end
+local Farm = {}
+
+do
+    G.WEAPONS = {
+        "Admin Axe", "Woodsman's Axe", "Strong Axe", "Good Axe", "Old Axe", "Corrupted Axe", "Ice Axe", "Chainsaw",
+        "Trident", "Poison Spear", "Infernal Sword", "Cultist King Mace", "Spear", "Katana", "Laser Sword", "Ice Sword", "Morningstar", "Scythe",
+    }
+    local MAX_PARALLEL = 10
+
+    local trees, blacklist, busy, active = {}, {}, {}, 0
+    G.weaponWarned = false
+
+    local function getWeapons()
+        local list, seen = {}, {}
+        local tools = G.allTools()
+        for _, name in ipairs(G.WEAPONS) do
+            for _, t in ipairs(tools) do
+                if not seen[t] and t.Name:lower() == name:lower() then
+                    seen[t] = true; list[#list + 1] = t
+                end
+            end
+        end
+        if #list == 0 then
+            for _, t in ipairs(tools) do
+                local nl = t.Name:lower()
+                if not seen[t] and (nl:find("axe", 1, true) or nl:find("chainsaw", 1, true) or nl:find("sword", 1, true) or nl:find("spear", 1, true)) then
+                    seen[t] = true; list[#list + 1] = t
+                end
+            end
+        end
+        return list
+    end
+
+    local function ownerOf(tool)
+        local o = tool and tool:FindFirstChild("Owner")
+        return (o and o.Value) or LocalPlayer.UserId
+    end
+
+    local function equipWeapon(tool)
+        if not tool then return false end
+        G.callRemote("EquipItemHandle", "FireAllClients", tool)
+        G.equip(tool)
+        return true
+    end
+
+    local function hitTree(tree, tool, n, owner)
+        if not (tree and tree.Parent and tool) then return false end
+        local r = G.getRemote("ToolDamageObject")
+        if not r then return false end
+        local hrp = G.getHRP()
+        local pv = tree:GetPivot()
+        local cf = (hrp and G.dist(hrp.Position, pv.Position) <= 35)
+            and hrp.CFrame
+            or CFrame.new(pv.Position + Vector3.new(math.random(-4, 4), 2, math.random(-4, 4)), pv.Position)
+        local ok = pcall(function()
+            if r:IsA("RemoteFunction") then
+                return r:InvokeServer(tree, tool, tostring(n) .. "_" .. tostring(owner), cf)
+            else
+                r:FireServer(tree, tool, tostring(n) .. "_" .. tostring(owner), cf)
+                return true
+            end
+        end)
+        return ok
+    end
+
+    local function healthOf(m)
+        local h, mh = m:GetAttribute("Health"), m:GetAttribute("MaxHealth")
+        if h == nil then
+            local hum = m:FindFirstChildOfClass("Humanoid")
+            if hum then h, mh = hum.Health, hum.MaxHealth end
+        end
+        return h, mh
+    end
+
+    local function isTreeModel(m)
+        if not (m and m.Parent and m:IsA("Model")) then return false end
+        local nl = m.Name:lower()
+        if nl:find("spider", 1, true) or nl:find("sapling", 1, true) or nl:find("acorn", 1, true)
+            or nl:find("house", 1, true) or nl:find("stump", 1, true) or nl:find("log", 1, true) then
+            return false
+        end
+        if not (nl:find("tree", 1, true) or nl:find("pine", 1, true) or nl:find("oak", 1, true) or nl:find("birch", 1, true) or nl:find("spruce", 1, true)) then
+            return false
+        end
+        -- ต้องมี BasePart จริง (กันโฟลเดอร์ชื่อ Tree)
+        if not m:FindFirstChildWhichIsA("BasePart", true) then
+            return false
+        end
+        return true
+    end
+
+    local function canTarget(m, ignoreFlags)
+        if not isTreeModel(m) then return false end
+        if not ignoreFlags then
+            if isInfectedTree(m) then
+                if not S.chopInfected then return false end
+            elseif not S.autoChop then
+                return false
+            end
+        end
+        return true
+    end
+
+    local function scan(ignoreFlags)
+        local out, seen = {}, {}
+        local function collectFrom(rootContainer)
+            if not rootContainer then return end
+            for _, m in ipairs(rootContainer:GetDescendants()) do
+                if not seen[m] and m.Parent and canTarget(m, ignoreFlags) then
+                    seen[m] = true
+                    local h = healthOf(m)
+                    -- ต้นไม้ที่ยังไม่เคยถูกตีจะมี Attribute Health == nil -> ถือว่ายังมีชีวิตอยู่!
+                    if h == nil or (type(h) == "number" and h > 0) then
+                        out[#out + 1] = m
+                    end
+                end
+            end
+        end
+        collectFrom(G.mapFolder())
+        collectFrom(Workspace:FindFirstChild("Structures"))
+        return out
+    end
+
+    local esp = {}
+    local function makeESP(tree)
+        if esp[tree] then return esp[tree] end
+        local adornee = tree:IsA("BasePart") and tree or tree:FindFirstChildWhichIsA("BasePart", true)
+        if not adornee then return nil end
+        local hl = Instance.new("Highlight")
+        hl.FillColor = Color3.fromRGB(72, 232, 134); hl.OutlineColor = Color3.fromRGB(255, 255, 255)
+        hl.FillTransparency = 0.35; hl.OutlineTransparency = 0
+        hl.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+        hl.Parent = tree
+        local bb = Instance.new("BillboardGui")
+        bb.Adornee = adornee; bb.Size = UDim2.new(0, 180, 0, 56); bb.StudsOffset = Vector3.new(0, 10, 0)
+        bb.AlwaysOnTop = true; bb.LightInfluence = 0; bb.Parent = tree
+        local name = Instance.new("TextLabel")
+        name.Size = UDim2.new(1, 0, 0.35, 0); name.BackgroundTransparency = 1
+        name.TextColor3 = Color3.new(1, 1, 1); name.TextStrokeTransparency = 0
+        name.Font = Enum.Font.GothamBold; name.TextSize = 14
+        name.Text = tree.Name; name.Parent = bb
+        local back = Instance.new("Frame")
+        back.Size = UDim2.new(0.9, 0, 0.24, 0); back.Position = UDim2.new(0.05, 0, 0.38, 0)
+        back.BackgroundColor3 = Color3.new(0.15, 0.15, 0.15); back.BorderSizePixel = 1
+        back.BorderColor3 = Color3.new(1, 1, 1); back.Parent = bb
+        local bar = Instance.new("Frame")
+        bar.Size = UDim2.new(1, 0, 1, 0); bar.BackgroundColor3 = Color3.fromRGB(72, 232, 134)
+        bar.BorderSizePixel = 0; bar.Parent = back
+        local txt = Instance.new("TextLabel")
+        txt.Size = UDim2.new(1, 0, 0.32, 0); txt.Position = UDim2.new(0, 0, 0.68, 0)
+        txt.BackgroundTransparency = 1; txt.TextColor3 = Color3.new(1, 1, 1)
+        txt.TextStrokeTransparency = 0; txt.Font = Enum.Font.Gotham; txt.TextSize = 12; txt.Parent = bb
+        esp[tree] = { hl = hl, bb = bb, bar = bar, txt = txt }
+        return esp[tree]
+    end
+    local function updateESP(e, h, mh)
+        if not (e and e.bar and e.bar.Parent) then return end
+        mh = (mh and mh > 0) and mh or 50
+        local ratio = math.clamp(h / mh, 0, 1)
+        local col = Color3.fromHSV(math.clamp(ratio * 0.33, 0, 0.33), 1, 1)
+        e.bar.Size = UDim2.new(ratio, 0, 1, 0); e.bar.BackgroundColor3 = col; e.hl.FillColor = col
+        e.txt.Text = string.format("%d / %d (%d%%)", math.floor(h), math.floor(mh), math.floor(ratio * 100))
+    end
+    local function removeESP(tree)
+        local e = esp[tree]
+        if not e then return end
+        esp[tree] = nil
+        pcall(function() e.hl:Destroy() end)
+        pcall(function() e.bb:Destroy() end)
+    end
+    local function clearESP()
+        for tree in pairs(esp) do removeESP(tree) end
+    end
+
+    local function inRange(tree)
+        local p, hrp = G.posOf(tree), G.getHRP()
+        return p ~= nil and hrp ~= nil and G.dist(p, hrp.Position) <= math.max(S.chopDist, 45)
+    end
+
+    -- วาร์ปเข้าใกล้ต้นไม้ในระยะตีจริง (7 หน่วย) แทนการลอยสูง 40 หน่วย
+    local function tpNearTree(tree)
+        local hrp, p = G.getHRP(), G.posOf(tree)
+        if hrp and p then
+            hrp.AssemblyLinearVelocity = Vector3.zero
+            hrp.CFrame = CFrame.new(p + Vector3.new(0, 6, 5), p)
+        end
+    end
+
+    local function chopActive() return S.autoChop or S.chopInfected end
+
+    local function worker(tree, weapons, startIdx)
+        busy[tree] = true; active += 1
+        local idx = startIdx
+        local weapon = weapons[idx]
+        local ok, err = pcall(function()
+            local owner = ownerOf(weapon)
+            local e = makeESP(tree)
+            local h0, mh0 = healthOf(tree)
+            local lastH = h0
+            local noDmgHits = 0
+            if not equipWeapon(weapon) then return end
+            local n = 1
+            while alive and chopActive() and tree.Parent and n <= S.chopMaxHits do
+                local h, mh = healthOf(tree)
+                if type(h) == "number" then
+                    if h <= 0 then break end
+                    updateESP(e, h, mh or mh0 or 50)
+                    if lastH ~= nil and h >= lastH then
+                        noDmgHits += 1
+                    else
+                        noDmgHits = 0
+                    end
+                    lastH = h
+                else
+                    -- Health เป็น nil ก่อนตีครั้งแรก -> แสดงเต็มหลอดและตีต่อได้เลย
+                    updateESP(e, mh0 or 50, mh0 or 50)
+                    noDmgHits += 1
+                end
+
+                -- ถ้าตี 6 ครั้งติดแล้วเลือดไม่ลดเลย (เช่น ต้นใหญ่เกินระดับขวาน) ให้พักต้นนี้ 15 วินาที
+                if noDmgHits >= 6 then
+                    blacklist[tree] = os.clock() + 15
+                    break
+                end
+
+                if S.chopTP then
+                    if not inRange(tree) then tpNearTree(tree); task.wait(0.18) end
+                elseif not inRange(tree) then
+                    break
+                end
+
+                if not hitTree(tree, weapon, n, owner) then
+                    idx = (idx % #weapons) + 1
+                    weapon = weapons[idx]
+                    if weapon then owner = ownerOf(weapon); equipWeapon(weapon) end
+                end
+                n += 1
+                task.wait(0.03)
+            end
+        end)
+        if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+        removeESP(tree)
+        busy[tree] = nil; active -= 1
+    end
+
+    local function farmTick()
+        local hrp = G.getHRP()
+        if not hrp then return end
+        local weapons = getWeapons()
+        if #weapons == 0 then
+            if not G.weaponWarned then G.weaponWarned = true; UI.notify("ไม่พบขวาน/อาวุธในช่องเก็บของ") end
+            return
+        end
+        local found, now = scan(false), os.clock()
+        local cand = {}
+        for _, t in ipairs(found) do
+            if t.Parent and not busy[t] and (blacklist[t] or 0) < now then
+                local p = G.posOf(t)
+                if p then
+                    local d = G.dist(p, hrp.Position)
+                    if S.chopTP or d <= S.chopDist then cand[#cand + 1] = { t = t, d = d } end
+                end
+            end
+        end
+        table.sort(cand, function(a, b) return a.d < b.d end)
+        local widx = 1
+        for _, c in ipairs(cand) do
+            if not (alive and chopActive()) or active >= MAX_PARALLEL then break end
+            local startIdx = widx
+            widx = (widx % #weapons) + 1
+            task.spawn(worker, c.t, weapons, startIdx)
+            task.wait(0.06)
+        end
+    end
+
+    local chopRunning = false
+    function Farm.ensureLoop()
+        if chopRunning then return end
+        chopRunning = true
+        G.weaponWarned = false
+        task.spawn(function()
+            while alive and chopActive() do
+                local ok, err = pcall(farmTick)
+                if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+                task.wait(0.35)
+            end
+            chopRunning = false
+        end)
+    end
+
+    function Farm.refresh() trees = scan(true) end
+    function Farm.count() return #trees end
+    function Farm.reset() blacklist = {} end
+    function Farm.nearest()
+        local hrp = G.getHRP()
+        if not hrp then return nil end
+        local best, bd
+        for _, t in ipairs(trees) do
+            if t.Parent then
+                local p = G.posOf(t)
+                if p then
+                    local d = G.dist(p, hrp.Position)
+                    if not bd or d < bd then best, bd = t, d end
+                end
+            end
+        end
+        return best
+    end
+
+    local clipBV, clipOn = nil, false
+    local function clipOff()
+        if clipBV then pcall(function() clipBV:Destroy() end); clipBV = nil end
+        local hum = G.getHum()
+        if hum then
+            pcall(function()
+                hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, true)
+                hum:SetStateEnabled(Enum.HumanoidStateType.Freefall, true)
+            end)
+        end
+    end
+    track(RunService.Stepped:Connect(function()
+        local need = S.explore or S.autoLoadMap or (S.chopTP and chopActive())
+        if not need then
+            if clipOn then clipOn = false; clipOff() end
+            return
+        end
+        clipOn = true
+        local c, hrp, hum = G.getChar(), G.getHRP(), G.getHum()
+        if not (c and hrp and hum) then return end
+        if not (clipBV and clipBV.Parent) then
+            clipBV = Instance.new("BodyVelocity")
+            clipBV.Name = "BodyClip"
+            clipBV.MaxForce = Vector3.new(1e5, 1e5, 1e5)
+            clipBV.Velocity = Vector3.zero
+            clipBV.Parent = hrp
+        end
+        for _, p in ipairs(c:GetDescendants()) do
+            if p:IsA("BasePart") then p.CanCollide = false end
+        end
+        hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+        hum:SetStateEnabled(Enum.HumanoidStateType.Freefall, false)
+        local st = hum:GetState()
+        if st == Enum.HumanoidStateType.FallingDown or st == Enum.HumanoidStateType.Freefall then
+            hum:ChangeState(Enum.HumanoidStateType.Running)
+        end
+    end))
+
+    local EXPLORE = { radius = 10, radiusStep = 30, angleStep = 30, linearSpeed = 400, height = 150, offset = 30 }
+    local exploreTween, exploreRunning = nil, false
+
+    local function centerPos()
+        local map = G.mapFolder()
+        local cg = map and map:FindFirstChild("Campground")
+        local mf = cg and cg:FindFirstChild("MainFire")
+        local c = mf and mf:FindFirstChild("Center")
+        if c and c:IsA("BasePart") then return c.Position end
+        return G.firePos() or Vector3.zero
+    end
+
+    function Farm.isExploring() return exploreRunning end
+
+    function Farm.startExplore(flagKey, once, doneMsg)
+        flagKey = flagKey or "explore"
+        if exploreRunning then return false end
+        exploreRunning = true
+        local center = centerPos()
+        task.spawn(function()
+            local radius, finished = EXPLORE.radius, false
+            while alive and S[flagKey] do
+                for angle = 0, 360 - EXPLORE.angleStep, EXPLORE.angleStep do
+                    if not (alive and S[flagKey]) then break end
+                    local hrp = G.getHRP()
+                    if not hrp then task.wait(0.5); continue end
+                    local a = math.rad(angle)
+                    local target = Vector3.new(center.X + math.cos(a) * radius, EXPLORE.height, center.Z + math.sin(a) * radius)
+                    local t = math.max((radius * math.rad(EXPLORE.angleStep)) / EXPLORE.linearSpeed, 0.02)
+                    exploreTween = TweenService:Create(hrp, TweenInfo.new(t, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), { CFrame = CFrame.new(target) })
+                    exploreTween:Play()
+                    exploreTween.Completed:Wait()
+                    exploreTween = nil
+                end
+                radius += EXPLORE.radiusStep
+                if radius > S.exploreMax then
+                    if once then finished = true; break end
+                    radius = EXPLORE.radius
+                end
+            end
+            exploreRunning = false
+            if finished and alive then
+                Farm.stopExplore(flagKey)
+                UI.notify(doneMsg or "โหลดแมพครบแล้ว")
+            end
+        end)
+        return true
+    end
+
+    function Farm.stopExplore(flagKey)
+        S[flagKey or "explore"] = false
+        if exploreTween then pcall(function() exploreTween:Cancel() end); exploreTween = nil end
+        local hrp = G.getHRP()
+        if hrp then hrp.CFrame = CFrame.new(centerPos() + Vector3.new(0, EXPLORE.offset, 0)) end
+    end
+
+    function Farm.cleanup()
+        if exploreTween then pcall(function() exploreTween:Cancel() end); exploreTween = nil end
+        clearESP()
+        clipOff()
+    end
+end
+
+local RAW = { "Morsel", "Steak", "Ribs", "Mackerel", "Salmon" }
+function G.cookTick()
+    local fire, fp = G.getFire(), G.firePos()
+    if not fp then return end
+    local touchZone = G.fireTouchPart()
+    local n = 0
+    for _, it in ipairs(G.findItems(RAW)) do
+        local p = G.posOf(it)
+        if p and G.dist(p, fp) > 4.5 then
+            local cookCF = CFrame.new(fp + Vector3.new(G.rnd(0.6), 0.5, G.rnd(0.6)))
+            G.moveItem(it, cookCF, touchZone)
+            if fire then G.callRemote("RequestCookItem", fire, it) end
+            G.callRemote("RequestCookItem", it)
+            n += 1
+            if n >= 5 then break end
+            task.wait(0.08)
+        end
+    end
+end
+
+local function collectNearest(list, remoteName)
+    local hrp = G.getHRP()
+    if not hrp then return end
+    table.sort(list, function(a, b)
+        return G.dist(G.posOf(a) or Vector3.zero, hrp.Position) < G.dist(G.posOf(b) or Vector3.zero, hrp.Position)
+    end)
+    local n = 0
+    for _, it in ipairs(list) do
+        local p = G.posOf(it)
+        if p then
+            if G.dist(p, hrp.Position) > 35 then
+                hrp.CFrame = CFrame.new(p + Vector3.new(0, 4, 0))
+                task.wait(0.12)
+            end
+            G.callRemote(remoteName, it)
+            n += 1
+            if n >= 6 then break end
+            task.wait(0.08)
+        end
+    end
+end
+function G.coinTick() collectNearest(G.findItems("~Coin"), "RequestCollectCoints") end
+function G.flowerTick()
+    local out, map = {}, G.mapFolder()
+    local fol = map and map:FindFirstChild("Foliage")
+    if fol then
+        for _, m in ipairs(fol:GetChildren()) do
+            if m.Name:find("Flower") then out[#out + 1] = m end
+        end
+    end
+    collectNearest(out, "RequestPickFlower")
+end
+
+-- Instant Interact (ProximityPrompt)
+track(ProximityPromptService.PromptButtonHoldBegan:Connect(function(prompt)
+    if S.instantInteract and prompt then
+        pcall(function()
+            prompt.HoldDuration = 0
+            if type(fireproximityprompt) == "function" then
+                fireproximityprompt(prompt)
+            end
+        end)
+    end
+end))
+
+local MELEE = {
+    "Brutal BattleAxe", "Laser Sword", "Infernal Sword", "Katana", "Ice Sword", "Morningstar",
+    "Bee Stinger Spear", "Poison Spear", "Spear", "Shadow Dagger", "Kunai",
+    "Admin Axe", "Woodsman's Axe", "Strong Axe", "Good Axe", "Old Axe", "Corrupted Axe", "Ice Axe", "Chainsaw", "Scythe",
+}
+local function mobAlive(m)
+    if not m.Parent then return false end
+    local h = m:GetAttribute("Health")
+    if type(h) == "number" and h <= 0 then return false end
+    local hum = m:FindFirstChildOfClass("Humanoid")
+    if hum and hum.Health <= 0 then return false end
+    return true
+end
+local function pickWeapon()
+    local exact = G.findTool(MELEE, true)
+    if exact then return exact end
+    for _, t in ipairs(G.allTools()) do
+        local nl = t.Name:lower()
+        if nl:find("axe", 1, true) or nl:find("sword", 1, true) or nl:find("spear", 1, true)
+            or nl:find("katana", 1, true) or nl:find("mace", 1, true) or nl:find("scythe", 1, true)
+            or nl:find("dagger", 1, true) or nl:find("chainsaw", 1, true) then
+            return t
+        end
+    end
+    return nil
+end
+G.weaponWarned = false
+function G.killTick()
+    local folder, hrp = G.charactersFolder(), G.getHRP()
+    if not (folder and hrp) then return end
+    local weapon = pickWeapon()
+    if not weapon then
+        if not G.weaponWarned then G.weaponWarned = true; UI.notify("ไม่พบอาวุธ/ขวานในช่องเก็บของ") end
+        return
+    end
+    G.equip(weapon)
+    local list = {}
+    for _, m in ipairs(folder:GetChildren()) do
+        if m:IsA("Model") and m ~= G.getChar() and mobAlive(m)
+            and not m:GetAttribute("Owner") and not m:GetAttribute("OwnerId") and m:GetAttribute("Tamed") ~= true then
+            local p = G.posOf(m)
+            if p then
+                local d = G.dist(p, hrp.Position)
+                if d <= S.killRange then list[#list + 1] = { m = m, d = d, p = p } end
+            end
+        end
+    end
+    table.sort(list, function(a, b) return a.d < b.d end)
+    if S.killTP and list[1] and list[1].d > 14 then
+        hrp.CFrame = CFrame.new(list[1].p + Vector3.new(0, 3, 6), list[1].p)
+        task.wait(0.08)
+    end
+    for i = 1, math.min(#list, 8) do
+        G.damage(list[i].m, weapon, false)
+    end
+end
+
+function G.fuelTick()
+    local fp = G.firePos()
+    if not fp then return end
+    local logs = G.findItems("Log")
+    table.sort(logs, function(a, b)
+        return G.dist(G.posOf(a) or Vector3.zero, fp) < G.dist(G.posOf(b) or Vector3.zero, fp)
+    end)
+    local n = 0
+    for _, it in ipairs(logs) do
+        if it.Parent and G.burnItem(it) then
+            n += 1
+            task.wait(0.06)
+            if n >= 5 then break end
+        end
+    end
+end
+
+local F = {}
+F.scanCache = {}
+function F.depthOf(inst)
+    local n = 0
+    while inst.Parent do n += 1; inst = inst.Parent end
+    return n
+end
+function F.scanMap(patterns, ttl)
+    local key = type(patterns) == "table" and table.concat(patterns, "|") or patterns
+    local c = F.scanCache[key]
+    if c and os.clock() - c.t < (ttl or 8) then
+        local alive2 = {}
+        for _, x in ipairs(c.list) do if x.Parent then alive2[#alive2 + 1] = x end end
+        c.list = alive2
+        return alive2
+    end
+    local out = {}
+    local function consider(d)
+        if (d:IsA("Model") or d:IsA("BasePart")) and G.nameMatches(d.Name, patterns) and G.posOf(d) then
+            out[#out + 1] = d
+        end
+    end
+    local map = G.mapFolder()
+    if map then
+        for _, ch in ipairs(map:GetChildren()) do
+            if ch.Name ~= "Foliage" and ch.Name ~= "Ground" then
+                consider(ch)
+                for _, d in ipairs(ch:GetDescendants()) do consider(d) end
+            end
+        end
+    end
+    local cf = G.charactersFolder()
+    if cf then for _, ch in ipairs(cf:GetChildren()) do consider(ch) end end
+    for _, ch in ipairs(Workspace:GetChildren()) do
+        if ch.Name ~= "Map" and ch.Name ~= "Characters" and ch.Name ~= "Items" and ch.Name ~= "Camera"
+            and not Players:GetPlayerFromCharacter(ch) then
+            consider(ch)
+        end
+    end
+    F.scanCache[key] = { t = os.clock(), list = out }
+    return out
+end
+function F.findPlace(patterns)
+    local best, bd
+    for _, x in ipairs(F.scanMap(patterns, 30)) do
+        local d = F.depthOf(x)
+        if not bd or d < bd then best, bd = x, d end
+    end
+    return best
+end
+
+F.PLACE_TH = {
+    ["Jungle Temple"] = "วิหารป่า", ["Jungle Fight Pit"] = "ลานประลองป่า", ["Jungle Mammoth Ruins"] = "ซากแมมมอธป่า",
+    ["Jungle MiniTemple1"] = "วิหารเล็ก 1", ["Jungle MiniTemple2"] = "วิหารเล็ก 2",
+    ["Jungle MiniTemple3"] = "วิหารเล็ก 3", ["Jungle MiniTemple4"] = "วิหารเล็ก 4",
+    ["Cave Entrance1"] = "ปากถ้ำ 1", ["Cave Entrance2"] = "ปากถ้ำ 2", ["Cave Entrance3"] = "ปากถ้ำ 3",
+    ["Cave Entrance4"] = "ปากถ้ำ 4", ["Cave Entrance5"] = "ปากถ้ำ 5", ["Pond"] = "บ่อน้ำ",
+}
+F.PLACE_DUMP = {
+    { "Jungle Temple", 120, 1160 }, { "Jungle Fight Pit", 160, 600 }, { "Jungle Mammoth Ruins", 40, 920 },
+    { "Jungle MiniTemple1", -200, 1160 }, { "Jungle MiniTemple2", 320, 840 },
+    { "Jungle MiniTemple3", 440, 1160 }, { "Jungle MiniTemple4", -120, 840 }, { "Cave Entrance1", -200, -480 },
+    { "Cave Entrance2", -640, -480 }, { "Cave Entrance3", -840, -680 }, { "Cave Entrance4", -840, -840 },
+    { "Cave Entrance5", -1120, -720 }, { "Pond", 80, -40 }, { "Pond", 200, 1000 }, { "Pond", -240, 80 },
+    { "Pond", -160, -40 }, { "Pond", 160, 240 }, { "Pond", 240, 280 }, { "Pond", -120, -280 },
+    { "Pond", -120, -240 }, { "Pond", -280, 120 }, { "Pond", 240, -120 }, { "Pond", 0, -200 },
+    { "Pond", -80, 440 }, { "Pond", -360, -280 }, { "Pond", -440, 120 },
+}
+F.CAVE_EXIT = {
+    CFrame.new(-198.600, 0.686, -463.400), CFrame.new(-623.400, -0.303, -481.400), CFrame.new(-823.400, 2.516, -681.400), CFrame.new(-838.600, 2.840, -823.400), CFrame.new(-1103.400, 0.301, -721.400),
+}
+F.CAVE_ENTRANCE1 = CFrame.new(10237.692, -617.05, -187)
+
+function F.mapPlaces()
+    local out = {}
+    local m = RS:FindFirstChild("Map")
+    if m then
+        for _, c in ipairs(m:GetChildren()) do
+            local pos = c:GetAttribute("Position")
+            local base = c.Name:gsub("%.%d+$", "")
+            if typeof(pos) == "Vector3" and not c:GetAttribute("Cave") and not base:find("Halloween") then
+                out[#out + 1] = { base = base, th = F.PLACE_TH[base] or base, pos = pos }
+            end
+        end
+    end
+    if #out == 0 then
+        for _, e in ipairs(F.PLACE_DUMP) do
+            out[#out + 1] = { base = e[1], th = F.PLACE_TH[e[1]] or e[1], pos = Vector3.new(e[2], 0, e[3]) }
+        end
+    end
+    return out
+end
+
+function F.tpGround(pos, labelText)
+    local hrp = G.getHRP()
+    if not hrp then return end
+    hrp.CFrame = CFrame.new(pos.X, 150, pos.Z)
+    task.wait(0.8)
+    hrp = G.getHRP()
+    if not hrp then return end
+    local rp = RaycastParams.new()
+    rp.FilterType = Enum.RaycastFilterType.Exclude
+    rp.FilterDescendantsInstances = { G.getChar() }
+    local hit = Workspace:Raycast(Vector3.new(pos.X, 400, pos.Z), Vector3.new(0, -800, 0), rp)
+    hrp.CFrame = CFrame.new(pos.X, (hit and hit.Position.Y or 10) + 5, pos.Z)
+    if labelText then UI.notify("วาร์ปไป " .. labelText) end
+end
+
+function F.tpPlaceBase(base)
+    local hrp, best, bd = G.getHRP(), nil, nil
+    for _, e in ipairs(F.mapPlaces()) do
+        if e.base == base then
+            local d = hrp and G.dist(e.pos, hrp.Position) or 0
+            if not bd or d < bd then best, bd = e, d end
+        end
+    end
+    if best then F.tpGround(best.pos, best.th) else UI.notify("ไม่พบ " .. (F.PLACE_TH[base] or base)) end
+end
+
+F.hlList = {}
+function F.addHL(inst, color, tag)
+    if not (inst and inst.Parent) or #F.hlList > 60 then return end
+    local nm = "PROSCRIPT_HL_" .. tag
+    if inst:FindFirstChild(nm) then return end
+    local h = Instance.new("Highlight")
+    h.Name = nm
+    h.FillColor, h.OutlineColor = color, Color3.new(1, 1, 1)
+    h.FillTransparency = 0.55
+    h.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+    h.Adornee = inst
+    h.Parent = inst
+    F.hlList[#F.hlList + 1] = h
+end
+function F.clearHL(tag)
+    for i = #F.hlList, 1, -1 do
+        local h = F.hlList[i]
+        if not h.Parent then
+            table.remove(F.hlList, i)
+        elseif tag == nil or h.Name == "PROSCRIPT_HL_" .. tag then
+            h:Destroy(); table.remove(F.hlList, i)
+        end
+    end
+end
+
+function F.groundAt(pos)
+    local params = RaycastParams.new()
+    params.FilterType = Enum.RaycastFilterType.Exclude
+    local ex = { G.getChar() }
+    local it = G.itemsFolder()
+    if it then ex[#ex + 1] = it end
+    params.FilterDescendantsInstances = ex
+    local r = Workspace:Raycast(pos + Vector3.new(0, 60, 0), Vector3.new(0, -200, 0), params)
+    return r and r.Position or pos
+end
+
+function F.warpFire()
+    local p = G.firePos()
+    if not p then
+        local pl = F.findPlace({ "~campground" })
+        p = pl and G.posOf(pl)
+    end
+    if p then G.tpTo(CFrame.new(p + Vector3.new(0, 3, 6))); return true end
+    return false
+end
+
+F.lowWarpT = 0
+function F.lowHpTick()
+    local hum, hrp = G.getHum(), G.getHRP()
+    if not (hum and hrp) or hum.Health <= 0 or hum.MaxHealth <= 0 then return end
+    if hum.Health / hum.MaxHealth * 100 > S.warpHP or os.clock() - F.lowWarpT < 8 then return end
+    local p = G.firePos()
+    if p and G.dist(p, hrp.Position) < 25 then return end
+    F.lowWarpT = os.clock()
+    F.warpFire()
+end
+F.nightWarped = false
+function F.nightTick()
+    local night = Workspace:GetAttribute("State") == "Night"
+    if night and not F.nightWarped then
+        F.nightWarped = true
+        local hrp = G.getHRP()
+        local p = G.firePos()
+        if not (hrp and p and G.dist(p, hrp.Position) < 25) then F.warpFire() end
+    elseif not night then
+        F.nightWarped = false
+    end
+end
+
+function F.perimeter(verts, n)
+    local pts, total, edges = {}, 0, {}
+    for i = 1, #verts do
+        local a, b = verts[i], verts[i % #verts + 1]
+        edges[i] = { a = a, b = b, len = (b - a).Magnitude }
+        total += edges[i].len
+    end
+    for k = 0, n - 1 do
+        local d = k / n * total
+        for _, e in ipairs(edges) do
+            if d <= e.len then pts[#pts + 1] = e.a:Lerp(e.b, d / e.len); break end
+            d -= e.len
+        end
+    end
+    return pts
+end
+function F.buildShape(kind)
+    local center = G.firePos()
+    local hrp = G.getHRP()
+    if not center and hrp then center = hrp.Position end
+    if not center then UI.notify("ไม่พบจุดศูนย์กลาง"); return end
+    local R, n = S.buildRadius, S.buildCount
+    local verts = {}
+    if kind == "circle" then
+        for i = 0, 23 do
+            local a = i / 24 * math.pi * 2
+            verts[#verts + 1] = center + Vector3.new(math.cos(a) * R, 0, math.sin(a) * R)
+        end
+    elseif kind == "triangle" then
+        for i = 0, 2 do
+            local a = math.rad(-90 + i * 120)
+            verts[#verts + 1] = center + Vector3.new(math.cos(a) * R, 0, math.sin(a) * R)
+        end
+    else
+        verts = {
+            center + Vector3.new(R, 0, R), center + Vector3.new(R, 0, -R),
+            center + Vector3.new(-R, 0, -R), center + Vector3.new(-R, 0, R),
+        }
+    end
+    local logs = G.findItems("Log")
+    if #logs == 0 then UI.notify("ไม่พบท่อนไม้ (Log) บนพื้น"); return end
+    local pts = F.perimeter(verts, math.min(n, #logs))
+    for i, pt in ipairs(pts) do
+        local g = F.groundAt(pt)
+        G.moveItem(logs[i], CFrame.new(g + Vector3.new(0, 1.2, 0)))
+        task.wait(0.06)
+    end
+    UI.notify("วางท่อนไม้ " .. #pts .. " ท่อน")
+end
+
+function F.plantOne(item, pos)
+    local hrp = G.getHRP()
+    if not (item and item.Parent and hrp) then return false end
+    local ip = G.posOf(item)
+    if ip and G.dist(ip, hrp.Position) > 20 then
+        hrp.CFrame = CFrame.new(ip + Vector3.new(0, 4, 0)); task.wait(0.15)
+    end
+    G.callRemote("RequestStartDraggingItem", item)
+    local temp = RS:FindFirstChild("TempStorage")
+    local t0 = os.clock()
+    while alive and item.Parent and temp and item.Parent ~= temp and os.clock() - t0 < 1 do task.wait(0.05) end
+    hrp = G.getHRP()
+    if hrp and G.dist(pos, hrp.Position) > 15 then
+        hrp.CFrame = CFrame.new(pos + Vector3.new(0, 4, 0)); task.wait(0.15)
+    end
+    G.callRemote("StopDraggingItem", item)
+    local remoteName = item.Name:lower():find("acorn", 1, true) and "RequestPlantAcorn" or "RequestPlantItem"
+    local ok = G.callRemote(remoteName, item, pos)
+    return ok
+end
+
+function F.plantAll()
+    if F.planting then UI.notify("กำลังปลูกอยู่ รอให้เสร็จก่อน"); return end
+    local hrp = G.getHRP()
+    if not hrp then return end
+    local list = G.findItems({ "~sapling", "~acorn" })
+    if #list == 0 then UI.notify("ไม่พบต้นกล้า (Sapling/Acorn) บนพื้น"); return end
+    local origin, back = hrp.Position, hrp.CFrame
+    F.planting = true
+    local n = 0
+    local ok, err = pcall(function()
+        for _, it in ipairs(list) do
+            if not alive then break end
+            local pos = F.groundAt(origin + Vector3.new(G.rnd(10), 0, G.rnd(10)))
+            if F.plantOne(it, pos) then n += 1 end
+            task.wait(0.35)
+        end
+    end)
+    local h = G.getHRP()
+    if h then h.CFrame = back end
+    F.planting = false
+    if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+    UI.notify("สั่งปลูก " .. n .. " ต้น")
+end
+
+local GOD_REMOTES = {
+    ClientTriggerNPCAttack = true,
+    NPCProjectileDamagePlayer = true,
+    RamChargePlayer = true,
+    CheckLightningDamage = true,
+    DamagePlayer = true,
+    JungleSpikeTrapDamage = true,
+    HitByBatScream = true,
+    TriggerArrowTrap = true,
+    EatRottenEgg = true,
+    OwlChasePlayer = true,
+}
+
+F.godWarned = false
+local lastGodHeal = 0
+function F.godTick()
+    if not S.god then return end
+    local hum = G.getHum()
+    if hum and hum.Health > 0 and hum.Health < hum.MaxHealth then
+        pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+            hum.Health = hum.MaxHealth
+        end)
+        if os.clock() - lastGodHeal >= 0.6 then
+            lastGodHeal = os.clock()
+            consumeBest({ "MedKit", "Medkit", "Bandage" })
+        end
+    end
+    local h = getHunger()
+    if h and h <= 30 then
+        if consumeBest(EAT_ORDER) then
+            F.godWarned = false
+        elseif not F.godWarned then
+            F.godWarned = true
+            UI.notify("อมตะ: หลอดหิวต่ำ กรุณาพกอาหารหรือวางอาหารใกล้ตัว")
+        end
+    elseif h and h > 30 then
+        F.godWarned = false
+    end
+end
+
+-- ป้องกันเลือดลดและกันตายบน Client ตลอดเวลา (ทำงานร่วมกับ Remote Hook และทำงานได้แม้ไม่มี hookmetamethod)
+local function bindGodCharacter(char)
+    if not char then return end
+    local hum = char:FindFirstChildOfClass("Humanoid") or char:WaitForChild("Humanoid", 5)
+    if not hum then return end
+    track(hum.HealthChanged:Connect(function(newHp)
+        if alive and S.god and newHp < hum.MaxHealth then
+            pcall(function()
+                hum:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+                hum.Health = hum.MaxHealth
+            end)
+            if os.clock() - lastGodHeal >= 0.5 then
+                lastGodHeal = os.clock()
+                task.spawn(consumeBest, { "MedKit", "Medkit", "Bandage" })
+            end
+        end
+    end))
+end
+if LocalPlayer.Character then bindGodCharacter(LocalPlayer.Character) end
+track(LocalPlayer.CharacterAdded:Connect(bindGodCharacter))
+
+track(RunService.Heartbeat:Connect(function()
+    if not (alive and S.god) then return end
+    local hum = G.getHum()
+    if hum and hum.Health < hum.MaxHealth then
+        pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+            hum.Health = hum.MaxHealth
+        end)
+    end
+end))
+
+function F.installGod()
+    local env = (getgenv and getgenv()) or _G
+    env.__PROSCRIPT_GodOn = function() return alive and S.god end
+    if env.__PROSCRIPT_GodHook then return true end
+
+    local wrap = (type(newcclosure) == "function" and newcclosure) or function(fn) return fn end
+    local hasCheckCaller = type(checkcaller) == "function"
+
+    -- วิธีที่ 1: hookmetamethod + newcclosure
+    if type(hookmetamethod) == "function" and type(getnamecallmethod) == "function" then
+        local old
+        local ok = pcall(function()
+            old = hookmetamethod(game, "__namecall", wrap(function(self, ...)
+                if not (hasCheckCaller and checkcaller()) then
+                    local method = getnamecallmethod()
+                    if method == "FireServer" or method == "InvokeServer" then
+                        local name = self.Name
+                        if GOD_REMOTES[name] then
+                            local on = env.__PROSCRIPT_GodOn
+                            if on and on() then return end
+                        end
+                    end
+                end
+                return old(self, ...)
+            end))
+        end)
+        if ok and old then
+            env.__PROSCRIPT_GodHook = true
+            return true
+        end
+    end
+
+    -- วิธีที่ 2: hookfunction สำหรับ Executor ที่ไม่มี hookmetamethod (เช่น Xeno / Solara)
+    if type(hookfunction) == "function" then
+        local hookedAny = false
+        pcall(function()
+            local dummyRE = Instance.new("RemoteEvent")
+            local oldFire
+            oldFire = hookfunction(dummyRE.FireServer, wrap(function(self, ...)
+                if typeof(self) == "Instance" and GOD_REMOTES[self.Name] then
+                    local on = env.__PROSCRIPT_GodOn
+                    if on and on() then return end
+                end
+                return oldFire(self, ...)
+            end))
+            dummyRE:Destroy()
+            hookedAny = true
+        end)
+        pcall(function()
+            local dummyRF = Instance.new("RemoteFunction")
+            local oldInvoke
+            oldInvoke = hookfunction(dummyRF.InvokeServer, wrap(function(self, ...)
+                if typeof(self) == "Instance" and GOD_REMOTES[self.Name] then
+                    local on = env.__PROSCRIPT_GodOn
+                    if on and on() then return end
+                end
+                return oldInvoke(self, ...)
+            end))
+            dummyRF:Destroy()
+            hookedAny = true
+        end)
+        if hookedAny then
+            env.__PROSCRIPT_GodHook = true
+            return true
+        end
+    end
+
+    -- วิธีที่ 3: getrawmetatable fallback
+    if type(getrawmetatable) == "function" and type(getnamecallmethod) == "function" then
+        local ok = pcall(function()
+            local mt = getrawmetatable(game)
+            if type(setreadonly) == "function" then setreadonly(mt, false) end
+            local old = mt.__namecall
+            mt.__namecall = wrap(function(self, ...)
+                if not (hasCheckCaller and checkcaller()) then
+                    local method = getnamecallmethod()
+                    if method == "FireServer" or method == "InvokeServer" then
+                        local name = self.Name
+                        if GOD_REMOTES[name] then
+                            local on = env.__PROSCRIPT_GodOn
+                            if on and on() then return end
+                        end
+                    end
+                end
+                return old(self, ...)
+            end)
+            if type(setreadonly) == "function" then setreadonly(mt, true) end
+        end)
+        if ok then
+            env.__PROSCRIPT_GodHook = true
+            return true
+        end
+    end
+
+    return false
+end
+
+function F.plantAround(kind)
+    if F.planting then UI.notify("กำลังปลูกอยู่ รอให้เสร็จก่อน"); return end
+    local center = G.firePos()
+    if not center then UI.notify("ไม่พบกองไฟหลัก"); return end
+    local hrp = G.getHRP()
+    if not hrp then return end
+
+    local list = G.findItems({ "~sapling", "~acorn" })
+    if #list == 0 then UI.notify("ไม่พบต้นกล้า (Sapling) บนพื้น"); return end
+
+    local R = S.plantRadius
+    local verts = {}
+    if kind == "circle" then
+        for i = 0, 35 do
+            local a = i / 36 * math.pi * 2
+            verts[#verts + 1] = center + Vector3.new(math.cos(a) * R, 0, math.sin(a) * R)
+        end
+    elseif kind == "triangle" then
+        local Rt = R * 1.6
+        for i = 0, 2 do
+            local a = math.rad(-90 + i * 120)
+            verts[#verts + 1] = center + Vector3.new(math.cos(a) * Rt, 0, math.sin(a) * Rt)
+        end
+    else
+        verts = {
+            center + Vector3.new(R, 0, R), center + Vector3.new(R, 0, -R),
+            center + Vector3.new(-R, 0, -R), center + Vector3.new(-R, 0, R),
+        }
+    end
+
+    local pts = F.perimeter(verts, math.min(S.plantCount, #list))
+    F.planting = true
+    local back = hrp.CFrame
+    local ok, err = pcall(function()
+        local n = 0
+        for i, pt in ipairs(pts) do
+            if not alive then break end
+            local g = F.groundAt(pt)
+            if F.plantOne(list[i], g) then n += 1 end
+            task.wait(0.35)
+        end
+        UI.notify("สั่งปลูกรอบกองไฟ " .. n .. " ต้น")
+    end)
+    local h = G.getHRP()
+    if h then h.CFrame = back end
+    F.planting = false
+    if not ok then warn("[เรื่องโปร Hub | ProScript] " .. tostring(err)) end
+end
+
+local KID_NAMES = { ["Lost Child"] = true, ["Lost Child2"] = true, ["Lost Child3"] = true, ["Lost Child4"] = true }
+local function campPos()
+    local map = G.mapFolder()
+    local cg = map and map:FindFirstChild("Campground")
+    local sign = cg and cg:FindFirstChild("CraftingBench") and cg.CraftingBench:FindFirstChild("WoodSign")
+    local p = sign and G.posOf(sign)
+    if p then return p end
+    return G.firePos()
+end
+local SACKS = { "Old Sack", "Good Sack", "Infernal Sack", "Giant Sack", "Santa Sack" }
+local sackWarnT = 0
+local function grabKid(kid, rootPart)
+    local sack = G.findTool(SACKS, false)
+    if not sack then
+        if os.clock() - sackWarnT > 10 then sackWarnT = os.clock(); UI.notify("ไม่มีถุง (Sack) ในกระเป๋า ไม่สามารถขโมยเด็กได้") end
+        return false
+    end
+    G.equip(sack)
+    local head = G.getChar() and G.getChar():FindFirstChild("Head")
+    for _ = 1, 2 do
+        if not (kid and kid.Parent) then break end
+        G.callRemote("RequestReplicateSound", "FireAllClients", "BagGet", { Instance = head, Volume = 0.25 })
+        G.callRemote("RequestBagStoreItem", sack, kid)
+        G.callRemote("RequestReplicateSound", "FireAllClients", "KidInBag", { Position = rootPart.Position })
+        task.wait(0.15)
+    end
+    return not (kid and kid.Parent == G.charactersFolder())
+end
+function F.resetKids() end
+function F.kidTick()
+    local hrp = G.getHRP()
+    local cf = G.charactersFolder()
+    if not (hrp and cf) then return end
+    local camp = campPos()
+    for _, m in ipairs(cf:GetChildren()) do
+        if KID_NAMES[m.Name] then
+            local rootPart = m:FindFirstChild("HumanoidRootPart")
+            if rootPart and (not camp or G.dist(rootPart.Position, camp) > 100) then
+                hrp.CFrame = rootPart.CFrame * CFrame.new(0, 5, 0)
+                grabKid(m, rootPart)
+            end
+        end
+    end
+end
+function F.loadMapTick()
+    if Farm.isExploring() then
+        S.autoLoadMap = false
+        UI.notify("ปิดออโต้สำรวจแมพก่อน แล้วค่อยเปิดโหลดแมพ")
+        return
+    end
+    Farm.startExplore("autoLoadMap", true)
+end
+
+function F.tameTick()
+    local f, hrp = G.charactersFolder(), G.getHRP()
+    if not (f and hrp) then return end
+    local best, bd
+    for _, m in ipairs(f:GetChildren()) do
+        if m:IsA("Model") and m:GetAttribute("CanBeTamed") and mobAlive(m) then
+            local p = G.posOf(m)
+            local d = p and G.dist(p, hrp.Position)
+            if d and d < 40 and (not bd or d < bd) then best, bd = m, d end
+        end
+    end
+    if not best then return end
+    local ft = best:GetAttribute("Food1Type")
+    local food = ft and G.findTool({ ft }, false)
+    if food then G.callRemote("RequestTame_Feed", best, food) end
+end
+function F.stunDeerTick()
+    local f, hrp = G.charactersFolder(), G.getHRP()
+    if not (f and hrp) then return end
+    for _, m in ipairs(f:GetChildren()) do
+        if m.Name == "Deer" and mobAlive(m) then
+            local p = G.posOf(m)
+            if p and G.dist(p, hrp.Position) < 80 then
+                local fl = G.findTool({ "Strong Flashlight", "Good Flashlight", "Old Flashlight", "Flashlight" }, false)
+                if fl then G.equip(fl) end
+                G.callRemote("HurtDeerTorch", m)
+                G.callRemote("MonsterHitByTorch", m)
+            end
+        end
+    end
+end
+function F.templeTick()
+    local temple = F.findPlace({ "~jungletemple", "~jungle temple" })
+    local p = temple and G.posOf(temple)
+    if not p then return end
+    local hrp = G.getHRP()
+    if hrp and G.dist(p, hrp.Position) > 60 then G.tpTo(CFrame.new(p + Vector3.new(0, 3, 8))); task.wait(1) end
+    if type(fireproximityprompt) == "function" then
+        for _, d in ipairs(temple:GetDescendants()) do
+            if d:IsA("ProximityPrompt") and d.Enabled then pcall(fireproximityprompt, d) end
+        end
+    end
+end
+function F.crystalTick()
+    local hrp = G.getHRP()
+    for _, t in ipairs(F.scanMap({ "~crystaltorch", "~crystal torch" }, 8)) do
+        local p = G.posOf(t)
+        if p and hrp and G.dist(p, hrp.Position) < 60 then G.callRemote("CrystalTorchHit", t) end
+    end
+end
+
+function F.infectedHLTick()
+    local f = G.charactersFolder()
+    if f then
+        for _, m in ipairs(f:GetChildren()) do
+            if m:IsA("Model") and (m:GetAttribute("Infected") or m.Name:lower():find("infect", 1, true)) then
+                F.addHL(m, Color3.fromRGB(255, 60, 60), "inf")
+            end
+        end
+    end
+    local map = G.mapFolder()
+    local fol = map and map:FindFirstChild("Foliage")
+    if fol then
+        for _, m in ipairs(fol:GetChildren()) do
+            if m:IsA("Model") and isInfectedTree(m) then F.addHL(m, Color3.fromRGB(255, 160, 40), "inf") end
+        end
+    end
+end
+function F.openHardMode()
+    local spot = F.findPlace({ "~hardmode", "~hard mode" })
+    local p = spot and G.posOf(spot)
+    if not p then UI.notify("ไม่พบจุดเปิดโหมดยากในแมพ"); return end
+    G.tpTo(CFrame.new(p + Vector3.new(0, 3, 5)))
+    task.wait(0.5)
+    if type(fireproximityprompt) == "function" then
+        for _, d in ipairs(spot:GetDescendants()) do
+            if d:IsA("ProximityPrompt") then pcall(fireproximityprompt, d) end
+        end
+    end
+end
+
+F.openedAt = {}
+function F.chestList()
+    local out = {}
+    for _, c in ipairs(G.findItems("~chest")) do out[#out + 1] = c end
+    for _, c in ipairs(F.scanMap({ "~chest" }, 10)) do out[#out + 1] = c end
+    return out
+end
+function F.fastOpenTick()
+    local hrp = G.getHRP()
+    if not hrp then return end
+    for _, c in ipairs(F.chestList()) do
+        local p = G.posOf(c)
+        if p and G.dist(p, hrp.Position) < 30 then
+            G.callRemote("RequestOpenItemChest", c)
+            F.openedAt[#F.openedAt + 1] = p
+        end
+    end
+end
+function F.openAllChests()
+    local hrp = G.getHRP()
+    if not hrp then return end
+    local back = hrp.CFrame
+    local n = 0
+    for _, c in ipairs(F.chestList()) do
+        local p = G.posOf(c)
+        if p then
+            hrp.CFrame = CFrame.new(p + Vector3.new(0, 4, 4))
+            task.wait(0.25)
+            G.callRemote("RequestOpenItemChest", c)
+            F.openedAt[#F.openedAt + 1] = p
+            n += 1
+            task.wait(0.15)
+        end
+    end
+    hrp.CFrame = back
+    UI.notify("เปิดกล่อง " .. n .. " ใบ")
+end
+function F.pullChestLoot()
+    local hrp = G.getHRP()
+    if not hrp then return end
+    local spots = {}
+    for _, p in ipairs(F.openedAt) do spots[#spots + 1] = p end
+    if #spots == 0 then
+        for _, c in ipairs(F.chestList()) do local p = G.posOf(c); if p then spots[#spots + 1] = p end end
+    end
+    local n = 0
+    local f = G.itemsFolder()
+    if not f then return end
+    for _, it in ipairs(f:GetChildren()) do
+        if not it.Name:lower():find("chest", 1, true) then
+            local p = G.posOf(it)
+            if p then
+                for _, s in ipairs(spots) do
+                    if G.dist(p, s) < 20 then
+                        G.moveItem(it, hrp.CFrame * CFrame.new(G.rnd(3), 1, -5 + G.rnd(2)))
+                        n += 1
+                        task.wait(0.05)
+                        break
+                    end
+                end
+            end
+        end
+        if n >= 60 then break end
+    end
+    UI.notify("ดึงของจากกล่อง " .. n .. " ชิ้น")
+end
+function F.chestHLTick()
+    for _, c in ipairs(F.chestList()) do F.addHL(c, Color3.fromRGB(255, 220, 60), "chest") end
+end
+
+function F.noColdDays()
+    G.callRemote("RequestClearWeather")
+    for _, d in ipairs(Workspace:GetDescendants()) do
+        if d:IsA("ParticleEmitter") and d.Name:lower():find("snow", 1, true) then d.Enabled = false end
+    end
+    for _, d in ipairs(Lighting:GetDescendants()) do
+        if d:IsA("Atmosphere") then d.Density = 0.2 end
+    end
+    UI.notify("สั่งล้างสภาพอากาศแล้ว")
+end
+
+function F.setEasyFish(on)
+    if F.fishConn then
+        pcall(function() F.fishConn:Disconnect() end)
+        F.fishConn = nil
+    end
+    local r = G.getRemote("StartCatchTimer")
+    if not on then
+        if r and r:IsA("RemoteFunction") and F.oldCatchInvoke ~= nil then
+            pcall(function() r.OnClientInvoke = F.oldCatchInvoke end)
+            F.oldCatchInvoke = nil
+        end
+        return
+    end
+    if not r then UI.notify("ไม่พบระบบตกปลา"); return end
+    if r:IsA("RemoteFunction") then
+        pcall(function() F.oldCatchInvoke = r.OnClientInvoke end)
+        r.OnClientInvoke = function(...)
+            local args = table.pack(...)
+            task.delay(0.25, function()
+                if S.easyFish then
+                    G.callRemote("ConfirmCatchItem", table.unpack(args, 1, args.n))
+                    G.callRemote("EndCatching", true)
+                end
+            end)
+            return true
+        end
+    elseif r:IsA("RemoteEvent") then
+        F.fishConn = r.OnClientEvent:Connect(function(...)
+            local args = table.pack(...)
+            task.delay(0.25, function()
+                if S.easyFish then
+                    G.callRemote("ConfirmCatchItem", table.unpack(args, 1, args.n))
+                    G.callRemote("EndCatching", true)
+                end
+            end)
+        end)
+        track(F.fishConn)
+    end
+end
+
+F.lagCleaned = false
+F.LAG_NAMES = { Fern = true, ThickGrass = true, Grass = true, Bush = true, ["Fairy Bush"] = true }
+function F.lagTick()
+    local map = G.mapFolder()
+    local fol = map and map:FindFirstChild("Foliage")
+    if fol then
+        for _, m in ipairs(fol:GetChildren()) do
+            if F.LAG_NAMES[m.Name] then pcall(function() m:Destroy() end) end
+        end
+    end
+    pcall(function() Lighting.GlobalShadows = false end)
+    pcall(function() settings().Rendering.QualityLevel = Enum.QualityLevel.Level01 end)
+    F.lagCleaned = true
+end
+
+function F.resetNight() F.nightWarped = false end
+
+-- กันหลุดเกม (Anti-AFK)
+track(LocalPlayer.Idled:Connect(function()
+    if S.antiAFK then
+        pcall(function()
+            VirtualUser:CaptureController()
+            VirtualUser:ClickButton2(Vector2.new())
+        end)
+    end
+end))
+
+----------------------------------------------------------------
+-- ระบบ Player ESP (2D Box + Tracer + Name/Dist + Health + Chams)
+----------------------------------------------------------------
+do
+local ESPContainer = Instance.new("Frame")
+ESPContainer.Name = "ProScriptESPContainer"
+ESPContainer.Parent = UI.ScreenGui
+ESPContainer.BackgroundTransparency = 1
+ESPContainer.Size = UDim2.new(1, 0, 1, 0)
+ESPContainer.ZIndex = 1
+
+local PlayerESPCache = {}
+local function CreatePlayerESPUI(plr)
+    local holder = Instance.new("Frame")
+    holder.Name = plr.Name .. "_ESP"
+    holder.Parent = ESPContainer
+    holder.BackgroundTransparency = 1
+    holder.Size = UDim2.new(1, 0, 1, 0)
+    holder.Visible = false
+
+    local box = Instance.new("Frame")
+    box.Parent = holder
+    box.BackgroundTransparency = 1
+    box.BorderSizePixel = 0
+    box.Visible = false
+
+    local boxStroke = Instance.new("UIStroke")
+    boxStroke.Color = S.espColor
+    boxStroke.Thickness = 1.6
+    boxStroke.Parent = box
+
+    local hbBg = Instance.new("Frame")
+    hbBg.Parent = box
+    hbBg.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+    hbBg.BorderSizePixel = 0
+    hbBg.Position = UDim2.new(0, -6, 0, 0)
+    hbBg.Size = UDim2.new(0, 3, 1, 0)
+    hbBg.Visible = false
+
+    local hbFill = Instance.new("Frame")
+    hbFill.Parent = hbBg
+    hbFill.BackgroundColor3 = Theme.AccentLight
+    hbFill.BorderSizePixel = 0
+    hbFill.AnchorPoint = Vector2.new(0, 1)
+    hbFill.Position = UDim2.new(0, 0, 1, 0)
+    hbFill.Size = UDim2.new(1, 0, 1, 0)
+
+    local nameLbl = Instance.new("TextLabel")
+    nameLbl.Parent = box
+    nameLbl.BackgroundTransparency = 1
+    nameLbl.Position = UDim2.new(0.5, -100, 0, -18)
+    nameLbl.Size = UDim2.new(0, 200, 0, 15)
+    nameLbl.Font = Typography.FontBold
+    nameLbl.TextColor3 = S.espColor
+    nameLbl.TextStrokeTransparency = 0.2
+    nameLbl.TextSize = 11
+    nameLbl.Visible = false
+
+    local tracer = Instance.new("Frame")
+    tracer.Parent = holder
+    tracer.AnchorPoint = Vector2.new(0.5, 0.5)
+    tracer.BackgroundColor3 = S.espColor
+    tracer.BorderSizePixel = 0
+    tracer.Visible = false
+
+    PlayerESPCache[plr] = {
+        Holder = holder, Box = box, BoxStroke = boxStroke,
+        HealthBG = hbBg, HealthFill = hbFill, NameLbl = nameLbl, Tracer = tracer
+    }
+end
+
+track(Players.PlayerRemoving:Connect(function(plr)
+    if PlayerESPCache[plr] then
+        if PlayerESPCache[plr].Holder then PlayerESPCache[plr].Holder:Destroy() end
+        PlayerESPCache[plr] = nil
+    end
+end))
+
+track(RunService.RenderStepped:Connect(function()
+    Camera = Workspace.CurrentCamera
+    if not Camera then return end
+    local myHrp = G.getHRP()
+    local vpSize = Camera.ViewportSize
+
+    for _, plr in ipairs(Players:GetPlayers()) do
+        if plr ~= LocalPlayer then
+            if not PlayerESPCache[plr] then CreatePlayerESPUI(plr) end
+            local ui = PlayerESPCache[plr]
+            local char = plr.Character
+            local rootPart = char and char:FindFirstChild("HumanoidRootPart")
+            local hum = char and char:FindFirstChildOfClass("Humanoid")
+            local isAlive = (not hum) or (hum.Health > 0)
+
+            if S.playerESP and rootPart and isAlive then
+                local screenPos, onScreen = Camera:WorldToViewportPoint(rootPart.Position)
+                if onScreen then
+                    local worldDist = myHrp and (rootPart.Position - myHrp.Position).Magnitude or (rootPart.Position - Camera.CFrame.Position).Magnitude
+                    local meters = math.floor(worldDist * 0.28)
+                    local scaleFactor = 1 / (screenPos.Z * math.tan(math.rad(Camera.FieldOfView * 0.5)) * 2) * 1000
+                    local boxH = math.clamp(scaleFactor * 4.8, 18, 340)
+                    local boxW = math.clamp(boxH * 0.62, 12, 220)
+
+                    ui.Holder.Visible = true
+                    ui.Box.Position = UDim2.new(0, screenPos.X - boxW / 2, 0, screenPos.Y - boxH / 2)
+                    ui.Box.Size = UDim2.new(0, boxW, 0, boxH)
+                    ui.Box.Visible = S.espBox or S.espHealth or S.espName
+
+                    ui.BoxStroke.Enabled = S.espBox
+                    ui.BoxStroke.Color = S.espColor
+
+                    if S.espHealth and hum then
+                        ui.HealthBG.Visible = true
+                        local hpRatio = math.clamp(hum.Health / math.max(hum.MaxHealth, 1), 0, 1)
+                        ui.HealthFill.Size = UDim2.new(1, 0, hpRatio, 0)
+                        ui.HealthFill.BackgroundColor3 = Color3.fromRGB(255 * (1 - hpRatio), 255 * hpRatio, 65)
+                    else
+                        ui.HealthBG.Visible = false
+                    end
+
+                    if S.espName then
+                        ui.NameLbl.Visible = true
+                        ui.NameLbl.TextColor3 = S.espColor
+                        ui.NameLbl.Text = string.format("%s [%d ม.]", plr.DisplayName or plr.Name, meters)
+                    else
+                        ui.NameLbl.Visible = false
+                    end
+
+                    if S.espTracer then
+                        local startPt = Vector2.new(vpSize.X / 2, vpSize.Y - 12)
+                        local endPt = Vector2.new(screenPos.X, screenPos.Y + boxH / 2)
+                        local diff = endPt - startPt
+                        local mid = (startPt + endPt) / 2
+                        ui.Tracer.Visible = true
+                        ui.Tracer.BackgroundColor3 = S.espColor
+                        ui.Tracer.Position = UDim2.new(0, mid.X, 0, mid.Y)
+                        ui.Tracer.Size = UDim2.new(0, diff.Magnitude, 0, 1.6)
+                        ui.Tracer.Rotation = math.deg(math.atan2(diff.Y, diff.X))
+                    else
+                        ui.Tracer.Visible = false
+                    end
+                else
+                    ui.Holder.Visible = false
+                end
+            else
+                ui.Holder.Visible = false
+            end
+        end
+    end
+end))
+
+-- Live FPS & Ping Telemetry Updater
+task.spawn(function()
+    local frameCount = 0
+    local lastTime = os.clock()
+    local conn
+    conn = track(RunService.RenderStepped:Connect(function()
+        if not UI.ScreenGui.Parent then conn:Disconnect(); return end
+        frameCount += 1
+        local now = os.clock()
+        if now - lastTime >= 0.5 then
+            local fps = math.floor(frameCount / (now - lastTime) + 0.5)
+            frameCount = 0
+            lastTime = now
+            local ping = 0
+            pcall(function() ping = math.floor(Stats.Network.ServerStatsItem["Data Ping"]:GetValue()) end)
+            UI.TeleLabel.Text = string.format("%d FPS • %d ms", fps, ping)
+            if fps >= 50 then
+                UI.TeleLabel.TextColor3 = Theme.AccentLight
+            elseif fps >= 30 then
+                UI.TeleLabel.TextColor3 = Color3.fromRGB(255, 215, 65)
+            else
+                UI.TeleLabel.TextColor3 = Theme.DangerIcon
+            end
+        end
+    end))
+end)
+
+function G.shutdown()
+    alive = false
+    for k, v in pairs(S) do if type(v) == "boolean" then S[k] = false end end
+    pcall(function() F.setEasyFish(false) end)
+    pcall(G.stopFly); pcall(G.restoreFog); pcall(G.restoreBright)
+    pcall(function() F.clearHL() end)
+    pcall(function() Farm.cleanup() end)
+    pcall(function() RunService:Set3dRenderingEnabled(true) end)
+    local myHum = G.getHum()
+    if myHum then Camera.CameraSubject = myHum end
+    for _, c in ipairs(conns) do pcall(function() c:Disconnect() end) end
+    pcall(function() if UI.BlurEffect then UI.BlurEffect:Destroy() end end)
+    pcall(function() if UI.ScreenGui then UI.ScreenGui:Destroy() end end)
+    pcall(function()
+        local env = (getgenv and getgenv()) or _G
+        env.PROSCRIPT_99N_UI = nil
+    end)
+end
+
+----------------------------------------------------------------
+-- สร้างหน้าเมนูทั้ง 7 แท็บ (99 คืนในป่า)
+----------------------------------------------------------------
+end
+
+local pgPlayer = UI.CreateCategoryTab("ผู้เล่น", "⌂", 1, "การเคลื่อนไหว & แสง", "สถานะ & วาร์ปหาผู้เล่น")
+local pgFarm   = UI.CreateCategoryTab("ฟาร์ม", "✿", 2, "ฟาร์มต้นไม้ & เก็บของ", "ต่อสู้ (Kill Aura)")
+local pgPull   = UI.CreateCategoryTab("ดึงของ / ย้าย", "⇄", 3, "เป้าหมาย & เชื้อเพลิง / อาวุธ", "อาหาร / เศษเหล็ก / ยา / เควสต์")
+local pgTele   = UI.CreateCategoryTab("เทเลพอร์ท", "➤", 4, "วาร์ปอัตโนมัติ & สำรวจแมพ", "สถานที่ด่วน / ถ้ำ / ศัตรู")
+local pgAuto   = UI.CreateCategoryTab("อัตโนมัติ", "⚙", 5, "สถานะ / สร้างฐาน / ปลูกต้นไม้", "หาเด็ก / สัตว์เลี้ยง / วิหารป่า")
+local pgExtra  = UI.CreateCategoryTab("เพิ่มเติม & ESP", "◉", 6, "ตกปลา / กล่อง / ลดแล็ก", "มองทะลุผู้เล่น (Player ESP)")
+local pgSet    = UI.CreateCategoryTab("ตั้งค่าเมนู", "◈", 7, "ปรับแต่งธีมและฟอนต์", "จัดการหน้าต่าง & บันทึกค่า")
+
+do
+-- ==========================================
+-- TAB 1: ผู้เล่น (PLAYER)
+-- ==========================================
+UI.CreateToggle(pgPlayer.Left, "อมตะ (กันดาเมจ + กันหิว)", "ป้องกันดาเมจจากมอนสเตอร์/กับดัก ล็อกเลือดเต็ม และกันตายจากความหิว", S.god, function(on)
+    S.god = on
+    F.godWarned = false
+    if on then
+        F.installGod()
+        loopWhile("god", 0.35, F.godTick)
+    end
+end)
+UI.CreateSlider(pgPlayer.Left, "ความเร็วการเดิน", 16, 150, 16, function(v) S.walk = v end)
+UI.CreateSlider(pgPlayer.Left, "พลังการกระโดด", 50, 300, 50, function(v) S.jump = v end)
+UI.CreateToggle(pgPlayer.Left, "กระโดดไม่จำกัด", "กระโดดกลางอากาศได้ไม่จำกัดครั้ง", false, function(on) S.infJump = on end)
+UI.CreateToggle(pgPlayer.Left, "บินอิสระ (Fly)", "บินตามมุมกล้อง รองรับทั้งปุ่มเดิน PC และจอยมือถือ", false, function(on)
+    S.fly = on
+    if not on then G.stopFly() end
+end)
+UI.CreateSlider(pgPlayer.Left, "ความเร็วการบิน", 1, 10, 1, function(v) S.flySpeed = v end)
+UI.CreateToggle(pgPlayer.Left, "เดินทะลุ (Noclip)", "เดินทะลุสิ่งกีดขวางและกำแพงได้ทั้งหมด", false, function(on) S.noclip = on end)
+UI.CreateToggle(pgPlayer.Left, "กันล้ม / กันกระเด็น", "ป้องกันตัวละครล้มหรือปลิวกระเด็น", false, function(on) S.antiRagdoll = on end)
+UI.CreateToggle(pgPlayer.Left, "แตะ/คลิกเพื่อวาร์ป", "คอม: กด Ctrl + คลิก | มือถือ: แตะจุดบนพื้น (ตอนปิดเมนู)", false, function(on)
+    S.clickTP = on
+    if on then UI.notify("เปิดโหมดแตะ/คลิกเพื่อวาร์ปแล้ว") end
+end)
+
+UI.CreateSectionLabel(pgPlayer.Left, "แสงและมุมมอง")
+UI.CreateToggle(pgPlayer.Left, "ปิดหมอก (No Fog)", "ลบหมอกในป่าให้มองเห็นได้ชัดเจน", false, function(on)
+    S.noFog = on
+    if not on then G.restoreFog() end
+end)
+UI.CreateToggle(pgPlayer.Left, "เพิ่มแสงสว่าง (Fullbright)", "เพิ่มความสว่างตอนกลางคืนและในถ้ำ", false, function(on)
+    S.bright = on
+    if not on then G.restoreBright() end
+end)
+UI.CreateToggle(pgPlayer.Left, "ล็อกเป็นกลางวัน (14:00)", "ปรับเวลาในแมพให้สว่างตลอดเวลา", false, function(on)
+    S.dayLock = on
+    if not on then Lighting.ClockTime = G.lightOrig.ClockTime end
+end)
+UI.CreateToggle(pgPlayer.Left, "ซูมกล้องไกลไม่จำกัด", "ปลดล็อกระยะซูมกล้องออกได้สูงสุด 2,000 หน่วย", false, function(on)
+    S.unlockZoom = on
+    LocalPlayer.CameraMaxZoomDistance = on and 2000 or 128
+end)
+
+-- Right Column: Healing & Player Target
+UI.CreateToggle(pgPlayer.Right, "เพิ่มเลือดออโต้ (Auto-Heal)", "ใช้ผ้าพันแผลหรือชุดปฐมพยาบาลในกระเป๋า/ถุง/พื้นอัตโนมัติเมื่อเลือดต่ำ", false, function(on)
+    S.autoHeal = on
+    G.healWarned = false
+    if on then loopWhile("autoHeal", 0.4, G.healTick) end
+end)
+UI.CreateToggle(pgPlayer.Right, "ไม่หิว (No Hunger / อิ่มตลอด)", "ล็อกหลอดความหิวและกินอาหารให้อัตโนมัติไม่ให้หิว", false, function(on)
+    S.noHunger = on
+    if on then loopWhile("noHunger", 0.3, G.noHungerTick) end
+end)
+UI.CreateSlider(pgPlayer.Right, "ระดับเลือดที่จะป๊มยา (%)", 5, 95, 60, function(v) S.healPct = v end)
+
+UI.CreateSectionLabel(pgPlayer.Right, "จัดการผู้เล่นอื่น")
+local ddPlayer = UI.CreateDropdown(pgPlayer.Right, "เลือกผู้เล่น", function()
+    local o = {}
+    for _, p in ipairs(Players:GetPlayers()) do
+        if p ~= LocalPlayer then
+            o[#o + 1] = { text = (p.DisplayName or p.Name) .. " (@" .. p.Name .. ")", value = p }
+        end
+    end
+    return o
+end, function(p) G.SelectedTargetPlayer = p end, "แตะเพื่อเลือกผู้เล่น...")
+
+UI.CreateButton(pgPlayer.Right, "วาร์ปไปหาผู้เล่นที่เลือก", "วาร์ปไปหา", function()
+    local p = ddPlayer.Get()
+    local hrp = G.getHRP()
+    local th = p and p.Character and p.Character:FindFirstChild("HumanoidRootPart")
+    if hrp and th then
+        hrp.AssemblyLinearVelocity = Vector3.zero
+        hrp.CFrame = th.CFrame * CFrame.new(0, 1, 3)
+        UI.notify("วาร์ปไปหา " .. p.Name)
+    else
+        UI.notify("กรุณาเลือกผู้เล่นก่อน")
+    end
+end)
+
+UI.CreateToggle(pgPlayer.Right, "แอบส่องมุมมองผู้เล่น (Spectate)", "ย้ายกล้องไปดูมุมมองของผู้เล่นที่เลือก", false, function(on)
+    S.spectatePlayer = on
+    if not on then
+        local hum = G.getHum()
+        if hum then Camera.CameraSubject = hum end
+    elseif not ddPlayer.Get() then
+        UI.notify("กรุณาเลือกผู้เล่นก่อน")
+    end
+end)
+
+UI.CreateToggle(pgPlayer.Right, "วาร์ปเกาะติดหลังผู้เล่น", "วาร์ปติดตามหลังผู้เล่นที่เลือกต่อเนื่อง", false, function(on)
+    S.followPlayer = on
+    if on and not ddPlayer.Get() then UI.notify("กรุณาเลือกผู้เล่นก่อน") end
+end)
+
+track(Players.PlayerAdded:Connect(function() ddPlayer.Refresh() end))
+track(Players.PlayerRemoving:Connect(function(p)
+    if G.SelectedTargetPlayer == p then
+        G.SelectedTargetPlayer = nil
+        S.spectatePlayer = false
+        S.followPlayer = false
+        local hum = G.getHum()
+        if hum then Camera.CameraSubject = hum end
+    end
+    task.defer(ddPlayer.Refresh)
+end))
+
+end
+
+do
+-- ==========================================
+-- TAB 2: ฟาร์ม (FARM & COMBAT)
+-- ==========================================
+UI.CreateToggle(pgFarm.Left, "ออโต้ตัดไม้ (ฟาร์มต้นไม้)", "ตัดต้นไม้อัตโนมัติพร้อมแสดงแถบเลือดต้นไม้", false, function(on)
+    S.autoChop = on
+    if on then Farm.ensureLoop() end
+end)
+UI.CreateToggle(pgFarm.Left, "วาร์ปไปหาต้นไม้ที่ตัด", "วาร์ปเหนือต้นไม้เพื่อตัดให้ครบทั้งแมพ", false, function(on) S.chopTP = on end)
+UI.CreateSlider(pgFarm.Left, "ระยะการฟาร์มต้นไม้", 1, 150, 150, function(v) S.chopDist = v end)
+UI.CreateSlider(pgFarm.Left, "จำนวนครั้งที่ตีต่อต้น", 1, 80, 30, function(v) S.chopMaxHits = v end)
+UI.CreateToggle(pgFarm.Left, "ออโต้ทำอาหาร", "ดึงเนื้อดิบไปย่างเหนือกองไฟอัตโนมัติ", false, function(on)
+    S.autoCook = on
+    if on then loopWhile("autoCook", 3, G.cookTick) end
+end)
+
+UI.CreateSectionLabel(pgFarm.Left, "เก็บของ & โต้ตอบอัตโนมัติ")
+UI.CreateToggle(pgFarm.Left, "ออโต้เก็บเหรียญทอง", "วาร์ปและเก็บเหรียญทองรอบแมพอัตโนมัติ", false, function(on)
+    S.autoCoin = on
+    if on then loopWhile("autoCoin", 1.5, G.coinTick) end
+end)
+UI.CreateToggle(pgFarm.Left, "ออโต้เก็บดอกไม้", "เก็บดอกไม้ในป่าอัตโนมัติ", false, function(on)
+    S.autoFlower = on
+    if on then loopWhile("autoFlower", 1.5, G.flowerTick) end
+end)
+UI.CreateToggle(pgFarm.Left, "กดโต้ตอบทันที (Instant E)", "ไม่ต้องกดปุ่มค้างเวลาเปิดกล่องหรือเก็บของ", false, function(on)
+    S.instantInteract = on
+    if on then
+        for _, obj in ipairs(Workspace:GetDescendants()) do
+            if obj:IsA("ProximityPrompt") then pcall(function() obj.HoldDuration = 0 end) end
+        end
+    end
+end)
+
+UI.CreateToggle(pgFarm.Right, "คิลออร่า (Kill Aura)", "โจมตีมอนสเตอร์และศัตรูรอบตัวอัตโนมัติ", false, function(on)
+    S.kill = on
+    G.weaponWarned = false
+    if on then loopWhile("kill", 0.2, G.killTick) end
+end)
+UI.CreateSlider(pgFarm.Right, "ระยะการคิลออร่า", 10, 300, 100, function(v) S.killRange = v end)
+UI.CreateToggle(pgFarm.Right, "วาร์ปประชิดเป้าหมาย", "วาร์ปเข้าหาศัตรูที่อยู่ไกลโดยอัตโนมัติ", false, function(on) S.killTP = on end)
+UI.CreateInfoNote(pgFarm.Right, "ต้องมีอาวุธ (ดาบ / หอก / ขวาน / เลื่อย) อยู่ในกระเป๋าหรือในมือ สคริปต์จะสลับถือให้อัตโนมัติ")
+
+end
+
+do
+-- ==========================================
+-- TAB 3: ดึงของ / ย้าย (PULL & MOVE ITEMS)
+-- ==========================================
+UI.CreateDropdown(pgPull.Left, "เลือกเป้าหมายการดึง", { "ตัวละคร", "กองไฟ", "โต๊ะคราฟ" }, function(v)
+    G.pullTargetName = v
+end, "ตัวละคร", false)
+UI.CreateSlider(pgPull.Left, "จำนวนที่ต้องการดึงต่อรอบ", 1, 50, 10, function(v) G.pullCount = v end)
+UI.CreateButton(pgPull.Left, "ตั้งตำแหน่งกองไฟ = จุดที่ยืนอยู่", "ตั้งจุดกองไฟ", function()
+    local hrp = G.getHRP()
+    if hrp then
+        G.fireOverride = hrp.Position
+        UI.notify("ตั้งตำแหน่งกองไฟเป็นจุดที่ยืนอยู่แล้ว")
+    end
+end)
+UI.CreateButton(pgPull.Left, "รีเซ็ตตำแหน่งกองไฟอัตโนมัติ", "รีเซ็ต", function()
+    G.fireOverride = nil
+    G.fireCache = nil
+    UI.notify("รีเซ็ตตำแหน่งกองไฟกลับเป็นค่าเริ่มต้นแล้ว")
+end)
+
+local function addPullGroup(col, labelTitle, ddLabel, options, toggleLabel, key)
+    UI.CreateSectionLabel(col, labelTitle)
+    local dd = UI.CreateDropdown(col, ddLabel .. " (เลือกได้หลายอัน)", options, function() end, "แตะเพื่อเลือก...", true)
+    local tg
+    tg = UI.CreateToggle(col, toggleLabel, "", false, function(on)
+        local flag = "pull_" .. key
+        S[flag] = on
+        if on then
+            if #dd.GetAll() == 0 then
+                UI.notify("กรุณาเลือกรายการก่อน")
+                S[flag] = false
+                tg.Set(false, true)
+                return
+            end
+            loopWhile(flag, 1.5, function()
+                for _, v in ipairs(dd.GetAll()) do
+                    if not (alive and S[flag]) then break end
+                    G.pullItems(v, G.pullCount)
+                end
+            end)
+        end
+    end)
+end
+
+addPullGroup(pgPull.Left, "เชื้อเพลิง", "เลือกเชื้อเพลิง", G.FUEL, "ดึง / เติมเชื้อเพลิงต่อเนื่อง", "fuel")
+addPullGroup(pgPull.Left, "อาวุธ", "เลือกอาวุธ", G.WEAPONS, "ดึงอาวุธต่อเนื่อง", "weapon")
+
+UI.CreateSectionLabel(pgPull.Left, "ไอเทมทั้งหมดบนพื้น (รีเฟรชออโต้)")
+local ddGround = UI.CreateDropdown(pgPull.Left, "เลือกไอเทมบนพื้น (เลือกได้หลายอัน)", function()
+    local counts, names = {}, {}
+    local f = G.itemsFolder()
+    if f then
+        for _, it in ipairs(f:GetChildren()) do
+            if not counts[it.Name] then counts[it.Name] = 0; names[#names + 1] = it.Name end
+            counts[it.Name] += 1
+        end
+    end
+    table.sort(names)
+    local o = {}
+    for _, n in ipairs(names) do o[#o + 1] = { text = n .. " (" .. counts[n] .. ")", value = n } end
+    return o
+end, function() end, "แตะเพื่อเลือกไอเทม...", true)
+
+UI.CreateButton(pgPull.Left, "ดึงไอเทมบนพื้นที่เลือกทั้งหมด", "ดึงทันที", function()
+    local vs = ddGround.GetAll()
+    if #vs == 0 then UI.notify("กรุณาเลือกไอเทมก่อน"); return end
+    local total = 0
+    for _, v in ipairs(vs) do total += G.pullItems(v, G.pullCount) end
+    UI.notify("ดึงแล้ว " .. total .. " ชิ้น (" .. #vs .. " ชนิด)")
+end)
+
+addPullGroup(pgPull.Right, "อาหาร", "เลือกอาหาร", G.FOODS, "ดึงอาหารที่เลือกต่อเนื่อง", "food")
+addPullGroup(pgPull.Right, "เศษเหล็ก & ชิ้นส่วน", "เลือกเศษเหล็ก", G.SCRAP, "ดึงเศษเหล็กต่อเนื่อง", "scrap")
+addPullGroup(pgPull.Right, "ยา & ชุดปฐมพยาบาล", "เลือกยา", G.MEDS, "ดึงยาต่อเนื่อง", "med")
+addPullGroup(pgPull.Right, "เควสต์ & กุญแจ", "เลือกเควสต์ไอเทม", G.QUEST, "ดึงเควสต์ไอเทมต่อเนื่อง", "quest")
+
+task.spawn(function()
+    while alive do
+        task.wait(3)
+        if ddGround then pcall(ddGround.Refresh) end
+    end
+end)
+
+end
+
+do
+-- ==========================================
+-- TAB 4: เทเลพอร์ท (TELEPORT & EXPLORE)
+-- ==========================================
+UI.CreateToggle(pgTele.Left, "วาร์ปไปกองไฟเมื่อเลือดน้อย", "หนีกลับกองไฟอัตโนมัติเมื่อเลือดลดต่ำกว่าที่กำหนด", false, function(on)
+    S.warpLow = on
+    if on then loopWhile("warpLow", 0.5, F.lowHpTick) end
+end)
+UI.CreateSlider(pgTele.Left, "เลือดต่ำกว่า (%)", 5, 90, 30, function(v) S.warpHP = v end)
+UI.CreateToggle(pgTele.Left, "วาร์ปไปกองไฟตอนกลางคืน", "วาร์ปกลับกองไฟอัตโนมัติเมื่อเข้าสู่ช่วงกลางคืน", false, function(on)
+    S.warpNight = on
+    F.resetNight()
+    if on then loopWhile("warpNight", 1, F.nightTick) end
+end)
+
+UI.CreateSectionLabel(pgTele.Left, "จุดสำคัญ & พิกัดส่วนตัว")
+UI.CreateButton(pgTele.Left, "วาร์ปไปกองไฟหลัก (Campground)", "วาร์ปไปกองไฟ", function()
+    if not F.warpFire() then UI.notify("ไม่พบกองไฟหลัก") end
+end)
+UI.CreateButton(pgTele.Left, "วาร์ปไปต้นไม้ใกล้สุด", "วาร์ปไปต้นไม้", function()
+    Farm.refresh()
+    local t = Farm.nearest()
+    local p = t and G.posOf(t)
+    if p then G.tpTo(CFrame.new(p + Vector3.new(6, 2, 0))) else UI.notify("ไม่พบต้นไม้") end
+end)
+UI.CreateButton(pgTele.Left, "บันทึกพิกัดจุดยืนปัจจุบัน", "เซฟพิกัด", function()
+    local hrp = G.getHRP()
+    if hrp then
+        G.SavedWaypointCFrame = hrp.CFrame
+        UI.notify(string.format("บันทึกพิกัดแล้ว (%.0f, %.0f, %.0f)", hrp.Position.X, hrp.Position.Y, hrp.Position.Z))
+    end
+end)
+UI.CreateButton(pgTele.Left, "วาร์ปกลับไปยังจุดที่บันทึกไว้", "วาร์ปกลับ", function()
+    local hrp = G.getHRP()
+    if hrp and G.SavedWaypointCFrame then
+        hrp.AssemblyLinearVelocity = Vector3.zero
+        hrp.CFrame = G.SavedWaypointCFrame
+        UI.notify("วาร์ปกลับจุดที่บันทึกไว้แล้ว")
+    else
+        UI.notify("กรุณากด 'เซฟพิกัด' ก่อน")
+    end
+end)
+
+UI.CreateSectionLabel(pgTele.Left, "สถานที่ในแมพ & สำรวจ")
+local ddPlace = UI.CreateDropdown(pgTele.Left, "เลือกสถานที่", function()
+    local o = {}
+    for _, e in ipairs(F.mapPlaces()) do
+        o[#o + 1] = { text = e.th .. " (" .. math.floor(e.pos.X) .. ", " .. math.floor(e.pos.Z) .. ")", value = e }
+    end
+    return o
+end, function() end, "แตะเพื่อเลือกสถานที่...", false)
+
+UI.CreateButton(pgTele.Left, "วาร์ปไปสถานที่ที่เลือก", "วาร์ปทันที", function()
+    local e = ddPlace.Get()
+    if e then F.tpGround(e.pos, e.th) else UI.notify("กรุณาเลือกสถานที่ก่อน") end
+end)
+
+UI.CreateToggle(pgTele.Left, "ออโต้สำรวจแมพ", "บินวนเป็นวงกว้างรอบกองไฟที่ความสูง 150 เมื่อปิดจะกลับกองไฟ", false, function(on)
+    S.explore = on
+    if on then Farm.startExplore() else Farm.stopExplore() end
+end)
+UI.CreateSlider(pgTele.Left, "รัศมีสำรวจสูงสุด", 200, 2000, 1000, function(v) S.exploreMax = v end)
+
+-- Right Column: Quick Places, Caves, Enemies
+local PLACE_LIST = {
+    "Jungle Temple", "Jungle Fight Pit", "Jungle Mammoth Ruins",
+    "Jungle MiniTemple1", "Jungle MiniTemple2", "Jungle MiniTemple3", "Jungle MiniTemple4",
+}
+for _, base in ipairs(PLACE_LIST) do
+    UI.CreateButton(pgTele.Right, F.PLACE_TH[base], "วาร์ป", function() F.tpPlaceBase(base) end)
+end
+UI.CreateButton(pgTele.Right, "บ่อน้ำที่ใกล้สุด", "วาร์ป", function() F.tpPlaceBase("Pond") end)
+
+UI.CreateSectionLabel(pgTele.Right, "จุดวาร์ปถ้ำ")
+for i = 1, 5 do
+    UI.CreateButton(pgTele.Right, "ปากถ้ำ " .. i .. " (ทางออกพื้นผิว)", "วาร์ป", function()
+        local cf = Workspace:GetAttribute("CaveTeleport_Exit" .. i)
+        if typeof(cf) ~= "CFrame" then cf = F.CAVE_EXIT[i] end
+        if cf then G.tpTo(cf) else UI.notify("ยังไม่มีข้อมูลถ้ำ " .. i) end
+    end)
+end
+UI.CreateButton(pgTele.Right, "เข้าถ้ำ 1 (ด้านใน)", "วาร์ป", function()
+    local cf = Workspace:GetAttribute("CaveTeleport_Entrance1")
+    if typeof(cf) ~= "CFrame" then cf = F.CAVE_ENTRANCE1 end
+    G.tpTo(cf)
+end)
+
+UI.CreateSectionLabel(pgTele.Right, "วาร์ปหาศัตรู / มอนสเตอร์")
+local ddMob = UI.CreateDropdown(pgTele.Right, "เลือกชนิดศัตรู", function()
+    local seen, o, f = {}, {}, G.charactersFolder()
+    if f then
+        for _, m in ipairs(f:GetChildren()) do
+            if m:IsA("Model") and not seen[m.Name] then seen[m.Name] = true; o[#o + 1] = m.Name end
+        end
+    end
+    table.sort(o)
+    return o
+end, function() end, "แตะเพื่อเลือกศัตรู...", false)
+
+UI.CreateButton(pgTele.Right, "วาร์ปไปหาศัตรูที่ใกล้สุด", "วาร์ป", function()
+    local name, f, hrp = ddMob.Get(), G.charactersFolder(), G.getHRP()
+    if not (name and f and hrp) then UI.notify("กรุณาเลือกชนิดศัตรูก่อน"); return end
+    local best, bd
+    for _, m in ipairs(f:GetChildren()) do
+        if m.Name == name then
+            local p = G.posOf(m)
+            if p then
+                local d = G.dist(p, hrp.Position)
+                if not bd or d < bd then best, bd = p, d end
+            end
+        end
+    end
+    if best then G.tpTo(CFrame.new(best + Vector3.new(0, 3, 8))) else UI.notify("ไม่พบศัตรูชนิดนี้") end
+end)
+
+end
+
+do
+-- ==========================================
+-- TAB 5: อัตโนมัติ (AUTOMATION)
+-- ==========================================
+UI.CreateToggle(pgAuto.Left, "ไม่หิว (No Hunger / อิ่มตลอด)", "ล็อกค่าความหิวและกินอาหารเติมหลอดอัตโนมัติ", false, function(on)
+    S.noHunger = on
+    if on then loopWhile("noHunger", 0.3, G.noHungerTick) end
+end)
+UI.CreateDropdown(pgAuto.Left, "เลือกอาหารอัตโนมัติ", G.FOODS, function(v) S.foodChoice = v end, "เลือกอาหารอัตโนมัติ...", false)
+UI.CreateToggle(pgAuto.Left, "กินข้าวออโต้ (Auto-Eat)", "กินอาหารอัตโนมัติเมื่อหลอดความหิวต่ำกว่าที่ตั้งไว้", false, function(on)
+    S.autoEat = on
+    G.hungerWarned = false
+    if on then loopWhile("autoEat", 1, G.eatTick) end
+end)
+UI.CreateSlider(pgAuto.Left, "กินเมื่อความหิวต่ำกว่า (%)", 5, 95, 50, function(v) S.eatPct = v end)
+UI.CreateToggle(pgAuto.Left, "เติมไฟอัตโนมัติ", "นำท่อนไม้เติมเข้ากองไฟหลักตามรอบเวลา", false, function(on)
+    S.autoFuel = on
+    if on then
+        task.spawn(function()
+            while alive and S.autoFuel do
+                pcall(G.fuelTick)
+                sleepWhile("autoFuel", S.fuelEvery)
+            end
+        end)
+    end
+end)
+UI.CreateSlider(pgAuto.Left, "เติมทุก ๆ (วินาที)", 5, 60, 20, function(v) S.fuelEvery = v end)
+
+UI.CreateSectionLabel(pgAuto.Left, "ออโต้สร้าง & ปลูกต้นไม้")
+UI.CreateButton(pgAuto.Left, "วางท่อนไม้เป็นวงกลม", "สร้างวงกลม", function() F.buildShape("circle") end)
+UI.CreateButton(pgAuto.Left, "วางท่อนไม้เป็นสามเหลี่ยม", "สร้างสามเหลี่ยม", function() F.buildShape("triangle") end)
+UI.CreateButton(pgAuto.Left, "วางท่อนไม้เป็นสี่เหลี่ยม", "สร้างสี่เหลี่ยม", function() F.buildShape("square") end)
+UI.CreateButton(pgAuto.Left, "เริ่มปลูกต้นไม้ออโต้ (รอบตัว)", "ปลูกทั้งหมด", function() task.spawn(F.plantAll) end)
+UI.CreateSlider(pgAuto.Left, "ระยะห่างปลูกจากกองไฟ", 12, 45, 22, function(v) S.plantRadius = v end)
+UI.CreateSlider(pgAuto.Left, "จำนวนต้นที่ปลูกรอบกองไฟ", 3, 40, 12, function(v) S.plantCount = v end)
+UI.CreateButton(pgAuto.Left, "ปลูกรอบกองไฟเป็นวงกลม", "ปลูกวงกลม", function() task.spawn(F.plantAround, "circle") end)
+UI.CreateButton(pgAuto.Left, "ปลูกรอบกองไฟเป็นสี่เหลี่ยม", "ปลูกสี่เหลี่ยม", function() task.spawn(F.plantAround, "square") end)
+UI.CreateButton(pgAuto.Left, "ปลูกรอบกองไฟเป็นสามเหลี่ยม", "ปลูกสามเหลี่ยม", function() task.spawn(F.plantAround, "triangle") end)
+
+UI.CreateSectionLabel(pgAuto.Left, "ถ้ำค้างคาว & Hard Mode")
+UI.CreateToggle(pgAuto.Left, "เติมไฟคริสตัล", "ตีคบเพลิงคริสตัลอัตโนมัติเมื่ออยู่ใกล้", false, function(on)
+    S.crystal = on
+    if on then loopWhile("crystal", 2, F.crystalTick) end
+end)
+UI.CreateButton(pgAuto.Left, "เปิดโหมดยาก (Hard Mode)", "วาร์ปและเปิดใช้งาน", F.openHardMode)
+UI.CreateToggle(pgAuto.Left, "ไฮไลท์สิ่งมีชีวิตติดเชื้อ", "แสดงไฮไลท์มอนสเตอร์และต้นไม้ติดเชื้อ", false, function(on)
+    S.infectedHL = on
+    if on then loopWhile("infectedHL", 3, F.infectedHLTick) else F.clearHL("inf") end
+end)
+UI.CreateToggle(pgAuto.Left, "ตัดต้นไม้ติดเชื้อ", "ฟาร์มต้นไม้ติดเชื้อ (Webbed Tree) อัตโนมัติ", false, function(on)
+    S.chopInfected = on
+    if on then Farm.ensureLoop() end
+end)
+
+-- Right Column: Kid Grab, Map Load, Tame, Deer Stun, Temple, Anti-AFK
+UI.CreateToggle(pgAuto.Right, "ออโต้ขโมยเด็ก (Auto Kid)", "วาร์ปไปหาเด็กที่หายและเก็บใส่ถุงอัตโนมัติ", false, function(on)
+    S.autoKid = on
+    F.resetKids()
+    if on then loopWhile("autoKid", 0.25, F.kidTick) end
+end)
+UI.CreateToggle(pgAuto.Right, "ออโต้โหลดแมพ", "บินวนโหลดพื้นที่แมพ 1 รอบแล้วกลับกองไฟอัตโนมัติ", false, function(on)
+    S.autoLoadMap = on
+    if on then task.spawn(F.loadMapTick) elseif Farm.isExploring() then Farm.stopExplore("autoLoadMap") end
+end)
+
+UI.CreateSectionLabel(pgAuto.Right, "สัตว์เลี้ยง / ป้องกันตัว / วิหารป่า")
+UI.CreateToggle(pgAuto.Right, "ออโต้เทมสัตว์", "ให้อาหารสัตว์ที่สามารถเชื่องได้อัตโนมัติ", false, function(on)
+    S.autoTame = on
+    if on then loopWhile("autoTame", 2, F.tameTick) end
+end)
+UI.CreateToggle(pgAuto.Right, "สตั้นกวางอัตโนมัติ", "ใช้ไฟฉายส่องสตั้นกวางเมื่อเข้าใกล้", false, function(on)
+    S.stunDeer = on
+    if on then loopWhile("stunDeer", 0.6, F.stunDeerTick) end
+end)
+UI.CreateToggle(pgAuto.Right, "แก้วัดป่าอัตโนมัติ (Auto Solve)", "วาร์ปและกดกลไกวิหารป่าอัตโนมัติ", false, function(on)
+    S.temple = on
+    if on then loopWhile("temple", 3, F.templeTick) end
+end)
+UI.CreateToggle(pgAuto.Right, "กันหลุดเกม (Anti-AFK)", "ป้องกันโดนเตะออกจากเซิร์ฟเวอร์เมื่อยืนนิ่ง", true, function(on)
+    S.antiAFK = on
+end)
+
+end
+
+do
+-- ==========================================
+-- TAB 6: เพิ่มเติม & มองทะลุ (EXTRA & PLAYER ESP)
+-- ==========================================
+UI.CreateToggle(pgExtra.Left, "ตกปลาง่ายขึ้น (Easy Fish)", "จับปลาอัตโนมัติทันทีที่เบ็ดติด", false, function(on)
+    S.easyFish = on
+    F.setEasyFish(on)
+end)
+UI.CreateButton(pgExtra.Left, "ไม่มีวันหนาว (ล้างสภาพอากาศ)", "ล้างหิมะ/อากาศ", F.noColdDays)
+
+UI.CreateSectionLabel(pgExtra.Left, "จัดการหีบ & กล่องสมบัติ")
+UI.CreateToggle(pgExtra.Left, "มองทะลุหีบ (Chest ESP)", "ไฮไลท์กล่องสมบัติทั้งหมดให้เห็นทะลุกำแพง", false, function(on)
+    S.chestHL = on
+    if on then loopWhile("chestHL", 3, F.chestHLTick) else F.clearHL("chest") end
+end)
+UI.CreateToggle(pgExtra.Left, "เปิดกล่องไวอัตโนมัติ", "เปิดกล่องที่อยู่ใกล้ตัวโดยอัตโนมัติ", false, function(on)
+    S.fastOpen = on
+    if on then loopWhile("fastOpen", 0.5, F.fastOpenTick) end
+end)
+UI.CreateButton(pgExtra.Left, "เปิดกล่องทั้งแมพ", "เปิดทุกกล่อง", function() task.spawn(F.openAllChests) end)
+UI.CreateButton(pgExtra.Left, "ดึงของที่ได้จากกล่อง", "ดึงของทั้งหมด", function() task.spawn(F.pullChestLoot) end)
+
+UI.CreateSectionLabel(pgExtra.Left, "ลดแล็ก & ประหยัดแบต")
+UI.CreateToggle(pgExtra.Left, "ลบสิ่งไม่จำเป็น (ลดแล็ก)", "ลบหญ้าและพุ่มไม้ลดภาระเครื่อง", false, function(on)
+    S.lag = on
+    if on then loopWhile("lag", 10, F.lagTick) else pcall(function() Lighting.GlobalShadows = G.lightOrig.GlobalShadows end) end
+end)
+UI.CreateToggle(pgExtra.Left, "ปิดเรนเดอร์ 3D (ประหยัดแบต)", "ปิดภาพ 3D ชั่วคราวตอนเปิดฟาร์มทิ้งไว้", false, function(on)
+    S.disable3D = on
+    pcall(function() RunService:Set3dRenderingEnabled(not on) end)
+end)
+
+-- Right Column: Player ESP
+UI.CreateToggle(pgExtra.Right, "เปิด/ปิด มองทะลุผู้เล่น (ESP)", "แสดงกรอบ ชื่อ ระยะ และหลอดเลือดของผู้เล่นอื่น", false, function(on)
+    S.playerESP = on
+end)
+UI.CreateColorPalette(pgExtra.Right, "เลือกสี ESP ผู้เล่น", ESPColorPresets, function(col)
+    S.espColor = col
+end)
+UI.CreateToggle(pgExtra.Right, "แสดงกรอบผู้เล่น (Box ESP)", "แสดงกรอบสี่เหลี่ยมรอบตัวผู้เล่น", true, function(on) S.espBox = on end)
+UI.CreateToggle(pgExtra.Right, "แสดงชื่อและระยะห่าง", "แสดงชื่อและระยะห่างเป็นเมตรเหนือศีรษะ", true, function(on) S.espName = on end)
+UI.CreateToggle(pgExtra.Right, "แสดงหลอดเลือด", "แสดงแถบพลังชีวิตด้านข้างกรอบ", true, function(on) S.espHealth = on end)
+UI.CreateToggle(pgExtra.Right, "แสดงเส้นชี้ตำแหน่ง (Tracer)", "ลากเส้นจากด้านล่างจอไปหาผู้เล่น", false, function(on) S.espTracer = on end)
+
+end
+
+do
+-- ==========================================
+-- TAB 7: ตั้งค่าเมนู (SETTINGS)
+-- ==========================================
+local function ApplyUIThemePreset(presetName)
+    local preset = ThemePresets[presetName]
+    if not preset then return end
+    S.uiTheme = presetName
+    for k, v in pairs(preset) do Theme[k] = v end
+    for _, listener in ipairs(UI.ThemeListeners) do pcall(listener) end
+end
+
+local ThemeDropdown = UI.CreateDropdown(pgSet.Left, "เลือกธีมสีเมนู", {
+    "เขียวมรกต-ดำ", "เขียวนีออน-ไซเบอร์", "ดำมินิมอล", "น้ำเงินมิดไนท์", "ม่วงอเมทิสต์"
+}, function(themeName)
+    ApplyUIThemePreset(themeName)
+    UI.ShowToast("เปลี่ยนธีมเมนูแล้ว", themeName)
+end, "เขียวมรกต-ดำ", false)
+
+local slFontSize = UI.CreateSlider(pgSet.Left, "ขนาดตัวอักษร (%)", 90, 125, S.uiFontScale, function(val)
+    UI.ApplyFontScale(val)
+end)
+local slBgTrans = UI.CreateSlider(pgSet.Left, "ความโปร่งใสพื้นหลัง (%)", 0, 80, 4, function(val)
+    UI.ApplyTransparency(val / 100)
+end)
+local tgBlur = UI.CreateToggle(pgSet.Left, "เบลอฉากหลังขณะเปิดเมนู", "เปิดเอฟเฟกต์เบลอฉากหลังเพื่อความสบายตา", false, function(state)
+    S.uiBlur = state
+    UI.BlurEffect.Enabled = state and UI.isWindowOpen and not UI.isMinimized
+    if UI.BlurEffect.Enabled then Tween(UI.BlurEffect, SmoothInfo, {Size = 12}) end
+end)
+
+-- บันทึก / โหลดการตั้งค่า UI
+local CONFIG_FILE = "ProScript_99Nights_UIConfig.json"
+local function SaveUIConfig()
+    if type(writefile) ~= "function" then
+        UI.notify("ตัวรันนี้ไม่รองรับการบันทึกไฟล์")
+        return
+    end
+    local data = {
+        uiTheme = S.uiTheme,
+        uiFontScale = S.uiFontScale,
+        uiTransparency = S.uiTransparency,
+        uiBlur = S.uiBlur,
+    }
+    local ok = pcall(function() writefile(CONFIG_FILE, HttpService:JSONEncode(data)) end)
+    UI.notify(ok and "บันทึกการตั้งค่าเมนูแล้ว" or "บันทึกไม่สำเร็จ")
+end
+
+local function LoadUIConfig(silent)
+    if type(readfile) ~= "function" or type(isfile) ~= "function" then return end
+    if not isfile(CONFIG_FILE) then
+        if not silent then UI.notify("ยังไม่มีไฟล์ตั้งค่าที่บันทึกไว้") end
+        return
+    end
+    local ok, t = pcall(function() return HttpService:JSONDecode(readfile(CONFIG_FILE)) end)
+    if ok and type(t) == "table" then
+        if t.uiTheme and ThemePresets[t.uiTheme] then
+            ApplyUIThemePreset(t.uiTheme)
+            ThemeDropdown.SetText(t.uiTheme)
+        end
+        if type(t.uiFontScale) == "number" then
+            UI.ApplyFontScale(t.uiFontScale)
+            slFontSize.Set(t.uiFontScale, true)
+        end
+        if type(t.uiTransparency) == "number" then
+            UI.ApplyTransparency(t.uiTransparency)
+            slBgTrans.Set(math.floor(t.uiTransparency * 100 + 0.5), true)
+        end
+        if type(t.uiBlur) == "boolean" then
+            S.uiBlur = t.uiBlur
+            tgBlur.Set(t.uiBlur, true)
+            UI.BlurEffect.Enabled = t.uiBlur and UI.isWindowOpen and not UI.isMinimized
+        end
+        if not silent then UI.notify("โหลดการตั้งค่าเมนูสำเร็จ") end
+    end
+end
+
+UI.CreateButton(pgSet.Left, "บันทึกการตั้งค่าหน้าตาเมนู", "บันทึกตั้งค่า", SaveUIConfig)
+UI.CreateButton(pgSet.Left, "โหลดการตั้งค่าหน้าตาเมนู", "โหลดตั้งค่า", function() LoadUIConfig(false) end)
+
+-- Right Column: Window Management & Script Controls
+UI.CreateButton(pgSet.Right, "รีเซ็ตตำแหน่งปุ่มเปิด/ปิด", "ซ้ายบนกลางๆ", function()
+    Tween(UI.OpenButton, SmoothInfo, {Position = UI.DefaultOpenBtnPos})
+    UI.notify("รีเซ็ตตำแหน่งปุ่มเปิด/ปิดแล้ว")
+end)
+UI.CreateButton(pgSet.Right, "คืนค่าขนาดหน้าต่าง", "ขนาดมาตรฐาน", function()
+    if UI.isMinimized then
+        UI.isMinimized = false
+        UI.MinBarV.Visible = false
+        UI.TopDivider.Visible = true
+        UI.TopFix.Visible = true
+        UI.BodyFrame.Visible = true
+        UI.ResizeHandle.Visible = true
+    end
+    Tween(UI.MainFrame, SmoothInfo, {
+        Position = UDim2.new(0.5, 0, 0.5, 0),
+        Size = UDim2.new(0, UI.DefaultW, 0, UI.DefaultH)
+    })
+    UI.savedSize = UDim2.new(0, UI.DefaultW, 0, UI.DefaultH)
+    UI.notify("คืนค่าตำแหน่งและขนาดหน้าต่างแล้ว")
+end)
+UI.CreateButton(pgSet.Right, "รีเฟรชรายการต้นไม้ / กองไฟ", "รีเฟรช", function()
+    G.fireCache = nil; Farm.reset(); Farm.refresh()
+    UI.notify("รีเฟรชแล้ว (พบต้นไม้ " .. Farm.count() .. " ต้น)")
+end)
+UI.CreateButton(pgSet.Right, "ปิดทุกฟังก์ชันที่เปิดอยู่", "ปิดทั้งหมด", function()
+    for k, v in pairs(S) do if type(v) == "boolean" and k ~= "antiAFK" then S[k] = false end end
+    G.stopFly(); G.restoreFog(); G.restoreBright()
+    F.clearHL()
+    UI.notify("ปิดทุกฟังก์ชันเรียบร้อยแล้ว")
+end)
+UI.CreateButton(pgSet.Right, "ช่องยูทูป: ช่องนี้เรื่องโปร", "เรื่องโปร Hub", function()
+    UI.ShowToast("ช่องนี้เรื่องโปร", "ขอบคุณที่ติดตามและใช้งาน ProScript Hub!")
+end)
+UI.CreateButton(pgSet.Right, "ดิสคอร์ดกลุ่มพูดคุย", "คัดลอกลิงก์", function(btn)
+    pcall(function()
+        local clip = (type(setclipboard) == "function" and setclipboard) or (type(toclipboard) == "function" and toclipboard)
+        if clip then
+            clip(DISCORD_URL)
+            btn.Text = "คัดลอกแล้ว!"
+            UI.ShowToast("คัดลอกลิงก์ดิสคอร์ดแล้ว!", DISCORD_URL)
+            task.wait(1.5)
+            if btn.Parent then btn.Text = "คัดลอกลิงก์" end
+        else
+            UI.ShowToast("ดิสคอร์ด", DISCORD_URL)
+        end
+    end)
+end)
+UI.CreateButton(pgSet.Right, "ปิดสคริปต์ถาวร (Unload)", "ปิดสคริปต์", G.shutdown)
+
+end
+
+-- เปิดแท็บแรกและโหลดการตั้งค่า UI อัตโนมัติ
+UI.ActivateTab(UI.AllTabs[1])
+task.defer(function() LoadUIConfig(true) end)
+
+pcall(function()
+    local env = (getgenv and getgenv()) or _G
+    env.PROSCRIPT_99N_UI = { Gui = UI.ScreenGui, Shutdown = G.shutdown, Notify = UI.notify }
+end)
